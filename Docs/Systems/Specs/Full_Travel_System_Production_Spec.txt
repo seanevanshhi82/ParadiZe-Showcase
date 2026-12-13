@@ -1,0 +1,542 @@
+MAP TRANSFER & TRAVEL SYSTEM - PRODUCTION SPECIFICATION
+
+OVERVIEW
+The transfer system is responsible for all movement between maps, interiors, travel routes, ferries, road systems, and future fast-travel systems.
+
+DESIGN GOALS
+- Seamless scene transitions
+- Squad preservation
+- Convoy preservation
+- No transfer loop bugs
+- Support 8-direction facing
+- Support vehicles and large convoys
+- Support travel events
+- Support time advancement
+- Support future fast travel
+- Support discovery and location systems
+
+=================================================
+TRANSFER TYPES
+=================================================
+
+LOCAL
+Examples:
+- House door
+- School interior
+- Basement
+- Adjacent map chunk
+
+Behavior:
+Fade Out
+Load Scene
+Spawn Squad
+Fade In
+
+No time advancement.
+No travel events.
+No resource consumption.
+
+TRAVEL
+Examples:
+- Ferry
+- Bridge crossing
+- Long road
+- Boat route
+- Tunnel
+
+Behavior:
+Fade Out
+Advance Time
+Run Travel Events
+Consume Resources
+Load Scene
+Spawn Convoy
+Fade In
+
+FAST TRAVEL (Future)
+Behavior:
+Advance Time
+Consume Resources
+Optional Encounters
+Load Destination
+
+=================================================
+NAMING CONVENTION
+=================================================
+
+Destination IDs
+SceneName_LocationName
+
+Examples
+Town_NorthGate
+Town_SouthGate
+Town_EastGate
+Farm_MainRoad
+Farm_BackFence
+Forest_RiverCrossing
+
+Facing Direction stored separately.
+
+=================================================
+SPAWN FACING
+=================================================
+N
+NE
+E
+SE
+S
+SW
+W
+NW
+
+Use destination transform rotation whenever possible.
+
+=================================================
+CONVOY CONTINUITY SYSTEM
+=================================================
+
+Convoys should never appear to teleport.
+
+Each destination contains:
+- Convoy Entry Start
+- Convoy Entry End
+
+Vehicles spawn outside visible play area.
+Vehicles immediately begin driving.
+As they enter the map they become visible.
+Vehicle order is preserved.
+Vehicle spacing is preserved.
+
+Example:
+Truck
+Truck
+Van
+SUV
+Truck
+
+Move from hidden entry lane into active map.
+
+=================================================
+RECOMMENDED UNITY HIERARCHY
+=================================================
+
+TransferDestination
+    LeaderSpawnPoint
+    VehicleSpawnPoint
+    ConvoyEntryStart
+    ConvoyEntryEnd
+
+TransferZone
+    BoxCollider (Trigger)
+
+=================================================
+SCRIPT: TransferEnums.cs
+=================================================
+
+public enum TransferType
+{
+    Local,
+    Travel,
+    FastTravel
+}
+
+public enum SpawnFacing
+{
+    N,
+    NE,
+    E,
+    SE,
+    S,
+    SW,
+    W,
+    NW
+}
+
+public enum ArrivalMode
+{
+    OnFoot,
+    Vehicle,
+    Convoy
+}
+
+____________________________________________________________
+
+SCRIPT: TransferDestination.cs
+
+using UnityEngine;
+
+public class TransferDestination : MonoBehaviour
+{
+    public string destinationID;
+
+    public Transform leaderSpawnPoint;
+    public Transform vehicleSpawnPoint;
+
+    public Transform convoyEntryStart;
+    public Transform convoyEntryEnd;
+
+    public SpawnFacing facingDirection;
+
+    public float squadSpawnRadius = 3f;
+
+    [TextArea]
+    public string arrivalMessage;
+
+    public string locationID;
+
+    public AudioClip arrivalAmbience;
+
+    public TransferZone linkedZone;
+
+    public Vector3 GetRandomSpawnPoint()
+    {
+        Vector2 offset = Random.insideUnitCircle * squadSpawnRadius;
+
+        return leaderSpawnPoint.position +
+               new Vector3(offset.x,0,offset.y);
+    }
+}
+
+____________________________________________________________
+
+SCRIPT: TransferZone.cs
+
+using UnityEngine;
+
+[RequireComponent(typeof(BoxCollider))]
+public class TransferZone : MonoBehaviour
+{
+    public string targetScene;
+    public string destinationID;
+
+    public TransferType transferType;
+
+    public bool allowTransfer = true;
+
+    public float transferNoise;
+
+    private bool isActive = true;
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (!isActive)
+            return;
+
+        if (!allowTransfer)
+            return;
+
+        if (!other.CompareTag("Player"))
+            return;
+
+        TransferManager.Instance.BeginTransfer(
+            targetScene,
+            destinationID,
+            transferType);
+    }
+
+    public void DisableZone()
+    {
+        isActive = false;
+    }
+
+    public void EnableZone()
+    {
+        isActive = true;
+    }
+}
+
+____________________________________________________________
+
+SCRIPT: ScreenFader.cs
+
+using UnityEngine;
+using System.Collections;
+
+public class ScreenFader : MonoBehaviour
+{
+    public static ScreenFader Instance;
+
+    public CanvasGroup canvasGroup;
+    public float fadeDuration = 0.3f;
+
+    private void Awake()
+    {
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+    }
+
+    public IEnumerator FadeToBlack()
+    {
+        float t = 0;
+
+        while(t < fadeDuration)
+        {
+            t += Time.deltaTime;
+            canvasGroup.alpha = t / fadeDuration;
+            yield return null;
+        }
+
+        canvasGroup.alpha = 1;
+    }
+
+    public IEnumerator FadeFromBlack()
+    {
+        float t = 0;
+
+        while(t < fadeDuration)
+        {
+            t += Time.deltaTime;
+            canvasGroup.alpha = 1 - (t / fadeDuration);
+            yield return null;
+        }
+
+        canvasGroup.alpha = 0;
+    }
+}
+
+____________________________________________________________
+
+SCRIPT: TransferManager.cs
+
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using System.Collections;
+using System.Linq;
+
+public class TransferManager : MonoBehaviour
+{
+    public static TransferManager Instance;
+
+    public string pendingDestinationID;
+
+    public float transferCooldown = 1f;
+
+    private float lastTransferTime;
+
+    private void Awake()
+    {
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
+    public void BeginTransfer(string sceneName,
+                              string destinationID,
+                              TransferType type)
+    {
+        if(Time.time < lastTransferTime + transferCooldown)
+            return;
+
+        lastTransferTime = Time.time;
+
+        pendingDestinationID = destinationID;
+
+        StartCoroutine(TransferRoutine(sceneName, type));
+    }
+
+    private IEnumerator TransferRoutine(
+        string sceneName,
+        TransferType type)
+    {
+        yield return ScreenFader.Instance.FadeToBlack();
+
+        if(type == TransferType.Travel)
+        {
+            // Advance time
+            // Consume supplies
+            // Run travel events
+        }
+
+        yield return SceneManager.LoadSceneAsync(sceneName);
+
+        SpawnParty();
+
+        yield return ScreenFader.Instance.FadeFromBlack();
+    }
+
+    private void SpawnParty()
+    {
+        var destination = FindObjectsOfType<TransferDestination>()
+            .FirstOrDefault(x => x.destinationID == pendingDestinationID);
+
+        if(destination == null)
+            return;
+
+        GameObject leader = GameObject.FindGameObjectWithTag("Player");
+
+        leader.transform.position = destination.leaderSpawnPoint.position;
+        leader.transform.rotation = destination.leaderSpawnPoint.rotation;
+
+        if(destination.linkedZone != null)
+        {
+            StartCoroutine(UnlockZoneWhenClear(destination));
+        }
+    }
+
+    private IEnumerator UnlockZoneWhenClear(
+        TransferDestination destination)
+    {
+        destination.linkedZone.DisableZone();
+
+        Collider zoneCollider = destination.linkedZone.GetComponent<Collider>();
+
+        bool clear = false;
+
+        while(!clear)
+        {
+            clear = !zoneCollider.bounds.Contains(
+                GameObject.FindGameObjectWithTag("Player")
+                .transform.position);
+
+            yield return null;
+        }
+
+        destination.linkedZone.EnableZone();
+    }
+}
+
+____________________________________________________________
+
+SCRIPT: ConvoyManager.cs
+
+using UnityEngine;
+using System.Collections.Generic;
+
+public class ConvoyManager : MonoBehaviour
+{
+    public static ConvoyManager Instance;
+
+    public List<GameObject> activeVehicles = new();
+
+    public float convoySpacing = 8f;
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    public float CalculateConvoyLength()
+    {
+        float length = 0;
+
+        foreach(var vehicle in activeVehicles)
+        {
+            length += convoySpacing;
+        }
+
+        return length;
+    }
+
+    public void SpawnConvoy(
+        Transform entryStart)
+    {
+        for(int i = 0; i < activeVehicles.Count; i++)
+        {
+            Vector3 pos = entryStart.position -
+                          (entryStart.forward * convoySpacing * i);
+
+            activeVehicles[i].transform.position = pos;
+            activeVehicles[i].transform.rotation = entryStart.rotation;
+        }
+    }
+}
+
+=================================================
+FUTURE EXPANSIONS APPROVED
+=================================================
+
+Location Discovery
+Arrival Messages
+Area Ambience
+Travel Encounters
+Faction Borders
+Noise Generation
+Resource Consumption
+Weather Effects
+Fast Travel
+Vehicle Breakdowns
+Convoy Splitting
+Escort Missions
+Refugee Caravans
+Military Convoys
+Bridge Closures
+Story Restricted Routes
+
+=================================================
+TRANSFER RULES (added 2026-11-06, Sean's decisions)
+=================================================
+
+Living Squad Members
+Always transfer.
+Distance does not matter.
+
+Dead Squad Members
+Never transfer.
+
+On-Foot Survivors
+Transfer with squad.
+
+Vehicle Occupants
+Transfer with assigned vehicle.
+(If the vehicle stays behind, they stay behind with it.)
+
+Parked Vehicles
+Remain in scene.
+
+Convoys
+Transfer only when convoy is actively selected for travel.
+(Implemented as: the car the player is in, the cars following it as a convoy,
+and cars picked with ConvoyManager.SelectForTravel.)
+
+Doors / Ferries / Elevators / Vehicle Doors / Bunker Hatches / Checkpoint Gates
+Interact activation.
+
+Roads / Map Edges / Bridges / Forest Edges / Open Terrain
+Walk-in activation.
+
+public enum TransferActivation
+{
+    WalkInto,
+    Interact
+}
+
+=================================================
+PERSISTENT SQUAD
+=================================================
+
+A Persistent Squad System owns:
+Player
+Survivors
+Vehicles
+
+Those objects survive scene loads (DontDestroyOnLoad).
+Scenes never contain squad members or squad vehicles, only spawn points.
+
+Arrival:
+Load Scene
+Move Existing Squad
+Move Existing Vehicles
+
+(not Destroy Squad / Spawn New Squad)
+
+Scenes that still contain a placed player squad have it switched off
+when the persistent squad arrives (fallback).
+
+=================================================
+TRANSFER MODES + FUEL
+=================================================
+
+Local, Travel and Fast Travel stay three separate modes.
+Today Travel and Fast Travel behave the same.
+Later:
+Travel: encounters, ambushes, story events.
+Fast Travel: no encounters, skip animation.
+
+public float fuelCost;
+Kept on the Transfer Zone (default 0) even though cars have no fuel yet.

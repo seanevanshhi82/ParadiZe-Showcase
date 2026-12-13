@@ -1,0 +1,99 @@
+# Design: Emergent Factions & Grudges
+
+> Sean's design, first written down 2026-12-13 (Sean + Claude, from the Meshy letter discussion). Planned, not built.
+> Related: `Faction-Base-Camp-Design.md` (how a faction runs once it exists), `Master Design - Character, History & Society.md`
+> (Temperament, Outlook, memory), `Story - Day 2 Farm Event.md` ("Later paths of Option C": misplaced blame and guilt).
+
+**One line:** Factions aren't spawned, they grow. Every group starts as frightened strangers, and what happens to them decides what they become.
+
+**Pitch line:** Other games let factions change; ParadiZe lets them be born.
+
+---
+
+## 1. The core idea: nobody starts organized
+
+People don't become a functioning, organized group the moment the world ends. A new group is a handful of strangers who happened to run into the same building to escape a pack of Infected. They:
+
+- **don't trust each other**, and may not even like each other;
+- **don't agree on what's happening:** some cling to the belief that this will all blow over and things will go back to normal soon, others understand the situation right away;
+- **aren't waiting for the player.** They don't organize themselves and then sit in a box until the player bumps into them. They act, make choices, succeed and fail on their own, whether the player is there or not.
+
+Their future is **not decided when the game starts.** It comes from what happens to them, the same way the player's does.
+
+### What drives it (systems we already have)
+
+| System | What it decides for a group |
+|---|---|
+| Temperament: Trusting-Suspicious | Who warms to the group, who never does, who leaves |
+| Temperament: Bold-Cautious | Who volunteers for the supply run, how they react when threatened |
+| Temperament: Selfless-Selfish / Merciful-Ruthless | Sharing food, abandoning the weak, shooting first |
+| Outlook: Expectation (Optimistic... Fatalistic) | "It'll blow over" vs adapting fast vs giving up |
+| Outlook: Worldview (Idealist / Realist / Cynic) | What kind of group they want to become |
+| Stress, Fears, Wounds, Hope | Who cracks on the first bad day, who carries it for years |
+
+## 2. The worked example: the gas station
+
+1. Strangers shelter from the Infected in the same building. They're unorganized, but agree a few of them must go out for food.
+2. They **randomly** pick the gas station to the east instead of the apartments to the west.
+3. **An encounter only happens if both groups choose the same place on the same day at the same time.** A local motorcycle club (the Bikers) is making its own choices: where to scavenge, when, and how to treat strangers. If the Bikers went somewhere else, or came the day before, nothing happens and the gas station run may go fine.
+4. If they do meet, **both sides choose.** The Bikers might ignore them, trade, warn them off, rob them, or worse. The bad outcomes are not the default.
+
+### Possible branches when they meet (not a complete list)
+
+| What happens | What the group becomes |
+|---|---|
+| They get spooked and run home | Out of breath, little long-term effect |
+| The Bikers just talk, or trade | Maybe a first contact, a future ally or trading partner |
+| The Bikers say "drop what you have and run", and they do | Home safe, but suspicious of outsiders from then on |
+| They refuse; a couple are killed and three escape | They decide to shoot strangers on sight; may become a small raiding group |
+| They're tracked back to the safehouse | Forced to work for the Bikers and pay 80% of everything every week. They become hungry, desperate people who try to siphon gas from your vehicle the moment your back is turned |
+| Worst case | Wiped out, or some absorbed into the Biker gang, before they ever organize into a faction |
+
+**The contrast that sells it** (lead with this when pitching): in one playthrough this group becomes a **thriving, safe trading post**. In another, the same people become a **rundown outpost of starving thieves**. The only difference: one supply run, one place, one day, one encounter.
+
+## 3. Inside a faction: it never stops changing
+
+- **Divisions within factions:** disagreements can split a group, or lead to new leadership with a different agenda.
+- **Ripples:** every outcome feeds other systems (trade, territory, the player's reputation, other factions' choices), and those systems are just as open-ended.
+- **Open resolutions:** no outcome is final or scripted. A tribute group can rebel, a raiding group can settle down, a trading post can be betrayed.
+
+## 4. Grudges (our own revenge system)
+
+Death is permanent in many cases, so the grudge passes to the people who are left. **Death is permanent, but grudges aren't.**
+
+- **It works both ways.** The Bikers' leader kills a scavenger, and that scavenger's sister becomes the hunter. Or the player kills a raider, and his best friend starts tracking the player's squad. The player can be the villain of someone else's story without ever knowing it.
+- **It feeds factions.** One killing can radicalize a whole group (one way "shoot strangers on sight" starts).
+- **Temperament decides the response:** Ruthless hunts, Merciful may confront or forgive, Cautious waits years and gathers allies.
+- **Cycles:** kill an avenger and their friend may take it up; spare them and it may end, or come back stronger.
+- **Memory makes it personal:** they remember how it happened ("you left my brother tied up at the gas station").
+
+**Inspiration and caution:** Sean's favourite mechanic is the Nemesis system (*Middle-earth: Shadow of Mordor*). Warner Bros. holds a US patent on it (granted 2021, runs to about 2035). Our version is different by design: relatives and friends avenging permanent deaths, inside factions that grow on their own, driven by Temperament and memory. **Don't copy** its signature pieces: an Orc-style army chart of enemies, enemies promoted for killing the player, or taunts about the player's past deaths. Don't call it "Nemesis" (working names: Grudges, Blood Debts). Get a quick IP opinion before release.
+
+## 5. Memory that fades (and can be wrong)
+
+Survivors remember like people do: the point stays, the details drift.
+
+- Years later an avenger still knows what happened, but **blames the wrong person**.
+- Stories passed around a camp lose detail with each retelling ("the Bikers did it" becomes "outsiders did it").
+- **Grudges can outlive the facts.** Feuds can start over misplaced blame.
+- Doubt can grow too: someone sure of a person's guilt can slowly realize they were wrong (see the farmer's later paths in `Story - Day 2 Farm Event.md`).
+
+## 6. How it compares to other games (as far as we know)
+
+| Game | What it does | What it doesn't |
+|---|---|---|
+| Dwarf Fortress | Simulates centuries of world history | Mostly done during world generation, before play |
+| Kenshi | Factions can be wiped out, towns taken over | Every faction exists from the start; none are born |
+| S.T.A.L.K.E.R. (A-Life) | NPCs live without the player | Factions are fixed |
+| Crusader Kings | Characters with traits form factions inside realms and pick new leaders | Grand strategy, not survivors on the ground |
+| Shadow of Mordor (Nemesis) | Enemies remember and change | Individuals, not groups |
+| State of Decay | Enclaves of survivors | Already formed, waiting in their building for the player |
+
+## 7. Systems this needs (not built yet)
+
+- Off-screen group simulation: groups choose destinations and times, and encounters only happen when choices overlap
+- Group-vs-group encounter resolution using both groups' Temperaments, numbers and needs
+- Faction formation stages (strangers, a loose group, an organized faction) and splits / leadership changes
+- Tribute / vassal relationships between groups
+- NPC memory that fades and can be wrong; relationships and grudges passed to relatives and friends (ZTopia MemoryBook / Relationships, not ported yet)
+- "Secret found out later" events and long time skips

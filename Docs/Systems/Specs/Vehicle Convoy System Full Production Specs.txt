@@ -1,0 +1,1994 @@
+VEHICLE & CONVOY ENUM PACKAGE
+
+// VehicleType.cs
+public enum VehicleType
+{
+    Car,
+    SUV,
+    Pickup,
+    Van,
+    Bus,
+    BoxTruck,
+    SemiTruck,
+    Trailer,
+    FuelTanker,
+    WaterTanker,
+    FireEngine,
+    Ambulance,
+    UtilityTruck,
+    TowTruck,
+    Bulldozer,
+    FrontLoader,
+    Excavator,
+    ATV,
+    Motorcycle,
+    MilitaryVehicle,
+    ConstructionVehicle
+}
+
+____________________________________________________________
+
+// VehicleSpecialization.cs
+using System;
+
+[Flags]
+public enum VehicleSpecialization
+{
+    None = 0,
+    Scout = 1 << 0,
+    Ram = 1 << 1,
+    Breacher = 1 << 2,
+    Tow = 1 << 3,
+    Salvage = 1 << 4,
+    Repair = 1 << 5,
+    Medical = 1 << 6,
+    FuelCarrier = 1 << 7,
+    WaterCarrier = 1 << 8,
+    FireFighting = 1 << 9,
+    PassengerTransport = 1 << 10,
+    CargoTransport = 1 << 11,
+    Security = 1 << 12,
+    Command = 1 << 13
+}
+
+____________________________________________________________
+
+// ConvoyRole.cs
+public enum ConvoyRole
+{
+    None,
+    LeadVehicle,
+    CommandVehicle,
+    TrailVehicle,
+    EscortVehicle,
+    ScoutVehicle,
+    TowVehicle,
+    RepairVehicle,
+    SalvageVehicle,
+    MedicalVehicle,
+    FuelVehicle,
+    WaterVehicle,
+    FireVehicle,
+    PassengerVehicle,
+    CargoVehicle
+}
+
+____________________________________________________________
+
+// ConvoySlotType.cs
+public enum ConvoySlotType
+{
+    Scout,
+    Lead,
+    Command,
+    EscortFront,
+    EscortMiddle,
+    EscortRear,
+    Fuel,
+    Water,
+    Medical,
+    Repair,
+    Salvage,
+    Cargo,
+    Tow,
+    Fire,
+    Passenger,
+    Trail
+}
+
+____________________________________________________________
+
+// TravelDoctrine.cs
+public enum TravelDoctrine
+{
+    Balanced,
+    Aggressive,
+    Defensive,
+    Scavenging,
+    Evacuation
+}
+
+____________________________________________________________
+
+// MaintenanceState.cs
+public enum MaintenanceState
+{
+    Excellent,
+    Good,
+    Fair,
+    Poor,
+    Critical
+}
+
+____________________________________________________________
+
+// AlertSeverity.cs
+public enum AlertSeverity
+{
+    Info,
+    Warning,
+    Critical
+}
+
+____________________________________________________________
+
+// CrewProfession.cs
+public enum CrewProfession
+{
+    None,
+    Driver,
+    Mechanic,
+    Medic,
+    Engineer,
+    Salvager,
+    Security,
+    Leader
+}
+
+____________________________________________________________
+
+// ConvoyCapabilityType.cs
+public enum ConvoyCapabilityType
+{
+    Scouting,
+    Security,
+    Recovery,
+    Repair,
+    Salvage,
+    Medical,
+    FireFighting,
+    Ramming,
+    Breaching,
+    Cargo,
+    PassengerTransport,
+    FuelStorage,
+    WaterStorage
+}
+
+____________________________________________________________
+
+// ObstacleType.cs
+public enum ObstacleType
+{
+    FallenTree,
+    VehiclePileup,
+    BridgeCollapse,
+    ConcreteBarrier,
+    BoggedVehicle,
+    VehicleFire,
+    Wildfire,
+    Flooding,
+    BuildingCollapse,
+    InfectedHorde,
+    MilitaryRoadblock
+}
+
+____________________________________________________________
+
+// ObstacleResolutionType.cs
+public enum ObstacleResolutionType
+{
+    Ram,
+    Breach,
+    Tow,
+    Repair,
+    Salvage,
+    FireFighting,
+    Medical,
+    Combat,
+    Detour
+}
+
+____________________________________________________________
+
+// VehicleWeightClass.cs
+public enum VehicleWeightClass
+{
+    UltraLight,
+    Light,
+    Medium,
+    Heavy,
+    SuperHeavy
+}
+
+____________________________________________________________
+
+// FormationType.cs
+public enum FormationType
+{
+    Travel,
+    Combat,
+    Scavenging,
+    Evacuation,
+    Defensive,
+    Custom
+}
+
+____________________________________________________________
+
+// ConvoySpeedRating.cs
+public enum ConvoySpeedRating
+{
+    VerySlow,
+    Slow,
+    Average,
+    Fast,
+    VeryFast
+}
+
+____________________________________________________________
+
+// ResourceType.cs
+public enum ResourceType
+{
+    Food,
+    Water,
+    Fuel,
+    Medicine,
+    Ammunition,
+    ScrapMetal,
+    Tools,
+    BuildingMaterials,
+    Electronics,
+    LuxuryGoods
+}
+
+____________________________________________________________
+
+// DamageType.cs
+public enum DamageType
+{
+    Impact,
+    Collision,
+    Fire,
+    MechanicalFailure,
+    WearAndTear,
+    Combat
+}
+
+____________________________________________________________
+
+// VehicleAssignmentPriority.cs
+public enum VehicleAssignmentPriority
+{
+    Manual,
+    AutoAssigned,
+    Locked
+}
+
+____________________________________________________________
+
+// ConvoyAlertType.cs
+public enum ConvoyAlertType
+{
+    LowFuel,
+    LowWater,
+    CargoFull,
+    Overcrowded,
+    DamagedVehicle,
+    MissingMedical,
+    MissingRepair,
+    MissingTow,
+    LowSecurity,
+    SlowConvoy
+}
+I created the ScriptableObject package document for the vehicle/convoy system:
+
+sandbox:/mnt/data/Vehicle_Convoy_ScriptableObjects_Package.txt
+
+Contents included:
+
+VehicleDefinition.cs
+ObstacleDefinition.cs
+FormationPresetDefinition.cs
+DoctrineDefinition.cs
+TravelEventDefinition.cs (for convoy/travel event integration)
+Supporting serializable data classes used by those ScriptableObjects
+Inspector field organization recommendations
+Notes on how each asset is intended to be used by the Convoy Manager, Auto Assignment System, Planner, Alerts, Doctrines, and Obstacle Resolution systems
+
+Since the file link above may not always be downloadable in every interface, here's the complete package as text:
+
+// =====================================================
+// VehicleDefinition.cs
+// =====================================================
+
+using UnityEngine;
+
+[CreateAssetMenu(
+    fileName = "VehicleDefinition",
+    menuName = "Convoy/Vehicle Definition")]
+public class VehicleDefinition : ScriptableObject
+{
+    [Header("Identity")]
+    public string vehicleName;
+
+    public VehicleType vehicleType;
+
+    [TextArea]
+    public string description;
+
+    [Header("Movement")]
+    public float maxSpeed;
+    public float acceleration;
+    public float rangePerFullTank;
+
+    [Header("Strength")]
+    public float towingStrength;
+    public float pushingStrength;
+    public float rammingStrength;
+
+    [Header("Durability")]
+    public float maxDurability;
+
+    [Header("Passengers")]
+    public int seatCount;
+
+    [Header("Cargo")]
+    public float cargoCapacity;
+
+    [Header("Liquids")]
+    public float waterCapacity;
+    public float fuelStorageCapacity;
+    public float oilCapacity;
+
+    [Header("Physical")]
+    public float vehicleLength;
+
+    public VehicleWeightClass weightClass;
+
+    [Header("Capabilities")]
+    public VehicleSpecialization specializations;
+
+    [Header("Capability Scores")]
+    public VehicleCapabilityProfile capabilities;
+}
+
+// =====================================================
+// VehicleCapabilityProfile.cs
+// =====================================================
+
+using System;
+
+[Serializable]
+public class VehicleCapabilityProfile
+{
+    public float scouting;
+
+    public float security;
+
+    public float recovery;
+
+    public float repair;
+
+    public float salvage;
+
+    public float medical;
+
+    public float fireFighting;
+
+    public float ramming;
+
+    public float breaching;
+
+    public float passengerTransport;
+
+    public float cargo;
+
+    public float fuelStorage;
+
+    public float waterStorage;
+}
+
+// =====================================================
+// ObstacleDefinition.cs
+// =====================================================
+
+using UnityEngine;
+
+[CreateAssetMenu(
+    fileName = "ObstacleDefinition",
+    menuName = "Convoy/Obstacle Definition")]
+public class ObstacleDefinition : ScriptableObject
+{
+    [Header("Identity")]
+    public string obstacleName;
+
+    public ObstacleType obstacleType;
+
+    [TextArea]
+    public string description;
+
+    [Header("Resolution")]
+    public ObstacleRequirement[] requirements;
+
+    public float baseTimeCostHours;
+
+    public bool allowDetour;
+
+    public float detourTimeCostHours;
+}
+
+// =====================================================
+// ObstacleRequirement.cs
+// =====================================================
+
+using System;
+
+[Serializable]
+public class ObstacleRequirement
+{
+    public ObstacleResolutionType solutionType;
+
+    public ConvoyCapabilityType capabilityType;
+
+    public float minimumScore;
+}
+
+// =====================================================
+// FormationPresetDefinition.cs
+// =====================================================
+
+using UnityEngine;
+
+[CreateAssetMenu(
+    fileName = "FormationPreset",
+    menuName = "Convoy/Formation Preset")]
+public class FormationPresetDefinition : ScriptableObject
+{
+    [Header("Identity")]
+    public string presetName;
+
+    public FormationType formationType;
+
+    [TextArea]
+    public string description;
+
+    public FormationSlotDefinition[] slots;
+}
+
+// =====================================================
+// FormationSlotDefinition.cs
+// =====================================================
+
+using System;
+
+[Serializable]
+public class FormationSlotDefinition
+{
+    public ConvoySlotType slotType;
+
+    public int positionIndex;
+}
+
+// =====================================================
+// DoctrineDefinition.cs
+// =====================================================
+
+using UnityEngine;
+
+[CreateAssetMenu(
+    fileName = "DoctrineDefinition",
+    menuName = "Convoy/Doctrine Definition")]
+public class DoctrineDefinition : ScriptableObject
+{
+    [Header("Identity")]
+    public string doctrineName;
+
+    public TravelDoctrine doctrineType;
+
+    [TextArea]
+    public string description;
+
+    [Header("Behavior")]
+    public float convoySpacingMultiplier = 1f;
+
+    public float aggressionModifier = 1f;
+
+    public float cautionModifier = 1f;
+
+    public float scoutingPriority = 1f;
+
+    public float securityPriority = 1f;
+
+    public float cargoPriority = 1f;
+
+    public float evacuationPriority = 1f;
+
+    [Header("Preferred Formation")]
+    public FormationPresetDefinition preferredFormation;
+}
+
+// =====================================================
+// TravelEventDefinition.cs
+// =====================================================
+
+using UnityEngine;
+
+[CreateAssetMenu(
+    fileName = "TravelEvent",
+    menuName = "Convoy/Travel Event")]
+public class TravelEventDefinition : ScriptableObject
+{
+    [Header("Identity")]
+    public string eventName;
+
+    [TextArea]
+    public string description;
+
+    public float weight = 1f;
+
+    [Header("Requirements")]
+    public ConvoyCapabilityType recommendedCapability;
+
+    public float recommendedCapabilityValue;
+
+    [Header("Rewards")]
+    public float rewardModifier;
+
+    [Header("Risks")]
+    public float dangerModifier;
+}
+
+Recommended Asset Folder Structure
+Assets
+└── Data
+    └── Convoy
+        ├── Vehicles
+        │   ├── VehicleDefinition
+        │   ├── Cars
+        │   ├── Trucks
+        │   └── Specialized
+        │
+        ├── Obstacles
+        │   └── ObstacleDefinition
+        │
+        ├── Formations
+        │   └── FormationPresetDefinition
+        │
+        ├── Doctrines
+        │   └── DoctrineDefinition
+        │
+        └── Events
+            └── TravelEventDefinition
+
+
+This should be the complete ScriptableObject foundation for the convoy pillar before we move into the runtime scripts (Vehicle, Convoy, ConvoyManager, AutoAssignmentSystem, ConvoyCapabilityCalculator, etc.).
+
+
+These are the core runtime scripts I'd build first, because everything else hangs off them.
+
+Vehicle.cs
+using UnityEngine;
+using System.Collections.Generic;
+
+public class Vehicle : MonoBehaviour
+{
+    [Header("Definition")]
+    public VehicleDefinition definition;
+
+    [Header("Runtime Stats")]
+    public float currentFuel;
+    public float currentDurability;
+
+    public MaintenanceState maintenanceState =
+        MaintenanceState.Excellent;
+
+    [Header("Cargo")]
+    public float usedCargoSpace;
+
+    public float storedWater;
+
+    public float storedFuel;
+
+    public float storedOil;
+
+    [Header("Occupants")]
+    public List<CrewMember> occupants =
+        new();
+
+    [Header("Convoy")]
+    public Convoy convoy;
+
+    public ConvoyRole convoyRole;
+
+    public ConvoySlotType assignedSlot;
+
+    [Header("Assignment")]
+    public VehicleAssignmentPriority assignmentPriority =
+        VehicleAssignmentPriority.AutoAssigned;
+
+    public int MaxOccupants =>
+        definition.seatCount;
+
+    public int MaxEmergencyOccupants =>
+        definition.seatCount * 2;
+
+    public bool IsOvercrowded =>
+        occupants.Count > MaxOccupants;
+
+    public float FuelPercent =>
+        definition.rangePerFullTank <= 0
+            ? 0
+            : currentFuel /
+              definition.rangePerFullTank;
+
+    private void Awake()
+    {
+        if (currentDurability <= 0)
+        {
+            currentDurability =
+                definition.maxDurability;
+        }
+    }
+}
+
+CrewMember.cs
+using UnityEngine;
+
+public class CrewMember : MonoBehaviour
+{
+    public string crewName;
+
+    public CrewProfession profession;
+
+    public int level = 1;
+
+    public int experience;
+
+    public Vehicle assignedVehicle;
+}
+
+VehicleCapabilities.cs
+using System;
+
+[Serializable]
+public class VehicleCapabilities
+{
+    public float scouting;
+
+    public float security;
+
+    public float recovery;
+
+    public float repair;
+
+    public float salvage;
+
+    public float medical;
+
+    public float fireFighting;
+
+    public float ramming;
+
+    public float breaching;
+
+    public float cargo;
+
+    public float passengers;
+
+    public float fuelStorage;
+
+    public float waterStorage;
+}
+
+ConvoySlot.cs
+using System;
+
+[Serializable]
+public class ConvoySlot
+{
+    public int positionIndex;
+
+    public ConvoySlotType slotType;
+
+    public Vehicle vehicle;
+}
+
+Convoy.cs
+using UnityEngine;
+using System.Collections.Generic;
+
+public class Convoy : MonoBehaviour
+{
+    [Header("Info")]
+    public string convoyName;
+
+    public TravelDoctrine doctrine;
+
+    [Header("Vehicles")]
+    public List<Vehicle> vehicles =
+        new();
+
+    [Header("Formation")]
+    public List<ConvoySlot> slots =
+        new();
+
+    [Header("Capability Totals")]
+    public VehicleCapabilities capabilities =
+        new();
+
+    [Header("Ratings")]
+    public float combatRating;
+
+    public float engineeringRating;
+
+    public float logisticsRating;
+
+    public float medicalRating;
+
+    public float scoutingRating;
+
+    [Header("Travel")]
+    public float convoyLength;
+
+    public ConvoySpeedRating speedRating;
+}
+
+ConvoyCapabilityCalculator.cs
+using UnityEngine;
+
+public static class ConvoyCapabilityCalculator
+{
+    public static VehicleCapabilities Calculate(
+        Convoy convoy)
+    {
+        VehicleCapabilities totals =
+            new VehicleCapabilities();
+
+        foreach (Vehicle vehicle
+                 in convoy.vehicles)
+        {
+            if (vehicle == null)
+                continue;
+
+            VehicleCapabilityProfile caps =
+                vehicle.definition.capabilities;
+
+            totals.scouting +=
+                caps.scouting;
+
+            totals.security +=
+                caps.security;
+
+            totals.recovery +=
+                caps.recovery;
+
+            totals.repair +=
+                caps.repair;
+
+            totals.salvage +=
+                caps.salvage;
+
+            totals.medical +=
+                caps.medical;
+
+            totals.fireFighting +=
+                caps.fireFighting;
+
+            totals.ramming +=
+                caps.ramming;
+
+            totals.breaching +=
+                caps.breaching;
+
+            totals.cargo +=
+                caps.cargo;
+
+            totals.passengers +=
+                caps.passengerTransport;
+
+            totals.fuelStorage +=
+                caps.fuelStorage;
+
+            totals.waterStorage +=
+                caps.waterStorage;
+        }
+
+        return totals;
+    }
+}
+
+AutoAssignmentSystem.cs
+using UnityEngine;
+using System.Linq;
+
+public static class AutoAssignmentSystem
+{
+    public static void AutoAssign(
+        Convoy convoy,
+        Vehicle playerVehicle)
+    {
+        if (convoy == null)
+            return;
+
+        foreach (var slot in convoy.slots)
+        {
+            slot.vehicle = null;
+        }
+
+        AssignScout(convoy);
+
+        AssignLead(convoy);
+
+        AssignCommand(
+            convoy,
+            playerVehicle);
+
+        AssignMedical(convoy);
+
+        AssignTow(convoy);
+
+        AssignRepair(convoy);
+
+        AssignFire(convoy);
+
+        AssignTrail(convoy);
+    }
+
+    private static void AssignScout(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.definition.capabilities
+                    .scouting)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Scout,
+            best);
+    }
+
+    private static void AssignLead(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.definition.rammingStrength)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Lead,
+            best);
+    }
+
+    private static void AssignCommand(
+        Convoy convoy,
+        Vehicle playerVehicle)
+    {
+        Assign(
+            convoy,
+            ConvoySlotType.Command,
+            playerVehicle);
+    }
+
+    private static void AssignMedical(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.definition.capabilities
+                    .medical)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Medical,
+            best);
+    }
+
+    private static void AssignTow(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.definition.towingStrength)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Tow,
+            best);
+    }
+
+    private static void AssignRepair(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.definition.capabilities
+                    .repair)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Repair,
+            best);
+    }
+
+    private static void AssignFire(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.definition.capabilities
+                    .fireFighting)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Fire,
+            best);
+    }
+
+    private static void AssignTrail(
+        Convoy convoy)
+    {
+        Vehicle best = convoy.vehicles
+            .OrderByDescending(
+                x => x.currentDurability)
+            .FirstOrDefault();
+
+        Assign(
+            convoy,
+            ConvoySlotType.Trail,
+            best);
+    }
+
+    private static void Assign(
+        Convoy convoy,
+        ConvoySlotType slotType,
+        Vehicle vehicle)
+    {
+        ConvoySlot slot =
+            convoy.slots.Find(
+                x => x.slotType == slotType);
+
+        if (slot == null ||
+            vehicle == null)
+            return;
+
+        slot.vehicle = vehicle;
+        vehicle.assignedSlot = slotType;
+    }
+}
+
+ConvoyManager.cs
+using UnityEngine;
+
+public class ConvoyManager : MonoBehaviour
+{
+    public static ConvoyManager Instance;
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    public void RebuildConvoy(
+        Convoy convoy)
+    {
+        convoy.capabilities =
+            ConvoyCapabilityCalculator
+                .Calculate(convoy);
+
+        GenerateRatings(convoy);
+
+        CalculateLength(convoy);
+    }
+
+    private void GenerateRatings(
+        Convoy convoy)
+    {
+        convoy.combatRating =
+            convoy.capabilities.security +
+            convoy.capabilities.ramming;
+
+        convoy.engineeringRating =
+            convoy.capabilities.salvage +
+            convoy.capabilities.repair;
+
+        convoy.medicalRating =
+            convoy.capabilities.medical;
+
+        convoy.scoutingRating =
+            convoy.capabilities.scouting;
+
+        convoy.logisticsRating =
+            convoy.capabilities.cargo +
+            convoy.capabilities.fuelStorage +
+            convoy.capabilities.waterStorage;
+    }
+
+    private void CalculateLength(
+        Convoy convoy)
+    {
+        float total = 0;
+
+        foreach (var vehicle
+                 in convoy.vehicles)
+        {
+            total +=
+                vehicle.definition.vehicleLength;
+        }
+
+        convoy.convoyLength =
+            total;
+    }
+}
+
+ConvoyAlertSystem.cs
+using System.Collections.Generic;
+
+public static class ConvoyAlertSystem
+{
+    public static List<ConvoyAlertType>
+        GetAlerts(Convoy convoy)
+    {
+        List<ConvoyAlertType> alerts =
+            new();
+
+        if (convoy.capabilities.waterStorage
+            < 100)
+        {
+            alerts.Add(
+                ConvoyAlertType.LowWater);
+        }
+
+        if (convoy.capabilities.fuelStorage
+            < 100)
+        {
+            alerts.Add(
+                ConvoyAlertType.LowFuel);
+        }
+
+        if (convoy.capabilities.security
+            < 25)
+        {
+            alerts.Add(
+                ConvoyAlertType.LowSecurity);
+        }
+
+        return alerts;
+    }
+}
+
+ObstacleResolver.cs
+public static class ObstacleResolver
+{
+    public static bool CanResolve(
+        Convoy convoy,
+        ObstacleRequirement requirement)
+    {
+        float value =
+            GetCapability(
+                convoy,
+                requirement.capabilityType);
+
+        return value >=
+               requirement.minimumScore;
+    }
+
+    private static float GetCapability(
+        Convoy convoy,
+        ConvoyCapabilityType capability)
+    {
+        switch(capability)
+        {
+            case ConvoyCapabilityType.Ramming:
+                return convoy.capabilities.ramming;
+
+            case ConvoyCapabilityType.Recovery:
+                return convoy.capabilities.recovery;
+
+            case ConvoyCapabilityType.Repair:
+                return convoy.capabilities.repair;
+
+            case ConvoyCapabilityType.Salvage:
+                return convoy.capabilities.salvage;
+
+            case ConvoyCapabilityType.FireFighting:
+                return convoy.capabilities.fireFighting;
+
+            case ConvoyCapabilityType.Medical:
+                return convoy.capabilities.medical;
+
+            default:
+                return 0;
+        }
+    }
+}
+
+
+This gives you the first complete runtime layer:
+
+✅ Vehicle Runtime
+ ✅ Crew Runtime
+ ✅ Convoy Data Structure
+ ✅ Slot System
+ ✅ Capability Aggregation
+ ✅ Auto Assignment
+ ✅ Capability Ratings
+ ✅ Alert Generation
+ ✅ Obstacle Capability Checks
+
+The next package after this would be the systems that sit on top of it:
+
+CrewAssignmentManager
+DoctrineManager
+FormationPresetManager
+ConvoyPlanner
+VehicleMaintenanceManager
+
+Those are all much easier now because they depend on these core runtime classes.
+
+
+Perfect. The next layer sits directly on top of the runtime foundation we just created.
+
+These systems are responsible for:
+
+Crew Assignment
+Doctrine Management
+Formation Presets
+Convoy Planning
+Vehicle Maintenance
+
+
+They do not hold vehicle data themselves. They operate on the Vehicle, Convoy, and ConvoySlot systems we've already built.
+
+CrewAssignmentManager.cs
+using UnityEngine;
+
+public static class CrewAssignmentManager
+{
+    public static void AutoAssignCrew(
+        Convoy convoy)
+    {
+        foreach (Vehicle vehicle in convoy.vehicles)
+        {
+            foreach (CrewMember crew in vehicle.occupants)
+            {
+                vehicle.convoyRole =
+                    DetermineBestRole(
+                        vehicle,
+                        crew);
+            }
+        }
+    }
+
+    private static ConvoyRole DetermineBestRole(
+        Vehicle vehicle,
+        CrewMember crew)
+    {
+        switch (crew.profession)
+        {
+            case CrewProfession.Medic:
+                return ConvoyRole.MedicalVehicle;
+
+            case CrewProfession.Mechanic:
+                return ConvoyRole.RepairVehicle;
+
+            case CrewProfession.Engineer:
+                return ConvoyRole.SalvageVehicle;
+
+            case CrewProfession.Security:
+                return ConvoyRole.EscortVehicle;
+
+            default:
+                return vehicle.convoyRole;
+        }
+    }
+}
+
+ConvoyPlanner.cs
+
+Generates convoy travel estimates.
+
+using UnityEngine;
+
+public static class ConvoyPlanner
+{
+    public static float CalculateRange(
+        Convoy convoy)
+    {
+        float lowestRange = float.MaxValue;
+
+        foreach(var vehicle in convoy.vehicles)
+        {
+            lowestRange = Mathf.Min(
+                lowestRange,
+                vehicle.definition.rangePerFullTank);
+        }
+
+        return lowestRange;
+    }
+
+    public static int TotalPassengers(
+        Convoy convoy)
+    {
+        int total = 0;
+
+        foreach(var vehicle in convoy.vehicles)
+        {
+            total += vehicle.MaxOccupants;
+        }
+
+        return total;
+    }
+
+    public static float EstimatedSpeed(
+        Convoy convoy)
+    {
+        float speed = float.MaxValue;
+
+        foreach(var vehicle in convoy.vehicles)
+        {
+            speed = Mathf.Min(
+                speed,
+                vehicle.definition.maxSpeed);
+        }
+
+        return speed;
+    }
+}
+
+VehicleMaintenanceManager.cs
+using UnityEngine;
+
+public static class VehicleMaintenanceManager
+{
+    public static void EvaluateMaintenance(
+        Vehicle vehicle)
+    {
+        float percent =
+            vehicle.currentDurability /
+            vehicle.definition.maxDurability;
+
+        if(percent >= .9f)
+            vehicle.maintenanceState =
+                MaintenanceState.Excellent;
+
+        else if(percent >= .75f)
+            vehicle.maintenanceState =
+                MaintenanceState.Good;
+
+        else if(percent >= .5f)
+            vehicle.maintenanceState =
+                MaintenanceState.Fair;
+
+        else if(percent >= .25f)
+            vehicle.maintenanceState =
+                MaintenanceState.Poor;
+
+        else
+            vehicle.maintenanceState =
+                MaintenanceState.Critical;
+    }
+}
+
+FormationPresetManager.cs
+using UnityEngine;
+
+public static class FormationPresetManager
+{
+    public static void ApplyPreset(
+        Convoy convoy,
+        FormationPresetDefinition preset)
+    {
+        convoy.slots.Clear();
+
+        foreach(var slot in preset.slots)
+        {
+            ConvoySlot convoySlot =
+                new ConvoySlot();
+
+            convoySlot.positionIndex =
+                slot.positionIndex;
+
+            convoySlot.slotType =
+                slot.slotType;
+
+            convoy.slots.Add(
+                convoySlot);
+        }
+    }
+}
+
+DoctrineManager.cs
+using UnityEngine;
+
+public static class DoctrineManager
+{
+    public static void ApplyDoctrine(
+        Convoy convoy,
+        DoctrineDefinition doctrine)
+    {
+        convoy.doctrine =
+            doctrine.doctrineType;
+
+        ApplyFormationPreference(
+            convoy,
+            doctrine);
+    }
+
+    private static void ApplyFormationPreference(
+        Convoy convoy,
+        DoctrineDefinition doctrine)
+    {
+        if(doctrine.preferredFormation
+            != null)
+        {
+            FormationPresetManager
+                .ApplyPreset(
+                    convoy,
+                    doctrine.preferredFormation);
+        }
+    }
+}
+
+ConvoyRatingCalculator.cs
+
+We referenced ratings earlier.
+
+This should be its own file.
+
+using UnityEngine;
+
+public static class ConvoyRatingCalculator
+{
+    public static float CombatRating(
+        Convoy convoy)
+    {
+        return convoy.capabilities.security +
+               convoy.capabilities.ramming;
+    }
+
+    public static float EngineeringRating(
+        Convoy convoy)
+    {
+        return convoy.capabilities.repair +
+               convoy.capabilities.salvage +
+               convoy.capabilities.breaching;
+    }
+
+    public static float LogisticsRating(
+        Convoy convoy)
+    {
+        return convoy.capabilities.cargo +
+               convoy.capabilities.waterStorage +
+               convoy.capabilities.fuelStorage;
+    }
+
+    public static float MedicalRating(
+        Convoy convoy)
+    {
+        return convoy.capabilities.medical;
+    }
+
+    public static float ScoutingRating(
+        Convoy convoy)
+    {
+        return convoy.capabilities.scouting;
+    }
+}
+
+ConvoySpeedCalculator.cs
+
+This is one I strongly recommend.
+
+using UnityEngine;
+
+public static class ConvoySpeedCalculator
+{
+    public static ConvoySpeedRating
+        GetSpeedRating(
+            Convoy convoy)
+    {
+        float speed = float.MaxValue;
+
+        foreach(var vehicle in convoy.vehicles)
+        {
+            speed = Mathf.Min(
+                speed,
+                vehicle.definition.maxSpeed);
+        }
+
+        if(speed < 15)
+            return ConvoySpeedRating.VerySlow;
+
+        if(speed < 30)
+            return ConvoySpeedRating.Slow;
+
+        if(speed < 50)
+            return ConvoySpeedRating.Average;
+
+        if(speed < 70)
+            return ConvoySpeedRating.Fast;
+
+        return ConvoySpeedRating.VeryFast;
+    }
+}
+
+ConvoyAlert.cs
+using System;
+
+[Serializable]
+public class ConvoyAlert
+{
+    public ConvoyAlertType alertType;
+
+    public AlertSeverity severity;
+
+    public string message;
+}
+
+Improved ConvoyAlertSystem.cs
+
+This replaces the simple version.
+
+using System.Collections.Generic;
+
+public static class ConvoyAlertSystem
+{
+    public static List<ConvoyAlert>
+        GenerateAlerts(
+            Convoy convoy)
+    {
+        List<ConvoyAlert> alerts =
+            new();
+
+        if(convoy.capabilities.waterStorage
+            < 100)
+        {
+            alerts.Add(
+                CreateAlert(
+                    ConvoyAlertType.LowWater,
+                    AlertSeverity.Warning,
+                    "Water reserves are low."));
+        }
+
+        if(convoy.capabilities.fuelStorage
+            < 100)
+        {
+            alerts.Add(
+                CreateAlert(
+                    ConvoyAlertType.LowFuel,
+                    AlertSeverity.Warning,
+                    "Fuel reserves are low."));
+        }
+
+        if(convoy.capabilities.security
+            < 25)
+        {
+            alerts.Add(
+                CreateAlert(
+                    ConvoyAlertType.LowSecurity,
+                    AlertSeverity.Critical,
+                    "Convoy security is insufficient."));
+        }
+
+        return alerts;
+    }
+
+    private static ConvoyAlert
+        CreateAlert(
+            ConvoyAlertType type,
+            AlertSeverity severity,
+            string message)
+    {
+        ConvoyAlert alert =
+            new ConvoyAlert();
+
+        alert.alertType = type;
+        alert.severity = severity;
+        alert.message = message;
+
+        return alert;
+    }
+}
+
+Next Runtime Package
+
+At this point we have:
+
+✅ Vehicles
+ ✅ Capabilities
+ ✅ Convoys
+ ✅ Slot system
+ ✅ Auto assignment
+ ✅ Crew assignment
+ ✅ Doctrines
+ ✅ Formation presets
+ ✅ Ratings
+ ✅ Planner
+ ✅ Maintenance
+ ✅ Alert system
+
+The next package would be the Logistics Layer, which includes:
+
+VehicleCargo.cs
+CargoItem.cs
+ConvoyInventory.cs
+
+Fuel Consumption System
+Water Consumption System
+
+Vehicle Save Data
+Convoy Save Data
+
+Obstacle Outcome System
+Obstacle Resolver Expansion
+
+
+That logistics layer is where the convoy really starts feeling like a mobile settlement rather than just a collection of vehicles.
+
+Excellent. The Logistics Layer is what turns the convoy from "vehicles in a list" into an actual moving society.
+
+These scripts assume the previous runtime package already exists.
+
+CargoItem.cs
+using System;
+
+[Serializable]
+public class CargoItem
+{
+    public string itemName;
+
+    public ResourceType resourceType;
+
+    public float quantity;
+
+    public float weightPerUnit;
+
+    public float TotalWeight =>
+        quantity * weightPerUnit;
+}
+
+VehicleCargo.cs
+using UnityEngine;
+using System.Collections.Generic;
+
+public class VehicleCargo : MonoBehaviour
+{
+    public List<CargoItem> cargo =
+        new();
+
+    private Vehicle vehicle;
+
+    private void Awake()
+    {
+        vehicle =
+            GetComponent<Vehicle>();
+    }
+
+    public float CurrentWeight()
+    {
+        float total = 0;
+
+        foreach(var item in cargo)
+        {
+            total += item.TotalWeight;
+        }
+
+        return total;
+    }
+
+    public float RemainingCapacity()
+    {
+        return vehicle.definition.cargoCapacity
+            - CurrentWeight();
+    }
+
+    public bool CanStore(float weight)
+    {
+        return RemainingCapacity() >= weight;
+    }
+}
+
+ConvoyInventory.cs
+
+A unified inventory view.
+
+using UnityEngine;
+using System.Collections.Generic;
+
+public class ConvoyInventory : MonoBehaviour
+{
+    public Convoy convoy;
+
+    public Dictionary<ResourceType,float>
+        GetTotalResources()
+    {
+        Dictionary<ResourceType,float>
+            resources =
+                new();
+
+        foreach(var vehicle
+            in convoy.vehicles)
+        {
+            VehicleCargo cargo =
+                vehicle.GetComponent<VehicleCargo>();
+
+            if(cargo == null)
+                continue;
+
+            foreach(var item
+                in cargo.cargo)
+            {
+                if(!resources.ContainsKey(
+                    item.resourceType))
+                {
+                    resources.Add(
+                        item.resourceType,
+                        0);
+                }
+
+                resources[item.resourceType]
+                    += item.quantity;
+            }
+        }
+
+        return resources;
+    }
+}
+
+FuelConsumptionSystem.cs
+using UnityEngine;
+
+public static class FuelConsumptionSystem
+{
+    public static void ConsumeFuel(
+        Convoy convoy,
+        float distance)
+    {
+        foreach(var vehicle
+            in convoy.vehicles)
+        {
+            float percentOfRange =
+                distance /
+                vehicle.definition.rangePerFullTank;
+
+            float fuelCost =
+                percentOfRange *
+                vehicle.definition.rangePerFullTank;
+
+            vehicle.currentFuel -=
+                fuelCost;
+
+            vehicle.currentFuel =
+                Mathf.Max(
+                    0,
+                    vehicle.currentFuel);
+        }
+    }
+}
+
+WaterConsumptionSystem.cs
+using UnityEngine;
+
+public static class WaterConsumptionSystem
+{
+    public static void ConsumeWater(
+        Convoy convoy,
+        float days)
+    {
+        float totalWaterNeeded = 0;
+
+        foreach(var vehicle
+            in convoy.vehicles)
+        {
+            totalWaterNeeded +=
+                vehicle.occupants.Count *
+                days;
+        }
+
+        convoy.capabilities.waterStorage -=
+            totalWaterNeeded;
+
+        convoy.capabilities.waterStorage =
+            Mathf.Max(
+                0,
+                convoy.capabilities.waterStorage);
+    }
+}
+
+ConvoyResourceCalculator.cs
+
+Used by planner.
+
+using UnityEngine;
+
+public static class ConvoyResourceCalculator
+{
+    public static float TotalFuel(
+        Convoy convoy)
+    {
+        float fuel = 0;
+
+        foreach(var vehicle
+            in convoy.vehicles)
+        {
+            fuel +=
+                vehicle.currentFuel;
+        }
+
+        return fuel;
+    }
+
+    public static float TotalCargoCapacity(
+        Convoy convoy)
+    {
+        float capacity = 0;
+
+        foreach(var vehicle
+            in convoy.vehicles)
+        {
+            capacity +=
+                vehicle.definition.cargoCapacity;
+        }
+
+        return capacity;
+    }
+
+    public static int TotalPassengers(
+        Convoy convoy)
+    {
+        int seats = 0;
+
+        foreach(var vehicle
+            in convoy.vehicles)
+        {
+            seats +=
+                vehicle.MaxEmergencyOccupants;
+        }
+
+        return seats;
+    }
+}
+
+ObstacleOutcome.cs
+
+Defines results.
+
+using System;
+
+[Serializable]
+public class ObstacleOutcome
+{
+    public bool success;
+
+    public float timeCostHours;
+
+    public float damageTaken;
+
+    public float fuelCost;
+
+    public float moraleImpact;
+}
+
+ObstacleRequirement.cs
+using System;
+
+[Serializable]
+public class ObstacleRequirement
+{
+    public ConvoyCapabilityType
+        capabilityRequired;
+
+    public float minimumValue;
+
+    public ObstacleResolutionType
+        resolutionType;
+}
+
+ExpandedObstacleResolver.cs
+
+This replaces the simple resolver.
+
+public static class ExpandedObstacleResolver
+{
+    public static ObstacleOutcome
+        Resolve(
+            Convoy convoy,
+            ObstacleRequirement req)
+    {
+        ObstacleOutcome outcome =
+            new();
+
+        float capability =
+            GetCapability(
+                convoy,
+                req.capabilityRequired);
+
+        outcome.success =
+            capability >= req.minimumValue;
+
+        if(outcome.success)
+        {
+            outcome.timeCostHours =
+                0.5f;
+
+            outcome.damageTaken = 0;
+        }
+        else
+        {
+            outcome.timeCostHours =
+                2f;
+
+            outcome.damageTaken =
+                10f;
+        }
+
+        return outcome;
+    }
+
+    private static float
+        GetCapability(
+            Convoy convoy,
+            ConvoyCapabilityType type)
+    {
+        switch(type)
+        {
+            case ConvoyCapabilityType.Ramming:
+                return convoy.capabilities.ramming;
+
+            case ConvoyCapabilityType.Recovery:
+                return convoy.capabilities.recovery;
+
+            case ConvoyCapabilityType.Repair:
+                return convoy.capabilities.repair;
+
+            case ConvoyCapabilityType.Salvage:
+                return convoy.capabilities.salvage;
+
+            case ConvoyCapabilityType.FireFighting:
+                return convoy.capabilities.fireFighting;
+
+            default:
+                return 0;
+        }
+    }
+}
+
+VehicleSaveData.cs
+using System;
+
+[Serializable]
+public class VehicleSaveData
+{
+    public string vehicleID;
+
+    public float fuel;
+
+    public float durability;
+
+    public MaintenanceState maintenance;
+
+    public ConvoyRole role;
+
+    public ConvoySlotType slot;
+}
+
+ConvoySaveData.cs
+using System;
+using System.Collections.Generic;
+
+[Serializable]
+public class ConvoySaveData
+{
+    public string convoyName;
+
+    public TravelDoctrine doctrine;
+
+    public List<VehicleSaveData> vehicles =
+        new();
+
+    public float convoyLength;
+
+    public float combatRating;
+
+    public float logisticsRating;
+
+    public float engineeringRating;
+
+    public float medicalRating;
+}
+
+ResourceTransferUtility.cs
+
+Useful for moving supplies.
+
+public static class ResourceTransferUtility
+{
+    public static bool TransferCargo(
+        VehicleCargo source,
+        VehicleCargo destination,
+        CargoItem item)
+    {
+        float weight =
+            item.TotalWeight;
+
+        if(destination.RemainingCapacity()
+            < weight)
+        {
+            return false;
+        }
+
+        destination.cargo.Add(item);
+
+        source.cargo.Remove(item);
+
+        return true;
+    }
+}
+
+Future Logistics Scripts
+
+After this layer, the remaining major systems would be:
+
+SettlementSupplyContractSystem
+
+TradeRouteSystem
+
+ConvoyRoutePlanner
+
+CrewFatigueSystem
+
+MoraleSystem
+
+VehicleUpgradeSystem
+
+VehicleBreakdownSystem
+
+TravelEventManager
+
+RefugeeTransportSystem
+
+FactionLogisticsSystem
+
+
+At this point, with the runtime layer + logistics layer together, you've covered:
+
+✅ Vehicles
+ ✅ Convoys
+ ✅ Crew
+ ✅ Cargo
+ ✅ Fuel
+ ✅ Water
+ ✅ Capabilities
+ ✅ Auto Assignment
+ ✅ Ratings
+ ✅ Maintenance
+ ✅ Obstacle Resolution
+ ✅ Save Data
+ ✅ Inventory Aggregation
+ ✅ Resource Transfer
+
+which is most of the core convoy pillar.
+
+
+
+

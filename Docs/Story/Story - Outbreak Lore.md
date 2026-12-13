@@ -1,0 +1,64 @@
+# Story: Outbreak Lore
+
+Sean's background story (2026-10-31), recorded by Claude for context and story hooks. Design notes only.
+
+## Origin: Parris Island (Marine base, South Carolina)
+
+- **The cover:** a fake hurricane evacuation clears the South-East US.
+- **The experiment:** a black-book military programme, partnered with a shadowy global corporation, is trying to make more capable soldiers. The planned adaptations:
+  - more stamina
+  - running on less sleep without problems
+  - going longer without food
+  - resistance to pain
+  - removing fear
+  - possibly making them more willing to follow orders
+- **The method:** indoctrination, then training, then an injection of an experimental serum.
+
+## First round: on the base
+
+- Initial success in most cases.
+- A few subjects turn into mindless, violent creatures. They're killed, or trapped for study.
+- In a handful of cases the serum truly works: soldiers of exceptional, unmatched strength and resilience, though some have mental defects.
+
+## Second round: aboard a large carrier offshore
+
+This round is when the fake evacuation is called.
+
+- **The goal:** more strength, reflexes and durability.
+- **What goes wrong:** about 50 subjects all turn into mutated, advanced-stage infected and prove too hard to contain.
+- **The Admiral** sets the engines to full and points the carrier away from the mainland before he's killed.
+- **Some escape:** a few of these huge monstrosities get off the ship and reach shore along the US East Coast.
+- **The rest** stay aboard. The carrier crashes at the strait into the Mediterranean (Gibraltar) and quickly contaminates Europe and Africa.
+
+## Spread
+
+- The giant infected spread the infection: anyone exposed turns into the mindless zombies called **the Infected**.
+- It spreads to Asia, and eventually Australia.
+
+## The immune
+
+- The few successful first-round subjects turn out to be **immune to the second strain**.
+- They're formed into a force to try to exterminate the growing horde.
+
+## The "cure"
+
+- Weeks after the event, the corporation announces a cure and hands out large doses in major population centres.
+- In truth it's an **airborne strain that kills within about a week**, with symptoms only at the very end.
+- **The aim:** wipe out big population centres before they can join the horde. The bodies are also **deadly to the infected that eat them**.
+
+## The main character
+
+- Ignored the evacuation warning.
+- Was, luckily, far enough from the big population centres that they were never given the "cure".
+- Lives near Bluffton, SC. Day 2 starts the farm event (Docs/Story - Day 2 Farm Event.md).
+
+## Possible hooks (Claude's notes, for Sean)
+
+- **Super-soldiers:**
+  - The immune first-round soldiers: allies, enemies or recruitable, with exceptional stats and possible mental-defect traits.
+  - A super-soldier archetype could use stats above the normal 1–10 cap, or special traits (no fear, little sleep or food, pain resistance).
+- **The giants:** advanced-stage infected from the carrier as boss-tier infected.
+- **The "cure":** areas where it was given (cities) are dead zones whose corpses poison the infected. People may still be carrying it.
+- **The corporation:** the shadowy company as a long-term faction or antagonist.
+- **The carrier:** the wreck at Gibraltar, and the Admiral, as late-game or lore discoveries.
+- **The cover-up:** the hurricane-evacuation cover story; survivors who evacuated versus those who stayed.

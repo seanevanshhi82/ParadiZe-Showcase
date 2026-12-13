@@ -1,0 +1,14 @@
+# Unity metadata and generated files are not part of this showcase
+*.meta
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+*.csproj
+*.sln
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

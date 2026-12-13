@@ -1,0 +1,322 @@
+BOATS, RVS, TRACTORS, AIRCRAFT EXPANSION PACKAGE
+
+PURPOSE
+Adds new vehicle domains, vehicle types, fuel types, capabilities, roles, and supporting ScriptableObject/runtime updates.
+
+============================================================
+NEW ENUM: VehicleDomain.cs
+============================================================
+
+public enum VehicleDomain
+{
+    Ground,
+    Water,
+    Air
+}
+
+____________________________________________________________
+
+NEW ENUM: FuelType.cs
+
+public enum FuelType
+{
+    Gasoline,
+    Diesel,
+    MarineFuel,
+    AviationFuel,
+    Electric
+}
+
+____________________________________________________________
+
+UPDATED VehicleType.cs ADDITIONS
+
+RV,
+Tractor,
+CombineHarvester,
+
+SmallBoat,
+FishingBoat,
+SpeedBoat,
+Tugboat,
+Ferry,
+CargoBarge,
+CargoShip,
+
+Helicopter,
+Plane
+
+____________________________________________________________
+
+NEW ENUM: WatercraftType.cs
+
+public enum WatercraftType
+{
+    River,
+    Coastal,
+    Ocean,
+    Harbor,
+    Amphibious
+}
+
+____________________________________________________________
+
+NEW ENUM: AircraftType.cs
+
+public enum AircraftType
+{
+    Utility,
+    Cargo,
+    Medical,
+    Scout,
+    FireFighting
+}
+
+____________________________________________________________
+
+UPDATED ConvoyRole.cs ADDITIONS
+
+HeadquartersVehicle,
+SearchAndRescueVehicle
+
+____________________________________________________________
+
+UPDATED VehicleSpecialization.cs ADDITIONS
+
+Agriculture = 1 << 14,
+SearchAndRescue = 1 << 15,
+Fishing = 1 << 16,
+HarborSupport = 1 << 17,
+MarineCargo = 1 << 18,
+AerialScout = 1 << 19
+
+____________________________________________________________
+
+NEW SCRIPT: VehicleDomainProfile.cs
+
+using System;
+
+[Serializable]
+public class VehicleDomainProfile
+{
+    public VehicleDomain domain;
+
+    public FuelType fuelType;
+
+    public WatercraftType watercraftType;
+
+    public AircraftType aircraftType;
+}
+
+____________________________________________________________
+
+UPDATED VehicleCapabilityProfile.cs ADDITIONS
+
+public float headquarters;
+
+public float searchAndRescue;
+
+public float agriculture;
+
+public float fishing;
+
+public float marineCargo;
+
+____________________________________________________________
+
+UPDATED VehicleDefinition.cs ADDITIONS
+
+[Header("Domain")]
+public VehicleDomain vehicleDomain;
+
+public FuelType fuelType;
+
+public WatercraftType watercraftType;
+
+public AircraftType aircraftType;
+
+[Header("Housing")]
+public int bedCount;
+
+public float livingSpace;
+
+[Header("Special Systems")]
+public bool supportsConvoyOperations;
+
+public bool supportsWaterConvoys;
+
+public bool supportsAirOperations;
+
+____________________________________________________________
+
+RV CAPABILITY TEMPLATE
+
+Command +80
+Passenger +50
+Cargo +30
+Medical +15
+Headquarters +100
+
+Beds: 4+
+
+____________________________________________________________
+
+TRACTOR CAPABILITY TEMPLATE
+
+Agriculture +100
+Recovery +50
+Tow +50
+
+Max Speed Low
+
+____________________________________________________________
+
+COMBINE HARVESTER TEMPLATE
+
+Agriculture +150
+Cargo +25
+
+____________________________________________________________
+
+TUGBOAT TEMPLATE
+
+Recovery +75
+MarineCargo +50
+
+____________________________________________________________
+
+FERRY TEMPLATE
+
+Passenger +200
+Cargo +50
+
+____________________________________________________________
+
+CARGO BARGE TEMPLATE
+
+MarineCargo +200
+Cargo +300
+
+____________________________________________________________
+
+FISHING BOAT TEMPLATE
+
+Fishing +100
+Cargo +15
+WaterStorage +10
+
+____________________________________________________________
+
+CARGO SHIP TEMPLATE
+
+MarineCargo +500
+Cargo +1000
+Passenger +50
+
+____________________________________________________________
+
+HELICOPTER TEMPLATE
+
+AerialScout +100
+SearchAndRescue +100
+Medical +50
+
+Not part of ground convoy.
+
+____________________________________________________________
+
+PLANE TEMPLATE
+
+Cargo +300
+Passenger +100
+
+Not part of convoy formations.
+
+____________________________________________________________
+
+NEW SCRIPT: WaterConvoy.cs
+
+using UnityEngine;
+
+public class WaterConvoy : Convoy
+{
+}
+
+____________________________________________________________
+
+NEW SCRIPT: ConvoyDomainUtility.cs
+
+public static class ConvoyDomainUtility
+{
+    public static bool CanJoinConvoy(
+        Vehicle vehicle,
+        VehicleDomain convoyDomain)
+    {
+        return vehicle.definition.vehicleDomain
+            == convoyDomain;
+    }
+}
+
+____________________________________________________________
+
+NEW SCRIPT: HeadquartersCalculator.cs
+
+public static class HeadquartersCalculator
+{
+    public static float Calculate(
+        Convoy convoy)
+    {
+        float total = 0;
+
+        foreach(var vehicle in convoy.vehicles)
+        {
+            total += vehicle.definition
+                .capabilities.headquarters;
+        }
+
+        return total;
+    }
+}
+
+____________________________________________________________
+
+NEW SCRIPT: SearchAndRescueCalculator.cs
+
+public static class SearchAndRescueCalculator
+{
+    public static float Calculate(
+        Convoy convoy)
+    {
+        float total = 0;
+
+        foreach(var vehicle in convoy.vehicles)
+        {
+            total += vehicle.definition
+                .capabilities.searchAndRescue;
+        }
+
+        return total;
+    }
+}
+
+____________________________________________________________
+
+DESIGN NOTES
+
+Ground Convoys
+- Cars
+- Trucks
+- RVs
+- Tractors
+
+Water Convoys
+- Tugboats
+- Ferries
+- Barges
+- Cargo Ships
+- Fishing Boats
+
+Aircraft
+- Strategic assets
+- Not assigned convoy slots
+- Can provide scouting, rescue, logistics and firefighting support.
