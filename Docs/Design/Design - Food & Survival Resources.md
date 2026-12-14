@@ -169,7 +169,7 @@ raised and shaded storehouses.
     Stress cost, no social cost. (Many people learn you don't always get your first choice.)
   - **Vocal:** says the food is gross, refuses it, then keeps saying how hungry she is while everyone else eats. She doesn't see how that
     insults the cook, but it makes everyone at the meal uneasy: a mood / relationship hit to the cook and the group (Love/Hate affinity),
-    and a source of friction or a story moment. Example character: **Lucy**.
+    and a source of friction or a story moment. Example character: **Lucy** (traits: **Oblivious** + Picky Eater, the vocal kind). She isn't trying to be rude: she can't read the room.
 - **Where it matters:** a seafood-hater stuck with the Runners, a picky eater whose only option is rats, a cook whose effort is dismissed.
 
 ## 9. How it ties into other systems

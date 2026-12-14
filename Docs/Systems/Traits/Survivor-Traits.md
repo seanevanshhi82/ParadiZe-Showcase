@@ -30,7 +30,7 @@
 | Sleep and rest | 9 |
 | Body and health | 16 |
 | Mind and nerves | 23 |
-| Social and personality | 18 |
+| Social and personality | 20 |
 | Combat | 8 |
 | Movement and stealth | 14 |
 | Senses | 4 |
@@ -39,7 +39,7 @@
 | Crafting and repair | 15 |
 | Driving and vehicles | 17 |
 | Swimming and climbing | 12 |
-| **Total** | **190** |
+| **Total** | **192** |
 
 ## Food and needs (19)
 
@@ -128,7 +128,7 @@
 | 152 | Fear of Heights | Stress rises while climbing. |  |
 | 202 | Frustrated Fixer | Stress rises during repairs. |  |
 
-## Social and personality (18)
+## Social and personality (20)
 
 | # | Trait | What it does | Ties into (existing code) |
 |---|---|---|---|
@@ -150,6 +150,8 @@
 | 104 | Insubordinate | Resists commands. | SurvivorRelax Conformity low |
 | 112 | Street Smart | Reads situations fast. |  |
 | 113 | Book Smart | Strong medical/engineering knowledge. |  |
+| new | Oblivious | Can't read the room: misses social cues, says the wrong thing with no bad intent. Strangers lose affinity; close friends learn "they don't mean it". | Love/Hate affinity (smaller hit if the listener already likes them) |
+| new | Perceptive | Reads moods early, knows when to stay quiet, notices when someone is upset or lying. | Love/Hate, dialogue checks |
 
 ## Combat (11)
 

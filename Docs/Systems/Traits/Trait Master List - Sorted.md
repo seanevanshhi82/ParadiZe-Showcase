@@ -10,12 +10,12 @@ To move a trait, set its Kind in the Inspector.
 | Category | What it means | Count |
 |---|---|---|
 | Background | life before / where they come from (permanent) | 8 |
-| Personality | who they are, with people | 26 |
+| Personality | who they are, with people | 28 |
 | Habit | how they tend to do things (can change) | 49 |
 | Talent | skills that grow with experience | 43 |
 | Mental | the mind and nerves | 14 |
 | Condition | the body, health, senses, or something they are stuck with | 43 |
-| **Total** | | **183** |
+| **Total** | | **185** |
 
 ## Background (8)
 
@@ -28,7 +28,7 @@ To move a trait, set its Kind in the Inspector.
 - **Street Smart** (?) - Reads situations fast.
 - **Tech Illiterate** (?) - Struggles with complex repairs.
 
-## Personality (26)
+## Personality (28)
 
 - **Addictive Personality** (?) - Forms habits faster.
 - **Aggressive** (?) - Hits harder.
@@ -47,8 +47,10 @@ To move a trait, set its Kind in the Inspector.
 - **Leader Material** - Allies follow more readily.
 - **Loner** - Stronger alone; weaker in groups.
 - **Methodical** (?) - Works carefully; slower but safer.
+- **Oblivious** - Can't read the room: misses social cues and says the wrong thing with no bad intent. Strangers lose affinity; people who know them well learn "they don't mean it" (smaller hits). *(added 2026-12-13, no asset yet)*
 - **Overconfident** (?) - Underestimates threats.
 - **Pacifist** - Avoids combat; lower damage.
+- **Perceptive** - Reads moods early, knows when to stay quiet, notices when someone is upset or lying. *(added 2026-12-13, no asset yet)*
 - **Perfectionist** (?) - Crafts higher quality; takes longer.
 - **Quiet** - Speaks rarely; harder to coordinate.
 - **Reckless** (?) - Takes risks for speed; higher injury chance.
