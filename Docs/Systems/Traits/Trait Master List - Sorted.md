@@ -47,7 +47,7 @@ To move a trait, set its Kind in the Inspector.
 - **Leader Material** - Allies follow more readily.
 - **Loner** - Stronger alone; weaker in groups.
 - **Methodical** (?) - Works carefully; slower but safer.
-- **Oblivious** - Can't read the room: misses social cues and says the wrong thing with no bad intent. Strangers lose affinity; people who know them well learn "they don't mean it" (smaller hits). *(added 2026-12-13, no asset yet)*
+- **Oblivious** - Can't read the room: misses social cues and says the wrong thing with no bad intent. Strangers lose affinity; people who know them well learn "they don't mean it" (smaller hits). **With Chatty:** talks and makes noise at the wrong time; when someone whispers "shhh" near danger, there's a chance they answer even louder ("Don't tell me to shhh, that's rude, I was talking!"): a Voice noise that can pull nearby Infected. *(added 2026-12-13, no asset yet)*
 - **Overconfident** (?) - Underestimates threats.
 - **Pacifist** - Avoids combat; lower damage.
 - **Perceptive** - Reads moods early, knows when to stay quiet, notices when someone is upset or lying. *(added 2026-12-13, no asset yet)*

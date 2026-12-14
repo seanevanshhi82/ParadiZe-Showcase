@@ -150,7 +150,7 @@
 | 104 | Insubordinate | Resists commands. | SurvivorRelax Conformity low |
 | 112 | Street Smart | Reads situations fast. |  |
 | 113 | Book Smart | Strong medical/engineering knowledge. |  |
-| new | Oblivious | Can't read the room: misses social cues, says the wrong thing with no bad intent. Strangers lose affinity; close friends learn "they don't mean it". | Love/Hate affinity (smaller hit if the listener already likes them) |
+| new | Oblivious | Can't read the room: misses social cues, says the wrong thing with no bad intent. Strangers lose affinity; close friends learn "they don't mean it". With Chatty: talks at the wrong time, and a "shhh" near danger may get a louder reply ("Don't tell me to shhh, that's rude, I was talking!"), making a Voice noise that can pull Infected. | Love/Hate affinity (smaller hit if the listener already likes them) |
 | new | Perceptive | Reads moods early, knows when to stay quiet, notices when someone is upset or lying. | Love/Hate, dialogue checks |
 
 ## Combat (11)
