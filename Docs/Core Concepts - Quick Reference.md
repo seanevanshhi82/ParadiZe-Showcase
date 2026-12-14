@@ -3,6 +3,8 @@
 > Start here. The design docs lean on a lot of systems; these pages define each one briefly so a reader can follow any doc without the whole
 > project's history. Inside the docs, boxes marked **Duplicate Reference from (...)** repeat a short definition right where it matters.
 > (Sean + Claude, 2026-12-13.)
+>
+> **Prefer pictures?** [Flow Charts](Flow%20Charts.md): the Day 2 Farm Event from start to finish, how a survivor is put together, and how a rumor spreads.
 
 ## The two reference sheets
 
