@@ -72,6 +72,11 @@ without losing the world-building.
 (fast breeding, small space), snakes, lizards, frogs, and horses (eaten in many parts of the world). Eating these can cost Stress or Hope for
 some survivors (traits decide who shrugs it off).
 
+- **Mostly opportunistic, rarely farmed.** A starving survivor who sees a rat run across the floor and sets a trap is an easy, believable
+  choice: anything beats starving. **Deciding to breed them in cages to eat** is a much harder step that most people won't take.
+- **Where breeding does show up:** unusual characters, e.g. a doomsday prepper's bunker with a rodent-breeding setup he installed
+  "just in case". It marks him as an odd, maybe unhinged character and opens up interesting story options.
+
 **Dogs and cats are NOT a food option.** For most players, Sean included, they're companions, not food. They appear only as story beats, in
 small doses, for tension:
 - **Raiders' camp:** survivors notice what look like canine bones. Someone can point it out, and it hits animal-lover survivors hard
@@ -152,6 +157,20 @@ or teachers forage safely.
 
 **Local realism:** the water table is high, so **no root cellars or basements**: food storage needs smoking, drying, salting, canning, or
 raised and shaded storehouses.
+
+## 8b. Food likes and dislikes (people, not just calories)
+
+- **Everyone has a few likes and dislikes** (e.g. "doesn't care for seafood"). Eating a disliked food costs a little morale / Stress; a favourite
+  gives a small boost. Hunger overrides dislikes eventually.
+- **Not everyone gets a vote:** kids and people low in a group's pecking order eat what they're given ("we eat what we catch"). A kid who
+  hates fish growing up with the May River Runners: complaints, trading food with other kids, sneaking food.
+- **Two kinds of picky eater** (builds on the existing **Picky Eater** trait: "Refuses disliked food until near starvation"):
+  - **Considerate:** doesn't like it, eats it anyway out of respect for the person who cooked it with the best intentions. Small private
+    Stress cost, no social cost. (Many people learn you don't always get your first choice.)
+  - **Vocal:** says the food is gross, refuses it, then keeps saying how hungry she is while everyone else eats. She doesn't see how that
+    insults the cook, but it makes everyone at the meal uneasy: a mood / relationship hit to the cook and the group (Love/Hate affinity),
+    and a source of friction or a story moment. Example character: **Lucy**.
+- **Where it matters:** a seafood-hater stuck with the Runners, a picky eater whose only option is rats, a cook whose effort is dismissed.
 
 ## 9. How it ties into other systems
 
