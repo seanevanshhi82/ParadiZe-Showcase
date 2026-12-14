@@ -93,6 +93,20 @@ Certain areas of the map are marked as **faction sites**. Each has pros and cons
 - **Ripples:** every outcome feeds other systems (trade, territory, the player's reputation, other factions' choices), and those systems are just as open-ended.
 - **Open resolutions:** no outcome is final or scripted. A tribute group can rebel, a raiding group can settle down, a trading post can be betrayed.
 
+### After the foundation: the same faction can end up anywhere on the spectrum
+
+Guidance only lays the foundation (what the faction *is*: the Runners live on the water). What it *becomes* keeps changing with events, for as long as it exists.
+
+**Example: the May River Runners, two ends of the spectrum**
+
+| Idealist end | Prepper / hard-line end |
+|---|---|
+| A peaceful floating fishing village | Some platforms turned into reinforced, armored bunker-style defenses |
+| Open to traders and travelers | They blockade the mouth of the river and decide who may travel upriver |
+| Share their catch and their know-how | Find it more profitable to lock down the area's largest supply of fresh water and sell access |
+
+The water itself drives this choice: if the river is salt at the landing and fresh only upriver (see the realism note above), whoever controls the river mouth controls the drinking water. That's a natural path to the hard-line end, and a source of conflict with every faction that needs water.
+
 ## 4. Grudges (our own revenge system)
 
 Death is permanent in many cases, so the grudge passes to the people who are left. **Death is permanent, but grudges aren't.**
