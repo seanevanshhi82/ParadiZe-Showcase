@@ -63,6 +63,22 @@ The Lowcountry has a long growing season (two crops a year for many plants) but 
 | Goats | Milk, meat, eat brush and weeds | Escape artists, need fencing |
 | Pigs | Eat scraps, lots of meat | Need a lot of food and strong pens; feral hogs are already loose here |
 
+**Kay Hill's Farm (Hills Farm scene):** cows, pigs, chickens, goats and sheep; large fields of corn and wheat, plus many vegetable patches.
+Based on a real local farm, renamed: Mr. Edward Hill and his wife Mrs. Kay Hill inherited it on their wedding day and named it from her first
+name and his family name. We keep artistic license over its crops and animals: if the real farm lacked something we want, we add it
+without losing the world-building.
+
+**Hard-times protein (realistic, for when nothing else is around):** guinea pigs (a traditional food in Peru), rats and other small rodents
+(fast breeding, small space), snakes, lizards, frogs, and horses (eaten in many parts of the world). Eating these can cost Stress or Hope for
+some survivors (traits decide who shrugs it off).
+
+**Dogs and cats are NOT a food option.** For most players, Sean included, they're companions, not food. They appear only as story beats, in
+small doses, for tension:
+- **Raiders' camp:** survivors notice what look like canine bones. Someone can point it out, and it hits animal-lover survivors hard
+  (traits / Temperament): they become focused on getting rid of those people.
+- **A flashback:** a father, his young sick child and their dog are trapped in a building for days. While the child sleeps he kills the dog he
+  loves to feed them; the child wakes up to food and is told the dog ran off. The child survives, but the father carries it as a trauma (Wound).
+
 **More eggs (what actually works):** chickens lay by **daylight** (about 14-16 hours of light). A lantern in the coop through winter keeps
 them laying. Also: enough protein, calcium (crushed oyster or egg shells), clean water, and **low stress**.
 
@@ -88,6 +104,10 @@ used to them), and a stressed flock lays less: our Stress system for animals.
   (raccoons, opossums, rabbits), squirrel pole snares. They need checking: a trap left too long loses its catch to scavengers.
 - **Game animals here:** white-tailed deer (plenty), feral hogs (dangerous), wild turkey, squirrels, rabbits, raccoons, opossums, ducks
   and geese, alligators (risky, but meat and hide).
+- **Alligators:** common in Lowcountry ponds, lagoons and golf-course water. Tail meat is good eating, and the hide is useful (leather, armor
+  patches). Alligator farms are real, so a bold faction could farm them; eggs can be collected from nests (the mother guards them). Very
+  dangerous: a hazard at every pond, ditch and pool farm, and more active in warm months.
+- **Turtles:** snapping turtles and others live in the same waters; a traditional Southern food (turtle soup), caught on lines or in traps.
 - **Hunting:** bows and crossbows (quiet), guns (loud), tracking, blinds, bait stations.
 - **Skills and traits:** Hunter, Trapper, Fisher, Farmer occupations / hobbies; fears like Animals; afflictions from bad meat.
 
