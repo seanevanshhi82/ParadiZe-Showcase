@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1560" width="1460" height="1560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a4a4a"/></marker></defs>
+<rect width="1460" height="1560" fill="#fbf8f2"/>
+<rect x="40.0" y="40.0" width="340" height="120" rx="6" fill="#3a3a3a" stroke="#1e1e1e" stroke-width="3"/>
+<text x="210" y="78" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">START: The tree line</text>
+<text x="210" y="100" font-size="18" font-weight="normal" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Sab and your follower reach</text>
+<text x="210" y="122" font-size="18" font-weight="normal" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">the edge of the woods.</text>
+<rect x="660.0" y="40.0" width="660" height="120" rx="6" fill="#3a3a3a" stroke="#1e1e1e" stroke-width="3"/>
+<text x="990" y="76" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Hill's Farm comes into view.</text>
+<text x="990" y="100" font-size="19" font-weight="normal" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">A few bags of supplies sit beside an empty wagon.</text>
+<text x="990" y="124" font-size="19" font-weight="normal" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">No one is around.</text>
+<line x1="383" y1="100" x2="656" y2="100" stroke="#4a4a4a" stroke-width="4" marker-end="url(#tip)"/>
+<circle cx="990" cy="400" r="110" fill="#2f4d68" stroke="#1c3247" stroke-width="3"/>
+<text x="990" y="360" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="middle">CRASH!</text>
+<text x="990" y="380" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">A loud crash</text>
+<text x="990" y="400" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">from the farmhouse.</text>
+<text x="990" y="420" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">First chance to</text>
+<text x="990" y="440" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">change course.</text>
+<circle cx="1180" cy="740" r="140" fill="#2f4d68" stroke="#1c3247" stroke-width="3"/>
+<text x="1180" y="693" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="middle">The door swings open.</text>
+<text x="1180" y="712" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">Mr Hill backs out, gun</text>
+<text x="1180" y="731" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">on the doorway. Kay</text>
+<text x="1180" y="749" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">rushes out and trips.</text>
+<text x="1180" y="768" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">Sally, infected,</text>
+<text x="1180" y="787" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">follows them out.</text>
+<circle cx="560" cy="740" r="125" fill="#2f4d68" stroke="#1c3247" stroke-width="3"/>
+<text x="560" y="700" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="middle">BANG! BANG!</text>
+<text x="560" y="720" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">Two shotgun blasts</text>
+<text x="560" y="740" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">from the house.</text>
+<text x="560" y="760" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">Last chance to</text>
+<text x="560" y="780" font-size="16" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">change course.</text>
+<rect x="25.0" y="445.0" width="240" height="190" rx="6" fill="#f6f1e7" stroke="#5a4e3c" stroke-width="3"/>
+<text x="145" y="493" font-size="15" font-weight="bold" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">The thief.</text>
+<text x="145" y="512" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">Seeing his bags gone</text>
+<text x="145" y="531" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">stopped him pulling the</text>
+<text x="145" y="549" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">trigger on himself.</text>
+<text x="145" y="568" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">He vows to hunt</text>
+<text x="145" y="587" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">the thieves.</text>
+<rect x="815.0" y="1030.0" width="290" height="200" rx="6" fill="#f6f1e7" stroke="#5a4e3c" stroke-width="3"/>
+<text x="960" y="1083" font-size="15" font-weight="bold" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">Kay lives.</text>
+<text x="960" y="1102" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">Best ending.</text>
+<text x="960" y="1121" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">He gives you his shotgun,</text>
+<text x="960" y="1139" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">fills his pickup with</text>
+<text x="960" y="1158" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">supplies, free, and they</text>
+<text x="960" y="1177" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">drive you home.</text>
+<circle cx="1300" cy="1110" r="110" fill="#2f4d68" stroke="#1c3247" stroke-width="3"/>
+<text x="1300" y="1072" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="middle">He can't do it.</text>
+<text x="1300" y="1091" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">Sally bites Kay.</text>
+<text x="1300" y="1110" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">Kay says goodbye,</text>
+<text x="1300" y="1129" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">takes the shotgun...</text>
+<text x="1300" y="1148" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">one blast.</text>
+<rect x="1150.0" y="1325.0" width="280" height="150" rx="6" fill="#f6f1e7" stroke="#5a4e3c" stroke-width="3"/>
+<text x="1290" y="1372" font-size="15" font-weight="bold" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">Help yourselves.</text>
+<text x="1290" y="1391" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">He sits in his rocking chair</text>
+<text x="1290" y="1409" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">in silence. You gather the</text>
+<text x="1290" y="1428" font-size="15" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">supplies and walk home.</text>
+<rect x="305.0" y="1080.0" width="330" height="120" rx="6" fill="#3a3a3a" stroke="#1e1e1e" stroke-width="3"/>
+<text x="470" y="1120" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Spotted by Mr Hill</text>
+<text x="470" y="1140" font-size="16" font-weight="normal" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">"You were here? Didn't you hear us?"</text>
+<text x="470" y="1160" font-size="16" font-weight="normal" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Continued in chart 2</text>
+<polygon points="783.5,193.2 859.8,306.8 839.9,320.1 927.5,307.1 972.7,230.9 952.8,244.3 876.5,130.8" fill="#c8413b" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="868" y="208" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Find</text>
+<text x="868" y="229" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">the owner</text>
+<polygon points="1103.5,130.8 1027.2,244.3 1007.3,230.9 1052.5,307.1 1140.1,320.1 1120.2,306.8 1196.5,193.2" fill="#f0c23a" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="1112" y="208" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">Grab</text>
+<text x="1112" y="229" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">the bags</text>
+<polygon points="996.7,526.8 1043.3,610.2 1022.4,621.9 1110.7,616.0 1162.0,543.8 1141.1,555.6 1094.5,472.2" fill="#c8413b" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="1069" y="541" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Investigate</text>
+<polygon points="865.8,426.8 654.7,593.7 639.8,574.9 659.6,661.2 739.0,700.4 724.2,681.6 935.3,514.6" fill="#f0c23a" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="795" y="544" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">We should</text>
+<text x="795" y="565" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">hurry</text>
+<polygon points="1067.4,841.8 994.3,971.6 975.1,960.8 1017.4,1028.3 1097.0,1029.6 1077.9,1018.7 1151.1,889.0" fill="#c8413b" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="1073" y="920" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Shoot</text>
+<text x="1073" y="941" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">her</text>
+<polygon points="1178.8,891.8 1208.1,982.1 1187.1,988.9 1265.4,1003.5 1320.3,945.7 1299.4,952.5 1270.1,862.2" fill="#f0c23a" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="1239" y="912" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">Tell him</text>
+<text x="1239" y="933" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">to shoot</text>
+<polygon points="547.2,599.9 311.1,168.2 332.2,156.7 243.8,161.8 191.8,233.5 212.9,222.0 449.0,653.7" fill="#f0c23a" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="380" y="400" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">Hurry,</text>
+<text x="380" y="422" font-size="17" font-weight="bold" fill="#2b2200" text-anchor="middle" dominant-baseline="middle">let's go!</text>
+<polygon points="477.0,853.6 437.6,1028.7 414.2,1023.4 483.9,1078.0 570.3,1058.5 546.9,1053.3 586.3,878.1" fill="#c8413b" stroke="#00000055" stroke-width="2" stroke-linejoin="round"/>
+<text x="512" y="953" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Investigate</text>
+<line x1="201" y1="163" x2="160" y2="441" stroke="#4a4a4a" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#tip)"/>
+<line x1="1296" y1="1223" x2="1293" y2="1321" stroke="#4a4a4a" stroke-width="4" marker-end="url(#tip)"/>
+<rect x="40" y="1230" width="560" height="336" rx="8" fill="#ffffff" stroke="#bbb" stroke-width="2"/>
+<text x="320" y="1258" font-size="18" font-weight="bold" fill="#222" text-anchor="middle" dominant-baseline="middle">How to read this chart</text>
+<polygon points="64,1288 114,1288 114,1280 136,1300 114,1320 114,1312 64,1312" fill="#c8413b"/>
+<text x="152" y="1300" font-size="16" fill="#222" dominant-baseline="middle">Choice: Bold</text>
+<polygon points="64,1326 114,1326 114,1318 136,1338 114,1358 114,1350 64,1350" fill="#f0c23a"/>
+<text x="152" y="1338" font-size="16" fill="#222" dominant-baseline="middle">Choice: Cautious</text>
+<polygon points="64,1364 114,1364 114,1356 136,1376 114,1396 114,1388 64,1388" fill="#3f9a5b"/>
+<text x="152" y="1376" font-size="16" fill="#222" dominant-baseline="middle">Choice: Kind: Merciful, Honest, Compassionate</text>
+<polygon points="64,1402 114,1402 114,1394 136,1414 114,1434 114,1426 64,1426" fill="#6b3fa0"/>
+<text x="152" y="1414" font-size="16" fill="#222" dominant-baseline="middle">Choice: Harsh: Ruthless, Selfish, Deceitful, Cold</text>
+<circle cx="100" cy="1452" r="16" fill="#2f4d68"/><text x="152" y="1452" font-size="16" fill="#222" dominant-baseline="middle">Event: a sound or an action</text>
+<rect x="84" y="1476" width="32" height="28" rx="3" fill="#f6f1e7" stroke="#5a4e3c" stroke-width="2"/><text x="152" y="1490" font-size="16" fill="#222" dominant-baseline="middle">Outcome, or what happens next</text>
+<text x="100" y="1528" font-size="15" font-weight="bold" fill="#8a5a00" text-anchor="middle" dominant-baseline="middle">&#8594; Farm</text><text x="152" y="1528" font-size="16" fill="#222" dominant-baseline="middle">Leads to the shared Take Over Farm outcome</text>
+</svg>

@@ -11,11 +11,19 @@
 
 ## 1. The Day 2 Farm Event, from arriving to leaving
 
-Day 2 of the apocalypse. Sab and his roommates Lucy and Bex walk through the woods to Hills Farm, owned by Mr. Edward Hill and his wife Kay.
-Every choice nudges Sab's Moral Compass (Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious) and raises the squad's
-Stress. This is the simplified version: a rectangle sets the scene, circles are events (a sound or an action), squares are what happens next or where you end up, and each wide arrow is a choice, colour-coded by kind (red Bold, yellow Cautious, grey still to be set). *Full story: [Story - Day 2 Farm Event](Story/Story%20-%20Day%202%20Farm%20Event.md).*
+Day 2 of the apocalypse. Sab and a follower walk through the woods to Hill's Farm, owned by Mr. Edward Hill and his wife Kay.
+Every choice nudges Sab's Moral Compass. Two charts: **the approach** (the tree line to the house) and **spotted by Mr Hill** (what
+happens if you're caught with his supplies). Circles are events (a sound or an action), squares are outcomes, and each wide arrow is a
+choice, coloured by what it says about you: red Bold, yellow Cautious, green Kind, purple Harsh. Every path where Mr Hill dies ends in
+the shared **Take Over Farm** outcome. *Every branch, line and stat change: [Farm Event: Branches & Outcomes](Story/Farm%20Event%20-%20Branches%20%26%20Outcomes.md). Story: [Story - Day 2 Farm Event](Story/Story%20-%20Day%202%20Farm%20Event.md).*
 
-![The Day 2 Farm Event flow chart](Charts/Farm%20Event%20Flow.svg)
+### Chart 1: The approach
+
+![Farm event chart 1: the approach](Charts/Farm%20Event%201%20-%20The%20Approach.svg)
+
+### Chart 2: Spotted by Mr Hill
+
+![Farm event chart 2: spotted by Mr Hill](Charts/Farm%20Event%202%20-%20Spotted%20by%20Mr%20Hill.svg)
 
 
 ---

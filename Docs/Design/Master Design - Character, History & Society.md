@@ -45,6 +45,10 @@ Sean's "Locked Survivor Structure", recorded by Claude.
   - **Resolve** = "I keep going": fear and panic resistance, sticking with hard tasks, resisting surrender, continuing under pain.
   - **Composure** = "I keep my cool": accuracy under pressure, mistakes, outbursts, precision.
 - **Moral Compass (four scales):** Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious.
+  - 📋 **Fifth scale, Deceitful-Honest** (locked 2026-12-14): lying, keeping or breaking your word, doing right by the dead.
+  - 📋 **Proposed sixth, Cold-Compassionate**: the tone and intent of what you say (Cold / Blunt ↔ Understanding / Empathetic). It also lets
+    short choice labels like [Offer condolences] tell the system what a reply means.
+  - New scales put the negative end on the left and the positive on the right.
 - **Outlook:**
   - Expectation: Optimistic / Realistic / Pessimistic / Fatalistic
   - Worldview: Idealist / Realist / Cynic
