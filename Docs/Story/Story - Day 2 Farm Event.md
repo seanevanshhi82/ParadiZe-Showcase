@@ -52,7 +52,7 @@ He takes his revenge on them, stops suspecting you, and trades with you as norma
 ## What it feeds
 
 - **Trauma and stress** for survivors and NPCs. Most NPCs are playable or recruitable somehow during the story. A group can carry heavy guilt for not helping, for stealing, or for causing the other family's deaths.
-- **Temperament meters:**
+- **Moral Compass meters:**
   - Bold ↔ Cautious (the A / B / C choice)
   - Merciful ↔ Ruthless
   - Selfless ↔ Selfish
@@ -74,10 +74,10 @@ Systems this needs that don't exist yet: Stress / trauma (see Docs/Stat Effects.
 
 ## Later paths of Option C (planned, not scripted yet; Sean + Claude 2026-12-13)
 
-The frame-a-neighbour branch keeps playing out for years (up to ~25) after Day 2. Nothing here is decided at the start: it runs off the farmer's memory, temperament and what he finds.
+The frame-a-neighbour branch keeps playing out for years (up to ~25) after Day 2. Nothing here is decided at the start: it runs off the farmer's memory, Moral Compass and what he finds.
 
 > **Duplicate Reference from (Design - Emergent Factions & Grudges)**
-> **Grudges:** death is permanent, but grudges aren't. Kill someone, and their relatives, friends or group may come for you; Temperament
+> **Grudges:** death is permanent, but grudges aren't. Kill someone, and their relatives, friends or group may come for you; Moral Compass
 > decides whether they hunt, confront, forgive or wait. **Fading memory:** people keep the point but lose details, so blame can land on the
 > wrong person and doubt can grow over the years. **Love/Hate** (plugin) tracks who witnessed what, memories, rumors and affinity.
 

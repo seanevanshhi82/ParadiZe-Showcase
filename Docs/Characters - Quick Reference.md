@@ -1,6 +1,6 @@
 # Characters: Quick Reference
 
-> Everything that describes a single survivor: stats, temperament, outlook, traits, meters, fears, wounds, anchors and afflictions, on one
+> Everything that describes a single survivor: stats, Moral Compass, outlook, traits, meters, fears, wounds, anchors and afflictions, on one
 > page. Each entry names the doc with the full version. (Sean + Claude, 2026-12-13.)
 >
 > **Groups, factions and how people feel about each other** are on the companion sheet:
@@ -17,7 +17,7 @@ Status key: ✅ in the game · 🔨 in progress · 📋 designed, not built.
 ("can I keep going?"), Composure ("can I stay in control?"), Influence ("will others follow me?"), Immunity, Luck. Survivors level up and
 spend points. *Full: Master Design - Character, History & Society.*
 
-**Temperament** ✅ (the "Moral Compass"): four sliding scales for how a survivor naturally makes decisions: **Bold-Cautious,
+**Moral Compass** ✅: four sliding scales for how a survivor naturally makes decisions: **Bold-Cautious,
 Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious**. Choices push them over time (lying and framing push toward Suspicious). They shape
 dialogue, decisions, relationships and breaking points. *Full: Master Design.*
 
@@ -57,7 +57,7 @@ plants cause them. *Full: Design - Food & Survival Resources (causes).*
 
 | Script | What it does |
 |---|---|
-| `CharacterStats.cs` | Stats, level-ups, Stress / Hope / Trauma, traits, fears, Temperament, Outlook, and text checks like `Resolve >= 6` or `trait:Quiet` for dialogue and action gates |
+| `CharacterStats.cs` | Stats, level-ups, Stress / Hope / Trauma, traits, fears, Moral Compass, Outlook, and text checks like `Resolve >= 6` or `trait:Quiet` for dialogue and action gates |
 | `Traits/TraitDefinition.cs` | One trait (data asset): kind, stat modifiers, description |
 | `Fears/FearDefinition.cs`, `FearSensor.cs`, `FearTriggerZone.cs` | Fear data; the sensor that notices triggers in the world and turns them into Stress; zones that set off place-based fears |
 | `Wounds/WoundDefinition.cs`, `Wounds.cs` | Wound data and the per-survivor list |

@@ -7,7 +7,7 @@ Revision 1.0 (Consolidated Design Direction) - Sean, 2026-10-31. Intended for Sy
 
 ## LOCKED 2026-10-31
 
-**Locked** (Sean's design review): Stats, Temperament, Outlook, Trait Categories, Fears, Wounds, Anchors, Stress, Hope,
+**Locked** (Sean's design review): Stats, Moral Compass, Outlook, Trait Categories, Fears, Wounds, Anchors, Stress, Hope,
 Event Records, Witnesses, Interpretations, Rumors, Myths, Ripple Tiers.
 
 **Resolved answers**
@@ -22,7 +22,7 @@ Event Records, Witnesses, Interpretations, Rumors, Myths, Ripple Tiers.
 
 **Prototype order**
 1. **Farm B** (the "wait" branch) - event record, memories, witnesses, interpretations, wound, relationship.
-2. **Wanderers** - party disagreement, temperament reactions, ripple tiers.
+2. **Wanderers** - party disagreement, Moral Compass reactions, ripple tiers.
 3. **Farm C** - secrets, rumors, delayed discovery, historical revision.
 4. **School Hallway** - community memory, myth formation, historical truth vs public belief.
 
@@ -44,7 +44,7 @@ Sean's "Locked Survivor Structure", recorded by Claude.
 - **13 stats (1-10, 5 = average):** Strength, Reflexes, Agility, Endurance, Dexterity, Awareness, Book Smarts, Street Smarts, Resolve, Composure, Influence, Immunity, Luck.
   - **Resolve** = "I keep going": fear and panic resistance, sticking with hard tasks, resisting surrender, continuing under pain.
   - **Composure** = "I keep my cool": accuracy under pressure, mistakes, outbursts, precision.
-- **Temperament (four scales):** Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious.
+- **Moral Compass (four scales):** Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious.
 - **Outlook:**
   - Expectation: Optimistic / Realistic / Pessimistic / Fatalistic
   - Worldview: Idealist / Realist / Cynic
@@ -124,7 +124,7 @@ Scale 1-10. Most people 4-6. Exceptional individuals 8-10.
   - Immunity: physical disease resistance.
   - Luck: random event modifier.
 
-### 2. Temperament - how does this survivor naturally make decisions?
+### 2. Moral Compass - how does this survivor naturally make decisions?
 Scale -1 to +1: Bold <-> Cautious, Selfless <-> Selfish, Merciful <-> Ruthless, Trusting <-> Suspicious.
 These influence dialogue, breaking points, decision making, relationship growth.
 
@@ -201,7 +201,7 @@ Strengths often emerge from healed Wounds.
 ## Breaking points
 
 At Stress 100 the survivor suffers a Breaking Point.
-- **Outcome depends on:** temperament, wounds, fears, resolve, situation.
+- **Outcome depends on:** Moral Compass, wounds, fears, resolve, situation.
 - **Examples:** Shutdown, Panic, Frozen, Desperate Heroism, Aggression, Obsession.
 - Breaking Points must be **predictable and telegraphed**: players should understand WHY they happened.
 
@@ -289,7 +289,7 @@ The player is building a history. And twenty-five years later the world is still
 Expectation gains **Realistic** (4 options: Optimistic / Realistic / Pessimistic / Fatalistic).
 
 ### Already in code that this builds on
-- CharacterStats (stats, traits, temperament, outlook, Check() conditions) and TraitDefinition (190 traits). The design's trait categories (Background / Personality / Habit / Talent / Mental / Condition) would be a new category field. Some design traits are new (Farm Raised, Teacher, Marine, Nurse, Carpenter, Fisherman, Hypervigilant).
+- CharacterStats (stats, traits, Moral Compass, outlook, Check() conditions) and TraitDefinition (190 traits). The design's trait categories (Background / Personality / Habit / Talent / Mental / Condition) would be a new category field. Some design traits are new (Farm Raised, Teacher, Marine, Nurse, Carpenter, Fisherman, Hypervigilant).
 - Fear of Heights already gates ladders (ProgressionSettings) - a first "Fear" with a trigger and behaviour, but no Stress yet.
 - Endurance -> stamina drain and Strength -> carry are built (StatCurve). Reflexes / Dexterity / Agility effects were built and rolled back (2026-10-31), ready to redo.
 - Ink dialogue (check / lean / nudge), Settlement rules / opinions / loyalty (SettlementRules), TimeManager, Camping rest.
@@ -300,7 +300,7 @@ Expectation gains **Realistic** (4 options: Optimistic / Realistic / Pessimistic
 3. **Fears:** data (trigger, stress, behaviour, per-fear severity) + trigger detection.
 4. **Event records + memory:** truth, witnesses, interpretations, memory strength, emotional weight, decay.
 5. **Wounds / Anchors / Strengths:** data with origin, vulnerability, symptoms and recovery path; anchor gain / loss.
-6. **Breaking points:** telegraphed outcomes picked from temperament + wounds + fears + Resolve.
+6. **Breaking points:** telegraphed outcomes picked from Moral Compass + wounds + fears + Resolve.
 7. **Rumors, community memory, myths;** time-skip activities feeding the systems.
 
 ### Farm Event prototype - a concrete plan
@@ -310,7 +310,7 @@ Expectation gains **Realistic** (4 options: Optimistic / Realistic / Pessimistic
 - **One Wound:** Survivor's Guilt on the roommate (Option B / C).
 - **One Relationship change:** the farmer's opinion of the player.
 - **One Community consequence:** farm prices / supply.
-- **One Long-term payoff:** the truth discovered years later (Tier 3), resolved by the farmer's temperament.
+- **One Long-term payoff:** the truth discovered years later (Tier 3), resolved by the farmer's Moral Compass.
 
 This needs the stat migration, Stress / Hope, EventRecord + Memory, one Wound and the farmer's opinion - not the whole list.
 

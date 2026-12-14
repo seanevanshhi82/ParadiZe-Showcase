@@ -8,7 +8,7 @@
 
 ## The two reference sheets
 
-- **[Characters: Quick Reference](Characters%20-%20Quick%20Reference.md):** a single survivor: stats, Temperament (the "Moral Compass"),
+- **[Characters: Quick Reference](Characters%20-%20Quick%20Reference.md):** a single survivor: stats, Moral Compass,
   Outlook, traits, Stress / Hope / Trauma, fears, wounds, anchors, afflictions, and the scripts behind them.
 - **[Factions & Relationships: Quick Reference](Factions%20%26%20Relationships%20-%20Quick%20Reference.md):** groups and how people feel
   about each other: the Love/Hate plugin and our scripts on top of it, squads, home bases, emergent factions, faction sites, grudges and memory.
@@ -20,7 +20,7 @@ means more chances to be heard. Traps, bows and whispers are quiet; guns are not
 all make noise through it.
 
 **The Day 2 Farm Event** 🔨: the main character's origin. A choice at Kay Hill's Farm on Day 2 (help, wait, or steal and possibly frame a
-neighbour) pushes their Temperament and ripples for up to 25 years. *Full: Story - Day 2 Farm Event.*
+neighbour) pushes their Moral Compass and ripples for up to 25 years. *Full: Story - Day 2 Farm Event.*
 
 **Food and survival** 📋: water, the pool farm, crops, livestock, fishing, trapping, hunting and foraging in the Lowcountry. *Full: Design -
 Food & Survival Resources.*

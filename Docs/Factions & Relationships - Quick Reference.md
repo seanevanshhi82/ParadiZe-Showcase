@@ -3,7 +3,7 @@
 > Everything about groups and how people feel about each other: squads, factions, home bases, Love/Hate, emergent factions, faction sites,
 > grudges and memory, on one page. Each entry names the doc with the full version. (Sean + Claude, 2026-12-13.)
 >
-> **A single survivor's stats, temperament, traits, fears and meters** are on the companion sheet:
+> **A single survivor's stats, Moral Compass, traits, fears and meters** are on the companion sheet:
 > [Characters: Quick Reference](Characters%20-%20Quick%20Reference.md).
 > Shared world systems (Noise, the Day 2 Farm Event) are in [Core Concepts](Core%20Concepts%20-%20Quick%20Reference.md).
 
@@ -56,13 +56,13 @@ controlling the waterways); splits and new leaders can change it further.
 ## Grudges and memory 📋
 
 **Grudges:** death is permanent, but grudges aren't. Kill someone, and their relatives, friends or whole group may come for you.
-Temperament decides how they respond: hunt, confront, forgive, or wait years. Our own design, not a copy of the Nemesis system.
+Moral Compass decides how they respond: hunt, confront, forgive, or wait years. Our own design, not a copy of the Nemesis system.
 
 **Fading memory:** people keep the point but lose details. Blame can land on the wrong person, stories change in retelling, and doubt can
 grow over years (the farmer in the Day 2 Farm Event). Builds on Love/Hate's memories and rumors.
 
 ## How it connects to the character sheet
 
-Temperament, Outlook, traits (Trusting, Honest, Oblivious, Perceptive...) and Stress drive who trusts whom, who leaves a group, how people
+Moral Compass, Outlook, traits (Trusting, Honest, Oblivious, Perceptive...) and Stress drive who trusts whom, who leaves a group, how people
 react to deeds and rumors, and how they respond to a grudge. Those are defined on the
 [Characters: Quick Reference](Characters%20-%20Quick%20Reference.md) sheet.

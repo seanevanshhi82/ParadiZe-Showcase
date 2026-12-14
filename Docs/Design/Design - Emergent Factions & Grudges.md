@@ -2,7 +2,7 @@
 
 > Sean's design, first written down 2026-12-13 (Sean + Claude, from the Meshy letter discussion). Planned, not built.
 > Related: `Faction-Base-Camp-Design.md` (how a faction runs once it exists), `Master Design - Character, History & Society.md`
-> (Temperament, Outlook, memory), `Story - Day 2 Farm Event.md` ("Later paths of Option C": misplaced blame and guilt).
+> (Moral Compass, Outlook, memory), `Story - Day 2 Farm Event.md` ("Later paths of Option C": misplaced blame and guilt).
 
 **One line:** Factions aren't spawned, they grow. Every group starts as frightened strangers, and what happens to them decides what they become.
 
@@ -24,15 +24,15 @@ Their future is **not decided when the game starts.** It comes from what happens
 
 | System | What it decides for a group |
 |---|---|
-| Temperament: Trusting-Suspicious | Who warms to the group, who never does, who leaves |
-| Temperament: Bold-Cautious | Who volunteers for the supply run, how they react when threatened |
-| Temperament: Selfless-Selfish / Merciful-Ruthless | Sharing food, abandoning the weak, shooting first |
+| Moral Compass: Trusting-Suspicious | Who warms to the group, who never does, who leaves |
+| Moral Compass: Bold-Cautious | Who volunteers for the supply run, how they react when threatened |
+| Moral Compass: Selfless-Selfish / Merciful-Ruthless | Sharing food, abandoning the weak, shooting first |
 | Outlook: Expectation (Optimistic... Fatalistic) | "It'll blow over" vs adapting fast vs giving up |
 | Outlook: Worldview (Idealist / Realist / Cynic) | What kind of group they want to become |
 | Stress, Fears, Wounds, Hope | Who cracks on the first bad day, who carries it for years |
 
 > **Duplicate Reference from (Master Design - Character, History & Society)**
-> **Temperament** (the "Moral Compass"): four sliding scales for how a survivor makes decisions: Bold-Cautious, Selfless-Selfish,
+> **Moral Compass**: four sliding scales for how a survivor makes decisions: Bold-Cautious, Selfless-Selfish,
 > Merciful-Ruthless, Trusting-Suspicious. **Outlook:** Expectation (Optimistic, Realistic, Pessimistic, Fatalistic) + Worldview
 > (Idealist, Realist, Cynic). **Stress** (0-100: Steady, Tense, Strained, Fraying, Breaking Point), **Hope** (0-100, "can tomorrow be
 > better?"), hidden **Trauma**. **Wounds** are long-term psychological injuries (Survivor's Guilt, Broken Trust...).
@@ -124,11 +124,11 @@ Death is permanent in many cases, so the grudge passes to the people who are lef
 
 - **It works both ways.** The Bikers' leader kills a scavenger, and that scavenger's sister becomes the hunter. Or the player kills a raider, and his best friend starts tracking the player's squad. The player can be the villain of someone else's story without ever knowing it.
 - **It feeds factions.** One killing can radicalize a whole group (one way "shoot strangers on sight" starts).
-- **Temperament decides the response:** Ruthless hunts, Merciful may confront or forgive, Cautious waits years and gathers allies.
+- **Moral Compass decides the response:** Ruthless hunts, Merciful may confront or forgive, Cautious waits years and gathers allies.
 - **Cycles:** kill an avenger and their friend may take it up; spare them and it may end, or come back stronger.
 - **Memory makes it personal:** they remember how it happened ("you left my brother tied up at the gas station").
 
-**Inspiration and caution:** Sean's favourite mechanic is the Nemesis system (*Middle-earth: Shadow of Mordor*). Warner Bros. holds a US patent on it (granted 2021, runs to about 2035). Our version is different by design: relatives and friends avenging permanent deaths, inside factions that grow on their own, driven by Temperament and memory. **Don't copy** its signature pieces: an Orc-style army chart of enemies, enemies promoted for killing the player, or taunts about the player's past deaths. Don't call it "Nemesis" (working names: Grudges, Blood Debts). Get a quick IP opinion before release.
+**Inspiration and caution:** Sean's favourite mechanic is the Nemesis system (*Middle-earth: Shadow of Mordor*). Warner Bros. holds a US patent on it (granted 2021, runs to about 2035). Our version is different by design: relatives and friends avenging permanent deaths, inside factions that grow on their own, driven by Moral Compass and memory. **Don't copy** its signature pieces: an Orc-style army chart of enemies, enemies promoted for killing the player, or taunts about the player's past deaths. Don't call it "Nemesis" (working names: Grudges, Blood Debts). Get a quick IP opinion before release.
 
 ## 5. Memory that fades (and can be wrong)
 
@@ -159,14 +159,14 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 | Relationships and grudges | Affinity (-100 to +100) from each character to each person and faction; parent factions that inherit relationships; characters can switch factions | Grudges passed to relatives and friends (family / friend links on top) |
 | Memory that fades | Deeds and witnesses: NPCs remember what they see; short-term and long-term memories that expire (default 5 min / 1 hr, up to 50) | Game-time durations (days to years) |
 | Memory that can be wrong | Rumors and gossip: NPCs share memories; each rumor carries a confidence that drops as it passes on, weighted by trust in the teller | Rumors that change *who* gets blamed ("the Bikers" becomes "outsiders") |
-| Personality affects reactions | Personality traits that judge deeds by how well they fit; PAD emotions (pleasure, arousal, dominance) | Mapping to our Temperament and Outlook |
+| Personality affects reactions | Personality traits that judge deeds by how well they fit; PAD emotions (pleasure, arousal, dominance) | Mapping to our Moral Compass and Outlook |
 | Secrets found out later | A deed only counts once someone witnesses it or hears the rumor | Timing it years later; the "found out" event |
 | Group simulation, encounters, formation stages, tribute, splits | Not covered (Love/Hate tracks feelings, not what groups do) | All ours |
 
 ## 8. Systems this needs (not built yet)
 
 - Off-screen group simulation: groups choose destinations and times, and encounters only happen when choices overlap
-- Group-vs-group encounter resolution using both groups' Temperaments, numbers and needs
+- Group-vs-group encounter resolution using both groups' Moral Compasses, numbers and needs
 - Faction formation stages (strangers, a loose group, an organized faction) and splits / leadership changes
 - Tribute / vassal relationships between groups
 - NPC memory that fades and can be wrong; relationships and grudges passed to relatives and friends (start from Love/Hate deeds, rumors and affinity, section 7; ZTopia MemoryBook / Relationships not ported yet)

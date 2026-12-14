@@ -1,6 +1,6 @@
 # Trait Categories: Judgment Calls
 
-> **Update 2026-11-01 (Sean's review):** Optimistic (#5) and Cautious (#6) are retired, because the outlook and temperament already cover them. The Endurance trait (#4) is now **Hardy** (+1 Endurance). Lucky / Unlucky (#2) and Keen Eyes / Sharp Hearing (#3) now carry stat modifiers (+1 Luck / -1 Luck / +1 Awareness).
+> **Update 2026-11-01 (Sean's review):** Optimistic (#5) and Cautious (#6) are retired, because the outlook and Moral Compass already cover them. The Endurance trait (#4) is now **Hardy** (+1 Endurance). Lucky / Unlucky (#2) and Keen Eyes / Sharp Hearing (#3) now carry stat modifiers (+1 Luck / -1 Luck / +1 Awareness).
 
 > **Rule (Sean 2026-11-01):** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
 
@@ -47,7 +47,7 @@ Group defaults:
 3. **Senses → Condition.** This covers Keen Eyes, Sharp Hearing, Night Blind and Deaf, which are all physical. Keen Eyes and Sharp Hearing could be Talent if you want them trainable.
 4. **Body builds → Condition.** Fast, Slow, Heavy, Light, Tough, Fragile and the Endurance trait (which shares its name with the stat) go here, since there's no "Physical" category.
 5. **Optimistic → Personality.** It overlaps the Expectation outlook (Optimistic / Realistic / Pessimistic / Fatalistic). It may belong in Outlook only.
-6. **Reckless, Cautious and Overconfident → Personality.** They overlap the Bold-Cautious temperament scale, so they could become starting temperament leans instead.
+6. **Reckless, Cautious and Overconfident → Personality.** They overlap the Bold-Cautious Moral Compass scale, so they could become starting Moral Compass leans instead.
 7. **Negative skill traits → Habit, not Talent.** These are habits that can improve:
    - Butter Fingers, All Thumbs, Jury Rigger, Wasteful Builder, Over-Engineer, Broken Tools
    - Tent Tangle, Wet Wood, Leaky Roof, Trap Trigger, Knot Mess

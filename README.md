@@ -44,7 +44,7 @@ _Screenshots and clips go in [Media/](Media/). Add a YouTube link here._
 | Audio | Sound triggers |
 | Camera | Camera control and capture tools |
 | Combat | Melee, ranged, crossbow, grabbing, carrying, momentum, hit feel |
-| Character | Survivor stats, Temperament, Outlook, traits, fears, wounds, afflictions and remedies |
+| Character | Survivor stats, Moral Compass, Outlook, traits, fears, wounds, afflictions and remedies |
 | Factions | Faction home bases and relationships |
 | History | Scripted history events and the Moral Compass meters |
 | IK | Foot grounding |

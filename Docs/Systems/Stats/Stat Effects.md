@@ -16,7 +16,7 @@ All 77 survivor prefabs (and Grim in FireTest) were converted from the old 1-20 
 A gain multiplies by (1 + bonus/100): 0.35 at 1, 1.8 at 10. A cost multiplies by (1 - bonus/100): 1.65 at 1, 0.2 at 10.
 Formulas written before the curve (shield, kickback, grab break, carry/push) still use their own straight-line math, noted below.
 
-Traits can add to a stat (TraitDefinition Stat Modifiers, added in `CharacterStats.Get`), but only these trait assets carry one (2026-11-01, Sean): Keen Eyes +1 Awareness, Sharp Hearing +1 Awareness, Hardy (was the "Endurance" trait) +1 Endurance, Lucky +1 Luck, Unlucky -1 Luck. The modifier changes the effective stat (Get / Check / formulas, clamped 1-10); the base value and points spent are unchanged. 183 traits (Optimistic and Cautious retired 2026-11-01: Outlook / temperament cover them).
+Traits can add to a stat (TraitDefinition Stat Modifiers, added in `CharacterStats.Get`), but only these trait assets carry one (2026-11-01, Sean): Keen Eyes +1 Awareness, Sharp Hearing +1 Awareness, Hardy (was the "Endurance" trait) +1 Endurance, Lucky +1 Luck, Unlucky -1 Luck. The modifier changes the effective stat (Get / Check / formulas, clamped 1-10); the base value and points spent are unchanged. 183 traits (Optimistic and Cautious retired 2026-11-01: Outlook / Moral Compass cover them).
 Level-ups give **1 point per level** (was 2 on the 1-20 scale); AI survivors spend theirs at random (weighted by traits), the player in the Stat Points panel.
 
 ## Summary
@@ -121,8 +121,8 @@ Personal triggers per character - the same event hits some far harder (e.g. seei
 (feeding the Stress meter / gating actions the way Fear of Heights gates ladders).
 Open: what each stress level does, and what happens at 100 (breaking point).
 
-## Temperament and outlook (not 1-10 stats)
-- **Temperament scales** (-1 .. +1): Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious. Read only by dialogue: Ink `lean("Ruthless")`, `nudge(...)`, `check("Bold > 0.3")` (`World/InkDialogue.cs`, `CharacterStats.Check`). No gameplay system reads them yet.
+## Moral Compass and outlook (not 1-10 stats)
+- **Moral Compass scales** (-1 .. +1): Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious. Read only by dialogue: Ink `lean("Ruthless")`, `nudge(...)`, `check("Bold > 0.3")` (`World/InkDialogue.cs`, `CharacterStats.Check`). No gameplay system reads them yet.
 - **Outlook** (Expectation: Optimistic / Realistic / Pessimistic / Fatalistic; Worldview: Idealist / Realist / Cynic): only `check("outlook:...")` / Requirement lists. Nothing in gameplay yet.
 
 ## Notes

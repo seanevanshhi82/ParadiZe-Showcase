@@ -80,7 +80,7 @@ some survivors (traits decide who shrugs it off).
 **Dogs and cats are NOT a food option.** For most players, Sean included, they're companions, not food. They appear only as story beats, in
 small doses, for tension:
 - **Raiders' camp:** survivors notice what look like canine bones. Someone can point it out, and it hits animal-lover survivors hard
-  (traits / Temperament): they become focused on getting rid of those people.
+  (traits / Moral Compass): they become focused on getting rid of those people.
 - **A flashback:** a father, his young sick child and their dog are trapped in a building for days. While the child sleeps he kills the dog he
   loves to feed them; the child wakes up to food and is told the dog ran off. The child survives, but the father carries it as a trauma (Wound).
 
