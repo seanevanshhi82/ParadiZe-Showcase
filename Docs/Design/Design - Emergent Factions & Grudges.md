@@ -31,6 +31,24 @@ Their future is **not decided when the game starts.** It comes from what happens
 | Outlook: Worldview (Idealist / Realist / Cynic) | What kind of group they want to become |
 | Stress, Fears, Wounds, Hope | Who cracks on the first bad day, who carries it for years |
 
+## 1b. Nudged, not random: every group has an intended path
+
+Groups are **not** entirely random. Each starting group is given a gentle nudge toward the faction we intend it to become, usually by **where it starts**: the group looks around, accepts the new reality and makes the obvious choice to use the place it's in. Left alone, it grows down that logical path.
+
+Random choices and encounters are what can **knock it off** that path. Many different factors (who goes out, where, when, who they meet, who dies) can come together to stop the intended faction from forming. If nothing gets in the way, it develops as planned.
+
+This keeps the system grounded and authorable: we design the factions we want, and the simulation decides whether each one actually gets there.
+
+### Example: the Gearheads
+
+- **Where they start:** a large auto repair shop with a big fenced tow yard. Every parking lot entrance can be closed with tall, heavy chain-link gates.
+- **Why it's a natural safehouse:** a large warehouse of car parts from towed vehicles, a large generator, a couple of big repair bays, and a decent-sized two-story office building that can become places to eat and sleep.
+- **The intended path:** the strangers who shelter there (the group in the gas station example) are given time to accept the situation, organize, and make use of the infrastructure around them. They grow into the **Gearheads**: a faction of skilled mechanics and engineers.
+- **What they offer the player:** once things settle, a useful ally, or at the very least a trading partner that can **repair and upgrade vehicles**.
+- **What can knock them off it:** the Biker encounter (section 2) and its branches. Tribute turns them into starving thieves instead; a bloody fight makes them raiders; the worst case wipes them out before the Gearheads ever exist.
+
+To do: add the Gearheads (and the other planned factions) to the Love/Hate faction database.
+
 ## 2. The worked example: the gas station
 
 1. Strangers shelter from the Infected in the same building. They're unorganized, but agree a few of them must go out for food.
