@@ -18,6 +18,7 @@ The game started as an earlier prototype and moved to its current Unity project 
 | [Master Design: Character, History & Society](Design/Master%20Design%20-%20Character,%20History%20&%20Society.md) | 🔨 In progress | History events and the Moral Compass meters run in the current project ([Scripts/History](../Scripts/History/)). Relationships and society systems are being ported. |
 | [Faction Base Camp](Design/Faction-Base-Camp-Design.md) | 🔨 In progress | Faction home bases are in ([Scripts/Factions](../Scripts/Factions/)). Settlement rules are being ported. |
 | [Emergent Factions & Grudges](Design/Design%20-%20Emergent%20Factions%20%26%20Grudges.md) | 📋 Designed | Factions grow from frightened strangers instead of spawning ready-made; grudges pass to relatives and friends after permanent deaths. |
+| [Food & Survival Resources](Design/Design%20-%20Food%20%26%20Survival%20Resources.md) | 📋 Designed | Lowcountry water, the pool farm, crops, livestock, fishing and fish weirs, trapping, hunting, wild plants, and the infrastructure that improves them. |
 | [Living Wilderness](Design/Living%20Wilderness.md) | 🔨 In progress | Animal behaviour is in ([Scripts/Animals](../Scripts/Animals/)). Wildlife ambience is planned. |
 
 ## Systems

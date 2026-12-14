@@ -55,17 +55,21 @@ To do: add the Gearheads (and the other planned factions) to the Love/Hate facti
 
 Certain areas of the map are marked as **faction sites**. Each has pros and cons: natural or already-built defenses, and better or worse access to resources (water, food, fuel, parts, medicine). Survivors who reach a site early, and avoid the bad luck, look at what's around them and naturally build the faction that place suggests. A site's pros and cons also decide what that faction is good at, what it trades, and what it lacks.
 
+### Other possible faction sites (ideas)
+
+- **The Savannah River:** the real SC / GA border and the region's largest fresh water, near a city. A faction holding a crossing or a stretch of the river would matter to everyone on both sides.
+
 ### Example: the May River Runners
 
-- **Where they start:** Alljoy Boat Landing on the May River (Bluffton, SC), where the river opens toward the sea.
+- **Where they start:** Alljoy Boat Landing on the May River (Bluffton, SC), where the river opens toward Calibogue Sound and the sea.
 - **What's on hand:** dozens of boats, rafts and ships, and even a couple of yachts docked along the river.
 - **The intended path:** they use the **water itself as the wall**. They lash the ships together with shipping rope so nothing drifts apart, then build floating platforms and walkways out of logs and planks between them. Over time it grows into a **floating outpost**.
-- **Resources:** fishing in the river and the sea, and water all around (drinking water needs work; see the note below).
+- **Resources:** fishing and oysters in the river and the sound, and water all around (drinking water needs work; see the note below).
 - **Floating gardens:** eventually they grow crops on rafts of soil that draw water from below, a variation on very old techniques (Aztec chinampas; the true floating gardens of Bangladesh and Lake Inle, Myanmar).
 - **Pros:** the Infected and raiders can't simply walk in; fish; mobility on the water.
 - **Cons:** storms and hurricanes, rot and repair, fire spreading ship to ship, limited fuel and parts, drinking water.
 
-**Realism note (check):** the May River at Alljoy is, as far as we know, a tidal saltwater estuary (famous for oysters) that opens into Calibogue Sound, with fresh water only far upriver. If that holds, fresh water is a real problem the Runners must solve (rain catchment, solar stills, boiling or distilling, trips upriver), and that's good gameplay and a reason to trade.
+**Water in the Lowcountry (Sean + Claude, 2026-12-13):** the May River is a tidal saltwater river inside Bluffton (the SC / GA border is the **Savannah River**, the region's biggest fresh water). Fresh water is **not scarce** in the area: Beaufort County is largely built-up swamp, so streams, ponds and small lakes remain everywhere; the "Plantation" planned communities all have man-made ponds and lakes; dozens of golf courses each have many ponds; there are wells (the area sits on a large aquifer), heavy seasonal rain, and thousands of backyard swimming pools. The Runners still need to collect, carry or treat drinking water (rain catchment, trips ashore), but no one faction can control the region's water.
 
 ## 2. The worked example: the gas station
 
@@ -103,9 +107,9 @@ Guidance only lays the foundation (what the faction *is*: the Runners live on th
 |---|---|
 | A peaceful floating fishing village | Some platforms turned into reinforced, armored bunker-style defenses |
 | Open to traders and travelers | They blockade the mouth of the river and decide who may travel upriver |
-| Share their catch and their know-how | Find it more profitable to lock down the area's largest supply of fresh water and sell access |
+| Share their catch and their know-how | Find it more profitable to control the waterways: who travels by boat, the oyster beds and fishing grounds, the route out to the sound and the coast |
 
-The water itself drives this choice: if the river is salt at the landing and fresh only upriver (see the realism note above), whoever controls the river mouth controls the drinking water. That's a natural path to the hard-line end, and a source of conflict with every faction that needs water.
+The geography drives this choice: in a region of rivers and marsh where the roads are full of Infected, boats are the safest way to travel, so whoever controls the waterways holds real power over every faction that needs to move people or goods.
 
 ## 4. Grudges (our own revenge system)
 
