@@ -61,7 +61,7 @@ He takes his revenge on them, stops suspecting you, and trades with you as norma
 
 ### Suggested meter nudges (Claude's first guess, for Sean to set)
 
-| Choice | Bold-Cautious | Selfless-Selfish | Merciful-Ruthless | Trusting-Suspicious |
+| Choice | Cautious-Bold | Selfish-Selfless | Ruthless-Merciful | Suspicious-Trusting |
 |---|---|---|---|---|
 | A: rush in, save the wife | toward Bold | toward Selfless | (killing the infected child: neutral or slight Ruthless) | - |
 | B: wait | toward Cautious | slight Selfish | - | - |
@@ -87,6 +87,6 @@ The frame-a-neighbour branch keeps playing out for years (up to ~25) after Day 2
 3. **The truth.** He finds out the neighbour wasn't even home when the goods were stolen. What he does depends on who he is by then and whether he learns *who* lied:
    - **Rage:** he learns it was the player and becomes a revenge hunter (grudge system).
    - **Guilt:** he can't place the blame on anyone but himself. He killed a man he knew well and never let him explain. He neglects the farm, production falls, and in the darkest version he takes his own life over a lie the player told 25 years earlier.
-4. **Ripples.** Anyone who knew of or took part in the lie carries it: Stress / Trauma for squad members who helped plant the sacks, Hope loss, and Trusting-Suspicious / Honest-guilt reactions when they hear what happened. The neighbour's family may learn the truth too and turn their grudge from the farmer to the player.
+4. **Ripples.** Anyone who knew of or took part in the lie carries it: Stress / Trauma for squad members who helped plant the sacks, Hope loss, and Suspicious-Trusting / Deceitful-Honest reactions when they hear what happened. The neighbour's family may learn the truth too and turn their grudge from the farmer to the player.
 
 Systems it needs: NPC memory that fades and can be wrong (misplaced blame, details lost in retelling), a "secret found out later" event, grudges / revenge passed to relatives and friends (permanent death; our own design, NOT a copy of the WB Nemesis patent), and long-time-skip events.

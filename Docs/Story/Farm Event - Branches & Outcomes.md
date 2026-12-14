@@ -82,7 +82,7 @@ The four choices escalate in severity.
 | # | Choice | Category | Stat changes |
 |---|---|---|---|
 | 1 | [Accept responsibility] *"Everything happened so fast and I froze. I am truly sorry."* | Kind | +5 Merciful, +5 Honest |
-| 2 | [Drop the bag and run] | Cautious | +10 Cautious, +5 Deceitful (Sean's notes say -10 and -5; confirm) |
+| 2 | [Drop the bag and run] | Cautious | +10 Cautious, +5 Deceitful (dishonorable: running when caught instead of facing it) |
 | 3 | [Deflect blame] *"I tried to help. Then I heard the shot, there just wasn't enough time."* | Harsh | +5 Deceitful, +5 Selfish |
 | 4 | [Throw the sack and draw] | Bold | +5 Bold |
 
@@ -120,8 +120,9 @@ He fires two shots after you as you run. You can't tell if he meant to kill you 
 - Sab is banned from the farm: no entry, no trade, until relations are restored. Sab thinks: *"I don't think he saw
   [Follower]. I bet he'll trade with them."*
 - Sab gains a **negative trait** for fleeing. Not something bland like Cowardice; something like *Runner* (an insult: ran from
-  a fight) or *Cracks Under Pressure*. Name to be set.
-- He failed the supply run, so the people back home lose a little trust in Sab.
+  a fight) or *Cracks Under Pressure*. *(Possible add later.)*
+- He failed the supply run, so the people back home lose some trust in Sab. How much is decided by the planned **mission report**
+  (objective, expected difficulty, resources, casualties, circumstances outside your control), to be designed next.
 - Mr Hill's depression (rolled): **25%** extreme, **50%** middle, **25%** lessened.
 
 ### 3. Deflect blame
@@ -147,7 +148,7 @@ Everything slows down. You throw the sack toward him with one hand and draw with
 |---|---|---|---|
 | [Offer help] *"I'm sorry, but you didn't leave me a choice. [Follower], find something to stop the bleeding. Hurry!"* | Kind | +10 Merciful, +5 Honest, +5 Trusting | **Outcome: He limps, but lives** |
 | [Claim the farm] *"This was your choice, not mine. From now on you work for us. Now we need to fix that leg."* | Harsh | +10 Selfish\*, +5 Ruthless\* | **Outcome: Hostile farmhand** |
-| [Leave him] Sab grabs the bag and walks away. | Harsh | +10 Ruthless, +10 Selfish, +10 Deceitful (Sean: "-10 to the new scale"; see note) | **Outcome: Left to bleed** |
+| [Leave him] Sab grabs the bag and walks away. | Harsh | +10 Ruthless, +10 Selfish, +10 Deceitful (dishonorable) | **Outcome: Left to bleed** |
 | [End it] | Bold | (see below) | **End it** |
 
 For [Offer help] and [Claim the farm]: Mr Hill shouts that there's a first aid kit in the barn, and the follower comes back with it
@@ -164,8 +165,8 @@ help are found. Three causes, each fixable its own way:
 3. **He's slower** with the limp. *Could improve* with a doctor or an herbal remedy for the pain, or experienced new hands who
    pick up the tasks he missed (or half-did on purpose) before much harm is done.
 
-**Outcome: Left to bleed.** **50%** he dies → **Take Over Farm** (when the body is found). **50%** he survives: *outcome to be
-set* (probably hates you forever).
+**Outcome: Left to bleed.** **50%** he dies → **Take Over Farm** (when the body is found). **50%** he survives → **Outcome: Banned**
+(the same as running).
 
 ### End it
 
@@ -228,17 +229,25 @@ There's lots more to explore here for other events like this.
 
 ## Moral Compass changes from this event
 
-- **New fifth scale, locked: Deceitful – Honest.** Sean's rule: the negative end on the left, the positive end on the right.
-- **Proposed sixth scale: Cold – Compassionate** (Cold / Blunt ↔ Understanding / Empathetic). Not locked. It tracks the tone and
-  intent of what Sab says, which also lets each choice's short label (like [Offer condolences] or [Answer bluntly]) tell the
-  system what the reply means.
-- **Choice colours on the charts** (Claude's proposal): Red = Bold, Yellow = Cautious, Green = Kind (Merciful, Honest,
-  Compassionate), Purple = Harsh (Ruthless, Selfish, Deceitful, Cold).
+The Moral Compass is now **six scales**, the more negative end on the left (locked 2026-12-14):
+
+| Scale | Covers |
+|---|---|
+| Cautious – Bold | Taking risks or avoiding them |
+| Ruthless – Merciful | What you do to people at your mercy |
+| Selfish – Selfless | Who you put first |
+| Suspicious – Trusting | How readily you believe and rely on others |
+| Deceitful – Honest | Lying, keeping or breaking your word, and honorable vs dishonorable conduct (running when caught, leaving a wounded man) |
+| Cold – Compassionate | The tone and intent of what you say (Cold / Blunt ↔ Understanding / Empathetic) |
+
+**Short choice labels.** In conversation, the boxes under the message show a short label like **[Offer condolences]** or **[Answer
+bluntly]**, not the full line, and Sab says the full line out loud, so the player doesn't read it twice. Each label carries a hidden
+intent that tells the Moral Compass and other systems what the reply meant.
+
+**Choice colours on the charts:** Red = Bold, Yellow = Cautious, Green = Kind (Merciful, Honest, Compassionate), Purple = Harsh
+(Ruthless, Selfish, Deceitful, Cold).
 
 ## Open questions
 
-1. [Leave him] and [Drop the bag and run] push toward the new scale, but neither is really a lie. They're dishonorable more than
-   dishonest. Keep "Honest", or widen the name to fit honour too?
-2. [Leave him], 50% he survives: what happens?
-3. [Drop the bag and run]: the trait's name, and how much trust home loses.
-4. Placeholder values (\*) on the first choice and [Claim the farm].
+1. Placeholder values (\*) on the first choice and [Claim the farm].
+2. The mission report: how trust changes when a run fails or succeeds.

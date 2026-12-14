@@ -24,16 +24,16 @@ Their future is **not decided when the game starts.** It comes from what happens
 
 | System | What it decides for a group |
 |---|---|
-| Moral Compass: Trusting-Suspicious | Who warms to the group, who never does, who leaves |
-| Moral Compass: Bold-Cautious | Who volunteers for the supply run, how they react when threatened |
-| Moral Compass: Selfless-Selfish / Merciful-Ruthless | Sharing food, abandoning the weak, shooting first |
+| Moral Compass: Suspicious-Trusting | Who warms to the group, who never does, who leaves |
+| Moral Compass: Cautious-Bold | Who volunteers for the supply run, how they react when threatened |
+| Moral Compass: Selfish-Selfless / Ruthless-Merciful | Sharing food, abandoning the weak, shooting first |
 | Outlook: Expectation (Optimistic... Fatalistic) | "It'll blow over" vs adapting fast vs giving up |
 | Outlook: Worldview (Idealist / Realist / Cynic) | What kind of group they want to become |
 | Stress, Fears, Wounds, Hope | Who cracks on the first bad day, who carries it for years |
 
 > **Duplicate Reference from (Master Design - Character, History & Society)**
-> **Moral Compass**: four sliding scales for how a survivor makes decisions: Bold-Cautious, Selfless-Selfish,
-> Merciful-Ruthless, Trusting-Suspicious. **Outlook:** Expectation (Optimistic, Realistic, Pessimistic, Fatalistic) + Worldview
+> **Moral Compass**: six sliding scales for how a survivor makes decisions: Cautious-Bold, Ruthless-Merciful,
+> Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate. **Outlook:** Expectation (Optimistic, Realistic, Pessimistic, Fatalistic) + Worldview
 > (Idealist, Realist, Cynic). **Stress** (0-100: Steady, Tense, Strained, Fraying, Breaking Point), **Hope** (0-100, "can tomorrow be
 > better?"), hidden **Trauma**. **Wounds** are long-term psychological injuries (Survivor's Guilt, Broken Trust...).
 

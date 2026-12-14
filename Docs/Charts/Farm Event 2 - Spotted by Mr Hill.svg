@@ -120,8 +120,8 @@
 <text x="1460" y="1295" font-size="14" font-weight="bold" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">Left to bleed.</text>
 <text x="1460" y="1312" font-size="14" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">50%: he dies</text>
 <text x="1460" y="1330" font-size="14" font-weight="bold" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">→ Take Over Farm</text>
-<text x="1460" y="1348" font-size="14" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">50%: he survives</text>
-<text x="1460" y="1365" font-size="14" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">(outcome to be set)</text>
+<text x="1460" y="1348" font-size="14" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">50%: he survives:</text>
+<text x="1460" y="1365" font-size="14" font-weight="normal" fill="#2a2520" text-anchor="middle" dominant-baseline="middle">Banned, as if you ran</text>
 <circle cx="1700" cy="960" r="110" fill="#2f4d68" stroke="#1c3247" stroke-width="3"/>
 <text x="1700" y="941" font-size="15" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="middle">I should have</text>
 <text x="1700" y="960" font-size="15" font-weight="normal" fill="#fff" text-anchor="middle" dominant-baseline="middle">shot you on sight,</text>

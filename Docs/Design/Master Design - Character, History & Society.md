@@ -44,11 +44,11 @@ Sean's "Locked Survivor Structure", recorded by Claude.
 - **13 stats (1-10, 5 = average):** Strength, Reflexes, Agility, Endurance, Dexterity, Awareness, Book Smarts, Street Smarts, Resolve, Composure, Influence, Immunity, Luck.
   - **Resolve** = "I keep going": fear and panic resistance, sticking with hard tasks, resisting surrender, continuing under pain.
   - **Composure** = "I keep my cool": accuracy under pressure, mistakes, outbursts, precision.
-- **Moral Compass (four scales):** Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious.
-  - 📋 **Fifth scale, Deceitful-Honest** (locked 2026-12-14): lying, keeping or breaking your word, doing right by the dead.
-  - 📋 **Proposed sixth, Cold-Compassionate**: the tone and intent of what you say (Cold / Blunt ↔ Understanding / Empathetic). It also lets
-    short choice labels like [Offer condolences] tell the system what a reply means.
-  - New scales put the negative end on the left and the positive on the right.
+- **Moral Compass (six scales, the more negative end on the left):** Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate.
+  - The first four are in the game. 📋 **Deceitful-Honest** and **Cold-Compassionate** were added 2026-12-14 from the farm event.
+  - **Deceitful-Honest:** lying, keeping or breaking your word, and honorable vs dishonorable conduct.
+  - **Cold-Compassionate:** the tone and intent of what you say (Cold / Blunt ↔ Understanding / Empathetic). It also lets short choice
+    labels like [Offer condolences] tell the system what a reply means.
 - **Outlook:**
   - Expectation: Optimistic / Realistic / Pessimistic / Fatalistic
   - Worldview: Idealist / Realist / Cynic

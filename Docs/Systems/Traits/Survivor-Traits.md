@@ -106,7 +106,7 @@
 |---|---|---|---|
 | 14 | Claustrophobic | Stress rises in tight spaces. | RoofHider indoors |
 | 18 | Reckless | Takes risks for speed; higher injury chance. |  |
-| 19 | Cautious | Moves safer and slower; avoids more danger. **RETIRED 2026-11-01: use the Bold-Cautious Moral Compass** |  |
+| 19 | Cautious | Moves safer and slower; avoids more danger. **RETIRED 2026-11-01: use the Cautious-Bold Moral Compass** |  |
 | 21 | Paranoid | Spots threats early; trusts slowly. |  |
 | 46 | Anxious | Stress builds faster. |  |
 | 47 | Calm | Stress rises slowly. |  |

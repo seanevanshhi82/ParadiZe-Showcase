@@ -47,7 +47,7 @@ Group defaults:
 3. **Senses → Condition.** This covers Keen Eyes, Sharp Hearing, Night Blind and Deaf, which are all physical. Keen Eyes and Sharp Hearing could be Talent if you want them trainable.
 4. **Body builds → Condition.** Fast, Slow, Heavy, Light, Tough, Fragile and the Endurance trait (which shares its name with the stat) go here, since there's no "Physical" category.
 5. **Optimistic → Personality.** It overlaps the Expectation outlook (Optimistic / Realistic / Pessimistic / Fatalistic). It may belong in Outlook only.
-6. **Reckless, Cautious and Overconfident → Personality.** They overlap the Bold-Cautious Moral Compass scale, so they could become starting Moral Compass leans instead.
+6. **Reckless, Cautious and Overconfident → Personality.** They overlap the Cautious-Bold Moral Compass scale, so they could become starting Moral Compass leans instead.
 7. **Negative skill traits → Habit, not Talent.** These are habits that can improve:
    - Butter Fingers, All Thumbs, Jury Rigger, Wasteful Builder, Over-Engineer, Broken Tools
    - Tent Tangle, Wet Wood, Leaky Roof, Trap Trigger, Knot Mess

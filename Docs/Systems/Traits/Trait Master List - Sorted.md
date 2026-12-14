@@ -5,7 +5,7 @@
 Generated 2026-11-01 from the trait assets (`Assets/-Data/Traits`, the **Kind** field). **183 traits** in 6 categories, plus **5 Fears**.
 **(?)** = my judgment call, open to change. The reasons are in [Trait Categories - Judgment Calls](Trait%20Categories%20-%20Judgment%20Calls.md).
 To move a trait, set its Kind in the Inspector.
-**2026-11-01:** Optimistic and Cautious retired (Outlook Expectation / Bold-Cautious Moral Compass cover them; old checks still work). Stat-in-disguise traits now carry stat modifiers (Keen Eyes, Sharp Hearing, Hardy, Lucky, Unlucky). The original numbered list with groups is `Docs/Survivor-Traits.md`.
+**2026-11-01:** Optimistic and Cautious retired (Outlook Expectation / Cautious-Bold Moral Compass cover them; old checks still work). Stat-in-disguise traits now carry stat modifiers (Keen Eyes, Sharp Hearing, Hardy, Lucky, Unlucky). The original numbered list with groups is `Docs/Survivor-Traits.md`.
 
 | Category | What it means | Count |
 |---|---|---|

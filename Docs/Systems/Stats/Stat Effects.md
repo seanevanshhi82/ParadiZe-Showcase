@@ -122,7 +122,7 @@ Personal triggers per character - the same event hits some far harder (e.g. seei
 Open: what each stress level does, and what happens at 100 (breaking point).
 
 ## Moral Compass and outlook (not 1-10 stats)
-- **Moral Compass scales** (-1 .. +1): Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious. Read only by dialogue: Ink `lean("Ruthless")`, `nudge(...)`, `check("Bold > 0.3")` (`World/InkDialogue.cs`, `CharacterStats.Check`). No gameplay system reads them yet.
+- **Moral Compass scales** (-1 .. +1): the code has the first four, named Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious. The design now has six, written negative end first (Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate); Deceitful-Honest and Cold-Compassionate aren't in code yet. Read only by dialogue: Ink `lean("Ruthless")`, `nudge(...)`, `check("Bold > 0.3")` (`World/InkDialogue.cs`, `CharacterStats.Check`). No gameplay system reads them yet.
 - **Outlook** (Expectation: Optimistic / Realistic / Pessimistic / Fatalistic; Worldview: Idealist / Realist / Cynic): only `check("outlook:...")` / Requirement lists. Nothing in gameplay yet.
 
 ## Notes

@@ -17,9 +17,9 @@ Status key: ✅ in the game · 🔨 in progress · 📋 designed, not built.
 ("can I keep going?"), Composure ("can I stay in control?"), Influence ("will others follow me?"), Immunity, Luck. Survivors level up and
 spend points. *Full: Master Design - Character, History & Society.*
 
-**Moral Compass** ✅: four sliding scales for how a survivor naturally makes decisions: **Bold-Cautious,
-Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious**. 📋 A fifth, **Deceitful-Honest**, is designed (keeping your word,
-lying, burying the dead; from the farm event), and a sixth, **Cold-Compassionate**, is proposed. New scales put the negative end on the left. Choices push them over time (lying and framing push toward Suspicious). They shape
+**Moral Compass** ✅: six sliding scales for how a survivor naturally makes decisions, the more negative end on the left:
+**Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate**. The first four are in the game; Deceitful-Honest (lying, keeping your word, honorable conduct) and
+Cold-Compassionate (the tone and intent of what you say) are 📋 designed. Choices push them over time (lying pushes toward Deceitful). They shape
 dialogue, decisions, relationships and breaking points. *Full: Master Design.*
 
 **Outlook** ✅: how a survivor interprets events. **Expectation** (Optimistic, Realistic, Pessimistic, Fatalistic) plus **Worldview**
