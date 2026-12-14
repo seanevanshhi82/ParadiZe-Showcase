@@ -1,5 +1,7 @@
 # Design Documents: Status
 
+**New here?** [Core Concepts: Quick Reference](Core%20Concepts%20-%20Quick%20Reference.md) explains every system these docs mention (Temperament, Outlook, Stress, Fears, Noise, factions, grudges...) on one page. Inside the docs, boxes marked **Duplicate Reference from (...)** repeat a short definition where it matters.
+
 The game started as an earlier prototype and moved to its current Unity project with a new character and animal controller. Systems from the prototype are being carried over one at a time, so some documents say **"built"** about work that lives in the prototype and is still being ported.
 
 | Status | Meaning |

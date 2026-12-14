@@ -31,6 +31,13 @@ Their future is **not decided when the game starts.** It comes from what happens
 | Outlook: Worldview (Idealist / Realist / Cynic) | What kind of group they want to become |
 | Stress, Fears, Wounds, Hope | Who cracks on the first bad day, who carries it for years |
 
+> **Duplicate Reference from (Master Design - Character, History & Society)**
+> **Temperament** (the "Moral Compass"): four sliding scales for how a survivor makes decisions: Bold-Cautious, Selfless-Selfish,
+> Merciful-Ruthless, Trusting-Suspicious. **Outlook:** Expectation (Optimistic, Realistic, Pessimistic, Fatalistic) + Worldview
+> (Idealist, Realist, Cynic). **Stress** (0-100: Steady, Tense, Strained, Fraying, Breaking Point), **Hope** (0-100, "can tomorrow be
+> better?"), hidden **Trauma**. **Wounds** are long-term psychological injuries (Survivor's Guilt, Broken Trust...).
+
+
 ## 1b. Nudged, not random: every group has an intended path
 
 Groups are **not** entirely random. Each starting group is given a gentle nudge toward the faction we intend it to become, usually by **where it starts**: the group looks around, accepts the new reality and makes the obvious choice to use the place it's in. Left alone, it grows down that logical path.

@@ -76,6 +76,12 @@ Systems this needs that don't exist yet: Stress / trauma (see Docs/Stat Effects.
 
 The frame-a-neighbour branch keeps playing out for years (up to ~25) after Day 2. Nothing here is decided at the start: it runs off the farmer's memory, temperament and what he finds.
 
+> **Duplicate Reference from (Design - Emergent Factions & Grudges)**
+> **Grudges:** death is permanent, but grudges aren't. Kill someone, and their relatives, friends or group may come for you; Temperament
+> decides whether they hunt, confront, forgive or wait. **Fading memory:** people keep the point but lose details, so blame can land on the
+> wrong person and doubt can grow over the years. **Love/Hate** (plugin) tracks who witnessed what, memories, rumors and affinity.
+
+
 1. **The killing.** The farmer finds the planted sacks (or is pointed to them), snaps, and kills the neighbour, whom he blames for his wife's and daughter's deaths. The neighbour's family / friends now hold a grudge too, aimed at the farmer (the wrong target for the theft, the right one for the killing).
 2. **Doubt.** As the years pass the farmer's certainty fades (memory blurs, details don't add up). Small events can feed it: someone mentions the neighbour was away that day, an old trade record, a witness.
 3. **The truth.** He finds out the neighbour wasn't even home when the goods were stolen. What he does depends on who he is by then and whether he learns *who* lied:

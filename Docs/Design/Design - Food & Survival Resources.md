@@ -174,6 +174,14 @@ raised and shaded storehouses.
 
 ## 9. How it ties into other systems
 
+> **Duplicate Reference from (Core Concepts - Quick Reference)**
+> **Noise:** every sound is an event the Infected can hear; louder and longer means more chances to be heard. Traps, bows and nets are quiet.
+> **Afflictions:** injuries and sicknesses that worsen if untreated, cause symptoms (slower, weaker aim, pain, coughing) and can be treated or cured.
+> **Stress / Hope:** Stress 0-100 (Steady to Breaking Point) changes constantly; Hope 0-100 changes over days and weeks.
+> **Faction sites** (from Design - Emergent Factions & Grudges): map areas whose pros and cons nudge a group toward an intended faction,
+> e.g. Alljoy Boat Landing becomes the May River Runners, a floating outpost of lashed-together boats.
+
+
 - **Factions:** food sources shape what a faction becomes (the May River Runners fish; a Plantation pool-farm network; Gearheads trade
   repairs for food). Controlling food is a path to power (see the Runners' hard-line end).
 - **Noise:** guns attract the Infected; traps, bows and nets don't.
