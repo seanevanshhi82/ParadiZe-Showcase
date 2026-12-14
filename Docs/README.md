@@ -19,6 +19,7 @@ The game started as an earlier prototype and moved to its current Unity project 
 | [Faction Base Camp](Design/Faction-Base-Camp-Design.md) | 🔨 In progress | Faction home bases are in ([Scripts/Factions](../Scripts/Factions/)). Settlement rules are being ported. |
 | [Emergent Factions & Grudges](Design/Design%20-%20Emergent%20Factions%20%26%20Grudges.md) | 📋 Designed | Factions grow from frightened strangers instead of spawning ready-made; grudges pass to relatives and friends after permanent deaths. |
 | [Food & Survival Resources](Design/Design%20-%20Food%20%26%20Survival%20Resources.md) | 📋 Designed | Lowcountry water, the pool farm, crops, livestock, fishing and fish weirs, trapping, hunting, wild plants, and the infrastructure that improves them. |
+| [Character Moments](Design/Design%20-%20Character%20Moments.md) | 📋 Designed | Small funny or human moments that come from traits (the "shhh", the dropped cup, the candy bar), plus a few hand-placed ones. |
 | [Living Wilderness](Design/Living%20Wilderness.md) | 🔨 In progress | Animal behaviour is in ([Scripts/Animals](../Scripts/Animals/)). Wildlife ambience is planned. |
 
 ## Systems
