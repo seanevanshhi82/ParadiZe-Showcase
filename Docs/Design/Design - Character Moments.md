@@ -10,7 +10,7 @@ Most moments are **emergent**: a trait combination + a situation (quiet, danger 
 Infected hear it. A few are **hand-placed** in tense story scenes, using the same characters, so they feel in character rather than scripted.
 
 
-> **Duplicate Reference from (Core Concepts - Quick Reference)**
+> **Duplicate Reference from (Core Concepts; Characters - Quick Reference; Factions & Relationships - Quick Reference)**
 > **Noise:** every sound is an event the Infected can hear; louder and longer means more chances. **Stress** (0-100) rises for everyone nearby.
 > **Love/Hate:** tracks how people feel about each other (affinity); rude or careless moments cost affinity, less with close friends.
 > **Traits used here:** Chatty (talks more, attracts attention), Clumsy (drops things, makes noise), Oblivious (can't read the room:

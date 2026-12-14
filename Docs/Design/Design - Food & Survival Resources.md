@@ -174,7 +174,7 @@ raised and shaded storehouses.
 
 ## 9. How it ties into other systems
 
-> **Duplicate Reference from (Core Concepts - Quick Reference)**
+> **Duplicate Reference from (Characters - Quick Reference; Core Concepts; Factions & Relationships - Quick Reference)**
 > **Noise:** every sound is an event the Infected can hear; louder and longer means more chances to be heard. Traps, bows and nets are quiet.
 > **Afflictions:** injuries and sicknesses that worsen if untreated, cause symptoms (slower, weaker aim, pain, coughing) and can be treated or cured.
 > **Stress / Hope:** Stress 0-100 (Steady to Breaking Point) changes constantly; Hope 0-100 changes over days and weeks.

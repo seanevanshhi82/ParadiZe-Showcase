@@ -2,7 +2,7 @@
 // ZTopia had SurvivorMovement, CharacterStats, CharacterParts, HistoryManager and Relationships; ParadiZe characters are Malbers MAnimals.
 // These are small stand-ins with only what the runner calls, so the event data and runner stay as they were.
 //   SurvivorMovement: added at runtime to a cast member's MAnimal; scripted walks pause its AI control while they run.
-//   CharacterStats:   event meters (four temperament scales, prototype scales, stress). Added at runtime when a meter / stress step needs it.
+//   CharacterStats / CharacterParts: 2026-12-13 replaced by the full ZTopia ports in Assets/-Scripts/-Character (stand-ins removed here).
 //   HistoryManager:   keeps flags and logs the event record (optional - put one in the scene to see flags in the Inspector).
 using System;
 using System.Collections.Generic;
@@ -94,89 +94,6 @@ namespace ItsNotSoBad
         private void OnDisable() { ResumeAI(); }
     }
 
-    public enum Compare { AtLeast, AtMost, Above, Below, Equal, NotEqual }
-
-    public enum Temperament { BoldCautious = 0, SelflessSelfish = 1, MercifulRuthless = 2, TrustingSuspicious = 3 }
-
-    /// <summary> Event meters for one character (ZTopia's CharacterStats, cut to what the event uses). </summary>
-    public class CharacterStats : MonoBehaviour
-    {
-        [Serializable] public class ScalePoints { public string name; public float points; public ScalePoints(string n, float p) { name = n; points = p; } }
-
-        [Header("Temperament (-1..+1)")]
-        [Range(-1f, 1f)] public float boldCautious, selflessSelfish, mercifulRuthless, trustingSuspicious;
-        [Header("Prototype scales (points)")]
-        public List<ScalePoints> prototypeScales = new List<ScalePoints>();
-        [Header("Stress")]
-        [Range(0f, 100f)] public float stress = 0f;
-        [Min(0f)] public float stressResistance = 1f;
-        [Min(0f)] public float stressRecovery = 1f;
-        [Tooltip("Stress points lost per second when not held.")] [Min(0f)] public float recoveryPerSecond = 0.5f;
-        [NonSerialized] public bool holdStressRecovery;
-
-        public void AddStress(float by) { stress = Mathf.Clamp(stress + by, 0f, 100f); }
-
-        private void Update()
-        {
-            if (!holdStressRecovery && stress > 0f) stress = Mathf.Max(0f, stress - recoveryPerSecond * stressRecovery * Time.deltaTime);
-        }
-
-        public float Get(Temperament t)
-        {
-            switch (t) { case Temperament.SelflessSelfish: return selflessSelfish; case Temperament.MercifulRuthless: return mercifulRuthless; case Temperament.TrustingSuspicious: return trustingSuspicious; default: return boldCautious; }
-        }
-
-        public void Set(Temperament t, float v)
-        {
-            v = Mathf.Clamp(v, -1f, 1f);
-            switch (t) { case Temperament.SelflessSelfish: selflessSelfish = v; break; case Temperament.MercifulRuthless: mercifulRuthless = v; break; case Temperament.TrustingSuspicious: trustingSuspicious = v; break; default: boldCautious = v; break; }
-        }
-
-        public void Nudge(Temperament t, float by) => Set(t, Get(t) + by);
-
-        public void NudgeScale(string word, float points)
-        {
-            if (string.IsNullOrEmpty(word)) return;
-            string w = word.Trim();
-            foreach (var e in prototypeScales) if (e != null && string.Equals(e.name, w, StringComparison.OrdinalIgnoreCase)) { e.points += points; return; }
-            prototypeScales.Add(new ScalePoints(w, points));
-        }
-
-        public static bool TryParseLean(string word, out Temperament t, out float sign)
-        {
-            t = Temperament.BoldCautious; sign = 0f;
-            switch ((word ?? "").Replace(" ", "").ToLowerInvariant())
-            {
-                case "bold": sign = -1f; return true;
-                case "cautious": sign = 1f; return true;
-                case "selfless": t = Temperament.SelflessSelfish; sign = -1f; return true;
-                case "selfish": t = Temperament.SelflessSelfish; sign = 1f; return true;
-                case "merciful": t = Temperament.MercifulRuthless; sign = -1f; return true;
-                case "ruthless": t = Temperament.MercifulRuthless; sign = 1f; return true;
-                case "trusting": t = Temperament.TrustingSuspicious; sign = -1f; return true;
-                case "suspicious": t = Temperament.TrustingSuspicious; sign = 1f; return true;
-            }
-            return false;
-        }
-    }
-
-    public static class CharacterParts
-    {
-        /// <summary> T on the character (its MAnimal root or anywhere under it). CharacterStats is added to the root when missing. </summary>
-        public static T Get<T>(GameObject g) where T : Component
-        {
-            if (g == null) return null;
-            var c = g.GetComponentInParent<T>(); if (c != null) return c;
-            c = g.GetComponentInChildren<T>(); if (c != null) return c;
-            if (typeof(T) == typeof(CharacterStats))
-            {
-                var a = g.GetComponentInParent<MAnimal>(); if (a == null) a = g.GetComponentInChildren<MAnimal>();
-                return (a != null ? a.gameObject : g).AddComponent<T>();
-            }
-            return null;
-        }
-    }
-
     public static class Relationships
     {
         public static string IdOf(Transform t) => t != null ? t.name : "";
@@ -185,6 +102,10 @@ namespace ItsNotSoBad
     /// <summary> Stand-in for ZTopia's history: keeps flags and the last event records (no save yet). </summary>
     public class HistoryManager : MonoBehaviour
     {
+        /// <summary> The one in the scene (null if none). CharacterStats "flag:" checks read it. </summary>
+        public static HistoryManager Instance { get { if (instance == null) instance = FindFirstObjectByType<HistoryManager>(); return instance; } }
+        private static HistoryManager instance;
+
         public List<string> flags = new List<string>();
         [TextArea] public List<string> records = new List<string>();
 

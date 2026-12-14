@@ -1,6 +1,6 @@
 # Design Documents: Status
 
-**New here?** [Core Concepts: Quick Reference](Core%20Concepts%20-%20Quick%20Reference.md) explains every system these docs mention (Temperament, Outlook, Stress, Fears, Noise, factions, grudges...) on one page. Inside the docs, boxes marked **Duplicate Reference from (...)** repeat a short definition where it matters.
+**New here?** Start with [Core Concepts](Core%20Concepts%20-%20Quick%20Reference.md), then the two reference sheets: [Characters](Characters%20-%20Quick%20Reference.md) (stats, Temperament, traits, fears, Stress) and [Factions & Relationships](Factions%20%26%20Relationships%20-%20Quick%20Reference.md) (Love/Hate, squads, emergent factions, grudges). Inside the docs, boxes marked **Duplicate Reference from (...)** repeat a short definition where it matters.
 
 The game started as an earlier prototype and moved to its current Unity project with a new character and animal controller. Systems from the prototype are being carried over one at a time, so some documents say **"built"** about work that lives in the prototype and is still being ported.
 
