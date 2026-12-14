@@ -39,6 +39,8 @@ Random choices and encounters are what can **knock it off** that path. Many diff
 
 This keeps the system grounded and authorable: we design the factions we want, and the simulation decides whether each one actually gets there.
 
+**Why not 100% random:** a fully random system could grow a faction that has nothing to do with where it formed, like a group at a boat landing that never uses the water. The nudge keeps every faction a logical fit for its surroundings.
+
 ### Example: the Gearheads
 
 - **Where they start:** a large auto repair shop with a big fenced tow yard. Every parking lot entrance can be closed with tall, heavy chain-link gates.
@@ -48,6 +50,22 @@ This keeps the system grounded and authorable: we design the factions we want, a
 - **What can knock them off it:** the Biker encounter (section 2) and its branches. Tribute turns them into starving thieves instead; a bloody fight makes them raiders; the worst case wipes them out before the Gearheads ever exist.
 
 To do: add the Gearheads (and the other planned factions) to the Love/Hate faction database.
+
+### How the nudge works: faction sites
+
+Certain areas of the map are marked as **faction sites**. Each has pros and cons: natural or already-built defenses, and better or worse access to resources (water, food, fuel, parts, medicine). Survivors who reach a site early, and avoid the bad luck, look at what's around them and naturally build the faction that place suggests. A site's pros and cons also decide what that faction is good at, what it trades, and what it lacks.
+
+### Example: the May River Runners
+
+- **Where they start:** Alljoy Boat Landing on the May River (Bluffton, SC), where the river opens toward the sea.
+- **What's on hand:** dozens of boats, rafts and ships, and even a couple of yachts docked along the river.
+- **The intended path:** they use the **water itself as the wall**. They lash the ships together with shipping rope so nothing drifts apart, then build floating platforms and walkways out of logs and planks between them. Over time it grows into a **floating outpost**.
+- **Resources:** fishing in the river and the sea, and water all around (drinking water needs work; see the note below).
+- **Floating gardens:** eventually they grow crops on rafts of soil that draw water from below, a variation on very old techniques (Aztec chinampas; the true floating gardens of Bangladesh and Lake Inle, Myanmar).
+- **Pros:** the Infected and raiders can't simply walk in; fish; mobility on the water.
+- **Cons:** storms and hurricanes, rot and repair, fire spreading ship to ship, limited fuel and parts, drinking water.
+
+**Realism note (check):** the May River at Alljoy is, as far as we know, a tidal saltwater estuary (famous for oysters) that opens into Calibogue Sound, with fresh water only far upriver. If that holds, fresh water is a real problem the Runners must solve (rain catchment, solar stills, boiling or distilling, trips upriver), and that's good gameplay and a reason to trade.
 
 ## 2. The worked example: the gas station
 
