@@ -173,7 +173,7 @@
 
 | # | Trait | What it does | Ties into (existing code) |
 |---|---|---|---|
-| 8 | Clumsy | Drops items and makes noise more often. | footstep noise |
+| 8 | Clumsy | Drops items and makes noise more often. Even simple tasks ("hand me a cup") can fumble (~1 in 4 for a bad case); the failed catch smacks it away to bounce across the floor. | footstep noise, Impact noise on drops, fragile items break |
 | 29 | Agile | Quieter movement and better dodges. | SurvivorDefense dodge, footsteps |
 | 85 | Loud Breather | Makes more noise while moving. | Noise |
 | 86 | Silent | Quieter actions. | footstep noise, awareness visibility |

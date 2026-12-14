@@ -185,7 +185,7 @@ To move a trait, set its Kind in the Inspector.
 - **Bug Magnet** (?) - Attracts insects at camps.
 - **Buoyant** (?) - Floats easier; less stamina swimming.
 - **Clotter** - Bleeds less.
-- **Clumsy** (?) - Drops items and makes noise more often.
+- **Clumsy** (?) - Drops items and makes noise more often. *Detail (2026-12-13):* even simple tasks ("hand me a cup") can fumble, about 1 in 4 for a bad case. The failed catch makes it worse: the item gets smacked with the other hand, flies a few feet and bounces across the floor. A dropped item makes an Impact noise (bad near Infected); fragile items can break.
 - **Cramp Prone** (?) - Muscle cramps while swimming.
 - **Deaf** (?) - Misses sounds; less startled.
 - **Dense Bones** - Resists breaks; heavier.
