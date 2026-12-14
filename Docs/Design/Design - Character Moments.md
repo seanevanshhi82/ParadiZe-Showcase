@@ -24,7 +24,8 @@ Everyone is frozen and holding their breath. A short **crinkle**. You turn: she'
 She's pulling out a candy bar, and while everyone stares in shock she keeps opening it **very slowly**, about ten crinkles with tense
 pauses between each. Later: *"I was hungry, and I didn't want to wait a couple of minutes for them to move further away."*
 - **Mechanic:** a hungry survivor while hiding may snack. Each crinkle is a small noise; opening it slowly makes many small noises instead of
-  one quick one, so trying to be careful is worse.
+  one quick one. Slowing down only **stretches the disruption out**: more noises over a longer time means more chances for the Infected
+  to hear, and longer for everyone's nerves. Trying to be careful is worse.
 - **Reactions:** squad members' Stress goes up with each crinkle; affinity toward her drops a little (less for close friends who know her).
 
 ## Ideas to add
