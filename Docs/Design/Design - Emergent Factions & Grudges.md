@@ -89,11 +89,24 @@ Survivors remember like people do: the point stays, the details drift.
 | Shadow of Mordor (Nemesis) | Enemies remember and change | Individuals, not groups |
 | State of Decay | Enclaves of survivors | Already formed, waiting in their building for the player |
 
-## 7. Systems this needs (not built yet)
+## 7. Built on Love/Hate (Pixel Crushers)
+
+Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, `Assets/Plugins/Pixel Crushers/LoveHate`), which the project already uses (`FactionHomeBase.cs`, the Character Setup window). Love/Hate keeps track of how people and factions feel about each other; we expand and supplement it with our own scripts and systems where it stops.
+
+| Need | What Love/Hate already gives us | What we add |
+|---|---|---|
+| Relationships and grudges | Affinity (-100 to +100) from each character to each person and faction; parent factions that inherit relationships; characters can switch factions | Grudges passed to relatives and friends (family / friend links on top) |
+| Memory that fades | Deeds and witnesses: NPCs remember what they see; short-term and long-term memories that expire (default 5 min / 1 hr, up to 50) | Game-time durations (days to years) |
+| Memory that can be wrong | Rumors and gossip: NPCs share memories; each rumor carries a confidence that drops as it passes on, weighted by trust in the teller | Rumors that change *who* gets blamed ("the Bikers" becomes "outsiders") |
+| Personality affects reactions | Personality traits that judge deeds by how well they fit; PAD emotions (pleasure, arousal, dominance) | Mapping to our Temperament and Outlook |
+| Secrets found out later | A deed only counts once someone witnesses it or hears the rumor | Timing it years later; the "found out" event |
+| Group simulation, encounters, formation stages, tribute, splits | Not covered (Love/Hate tracks feelings, not what groups do) | All ours |
+
+## 8. Systems this needs (not built yet)
 
 - Off-screen group simulation: groups choose destinations and times, and encounters only happen when choices overlap
 - Group-vs-group encounter resolution using both groups' Temperaments, numbers and needs
 - Faction formation stages (strangers, a loose group, an organized faction) and splits / leadership changes
 - Tribute / vassal relationships between groups
-- NPC memory that fades and can be wrong; relationships and grudges passed to relatives and friends (ZTopia MemoryBook / Relationships, not ported yet)
+- NPC memory that fades and can be wrong; relationships and grudges passed to relatives and friends (start from Love/Hate deeds, rumors and affinity, section 7; ZTopia MemoryBook / Relationships not ported yet)
 - "Secret found out later" events and long time skips
