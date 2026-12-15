@@ -212,6 +212,51 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 
 - Make sure the 50-memory cap can't push out a historic or life-changing memory.
 
+### Memory performance plan (Sean + Claude, 2026-12-15) 📋
+
+With 1,000+ characters, memory has to be cheap. Simply raising Love/Hate's 50-memory cap means every character checks a bigger
+list every 2 seconds, everywhere on the map. (All 251 current character prefabs use the default 50; none of our scripts change
+it.) Instead, three parts work together:
+
+**1. Active memories and an archive (Sean's idea).**
+- Each person keeps a small **active** set: the ~50 memories Love/Hate is working with right now.
+- Everything else goes into an **archive**: unlimited, saved with the game, filed by **who, where and what** each memory involves.
+- Meeting someone, arriving somewhere, holding an item (Mike's hat) or reaching a date (an anniversary) **loads** the related
+  memories into the active set. Memories that don't apply right now are **unloaded** back to the archive: put away, not forgotten.
+  These are the same kinds of triggers that open a [flashback](Flashback%20System.md), so the two can share one trigger list.
+- Rumors are only shared from active memories, so people gossip about what's relevant to whoever is in front of them.
+- Historic and life-changing memories live in the archive permanently, so the cap can never push them out.
+- **Time keeps passing in the archive:** a reloaded memory ages by however long it was put away.
+- **Keeping saves small:** old, minor memories are compressed over time ("traded with the Runners 14 times" becomes one memory).
+  Historic and life-changing memories are never compressed.
+
+**2. Distance decides how often a character checks (Love/Hate's LOD).**
+Pixel Crushers' **LOD Manager** sorts characters into distance bands around the player, and Love/Hate's memory check already slows
+down for each band further out. It isn't set up in the project yet. Proposed bands:
+
+| Distance from the player | Checks memory |
+|---|---|
+| Nearby (same area) | Every 2 seconds |
+| Same town | Every 30 seconds |
+| Towns away | Every 10 minutes |
+
+**3. Spread the work: a random offset for every character.**
+Everyone in a band checks on the same schedule, but each character starts at a **random point** in that window, so they never all
+check at once. 900 far-away characters on a 10-minute schedule works out to about 1-2 checks a second: smooth, with no stutter.
+New characters just get their own random offset; nobody manages groups by hand.
+
+**Wake-ups: far away, unless something needs them.** A far-away character catches up right away when:
+- **news arrives** (a convoy or traveler brings a rumor into their settlement);
+- **their faction has to decide something** (a raid, a trade, a new leader);
+- **the player is about to arrive** (travel or fast-travel: everyone there catches up before you see them);
+- **something big happens to them** (an attack, a death in the family).
+
+Memories expire by in-game time, so a late or catch-up check gives the same result as checking all along; a forgotten memory
+is just cleared a little later, where nobody can see it.
+
+**Cost, in short:** the archive costs some save space and a little work at the moments it's needed; the constant background cost
+stays small and doesn't grow with the number of characters on the map.
+
 ## 8. Systems this needs (not built yet)
 
 - Off-screen group simulation: groups choose destinations and times, and encounters only happen when choices overlap
