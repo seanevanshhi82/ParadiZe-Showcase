@@ -16,3 +16,13 @@ The notion of one united country breaks, because everything is so disconnected i
 
 *Proposal (Claude):* rival "real" governments are a natural source of factions, envoys, taxes, conscription and propaganda for the
 settlements, and a good use of the rumor system: each one tells its own version of who's in charge.
+
+## The world grows with you (Sean, 2026-12-15)
+
+- **Early on, every road is jammed** with abandoned cars. Getting from one spot to another is hard.
+- **Early trade is tiny and local:** someone bringing fish from the May River raft town a little way down the road to the high
+  school or the hotel. Even short trips like that are dangerous.
+- **Over the years, roads are cleared.** People push wrecks and obstacles aside until some highways (not all) are clear enough for a
+  fairly dependable **transit system** between settlements.
+- **Cleared roads bring raiders.** The same highways give clever raider gangs places to set **ambushes**. Out on the road, in most of
+  the country, **raiders are a bigger threat than the infected**.
