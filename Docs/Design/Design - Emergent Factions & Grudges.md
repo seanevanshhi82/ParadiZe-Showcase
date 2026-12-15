@@ -130,7 +130,7 @@ The geography drives this choice: in a region of rivers and marsh where the road
   - **Spy for them:** go undercover in another group and sabotage it from the inside.
   - Proof of a skill they need, or a reputation that fits who they are.
 - **Joining can be forced.** Example: a biker gang (to be designed) that's trying to subjugate people. If you submit to the subjugation and work for them, you have technically joined their faction.
-- **Allies are playable.** Anyone allied with you can be switched to, played and taken out in your squads. That's why around 700 of the 1,000+ characters can become playable under the right conditions, with plans to push that past 1,000.
+- **Allies are playable.** Anyone allied with you can be switched to, played and taken out in your squads. That's how the game reaches its goal of 1,000+ playable characters. The only real limit is how many models can be made in Meshy each month, and close to 1,000 already exist.
 
 ## 4. Grudges (our own revenge system)
 

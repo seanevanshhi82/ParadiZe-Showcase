@@ -21,7 +21,13 @@ When a character you control is bitten and turns, you don't lose them: you keep 
 - **The old life still shows.** A turned character might drift toward home, or toward someone they loved. This could tie into
   wounds, fears and memories.
 
-**Open questions**
-1. A short, special moment (the minutes after turning, then back to your survivor), or a mode you can stay in as long as you like?
-2. Is there any way back, or is turning always the end of that character's human life?
-3. How does it count? Keep it separate from the "playable characters" number, so nobody feels the count was padded.
+**Sean's answers (2026-12-15)**
+- **How long:** you play the infected until that infected body dies. Then control returns to your survivor.
+- **Evolving:** a turned character might eventually evolve into different infected types. A fun side addition.
+- **Using it on purpose:** players can make the most of a character's death: lead a horde away from their survivors, or
+  straight toward an enemy.
+- **Not counted:** kept separate from the "playable characters" number, so nobody feels the count was padded.
+
+**Still open**
+1. Is there any way back, or is turning always the end of that character's human life?
+2. Which infected types could a turned character evolve into, and what makes it happen?
