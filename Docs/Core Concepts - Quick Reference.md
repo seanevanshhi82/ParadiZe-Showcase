@@ -17,6 +17,8 @@ purely right, no character who's purely a hero or a villain. (Sean, 2026-12-15.)
 - **The truth has victims too.** Exposing someone guilty often harms innocent people who love them.
 - **People rise and fall.** Flashbacks show people at their worst and at their best, and the road between.
 
+**The whole game is about change and choice.** Enemies today, allies tomorrow; the world is a very strange place. (Sean, 2026-12-15.)
+
 ## The two reference sheets
 
 - **[Characters: Quick Reference](Characters%20-%20Quick%20Reference.md):** a single survivor: stats, Moral Compass,
