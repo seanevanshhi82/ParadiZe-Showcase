@@ -121,6 +121,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
   aren't cities anyone controls: they're about **controlling the port**, plus what little land could be secured around it.
 - **Asheville, North Carolina** (Blue Ridge mountains; home region or Appalachia, *to confirm*): a settlement that isn't densely
   packed, but **spread out across the neighboring mountains**. The home of the "mountain people".
+- **Cherokee, North Carolina** (near Asheville, at the edge of the Great Smoky Mountains): a settlement built by the **Eastern Band of
+  Cherokee Indians** around the casino area. *(Details to come.)*
 - **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
   port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
