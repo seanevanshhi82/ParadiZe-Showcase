@@ -40,6 +40,16 @@ This round is when the fake evacuation is called.
 - The few successful first-round subjects turn out to be **immune to the second strain**.
 - They're formed into a force to try to exterminate the growing horde.
 
+## Bites, natural immunity and turning (Sean, 2026-12-15)
+
+- **About 20% of people are naturally immune** to the virus.
+- **Immune doesn't mean safe.** A bite wound can still get infected and kill you. And far more often, someone who gets bitten is
+  simply eaten: the infected swarm and overwhelm them.
+- **Nobody knows if they're one of the 20%.** If you're bitten, the people around you may kill you just in case you turn. Over
+  the 25 years, a lot of people who would have been fine were killed for that reason.
+- **Turning happens in stages**, and caught early enough, it can sometimes be **cured**.
+- *Open:* is this 20% the same immunity as the first-round subjects above, or a different kind?
+
 ## The "cure"
 
 - Weeks after the event, the corporation announces a cure and hands out large doses in major population centres.

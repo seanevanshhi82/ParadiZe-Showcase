@@ -29,5 +29,6 @@ When a character you control is bitten and turns, you don't lose them: you keep 
 - **Not counted:** kept separate from the "playable characters" number, so nobody feels the count was padded.
 
 **Still open**
-1. Is there any way back, or is turning always the end of that character's human life?
+1. ~~Is there any way back?~~ **Answered (Sean, 2026-12-15):** yes, in some cases, if it's caught early enough: turning
+   happens in stages. About 20% of people are naturally immune (see Outbreak Lore).
 2. Which infected types could a turned character evolve into, and what makes it happen?
