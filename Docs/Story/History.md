@@ -210,6 +210,9 @@ no army can easily cross them.
 - **Security, funding and tolls.** Every stop has its own **security force**, receives **funds from the regions**, and some collect
   **tolls**. Everyone understands how important they are.
 - **The lock keepers** on the Mississippi are part of the same system: the river's version of the diner stops.
+- **The diner arms race.** The diners are one of the perks of the dangerous job of running convoys, so regions go out of their way to
+  **throw money at them**. They compete to outdo each other, hoping more convoys pick **their** diner, and the trade route it's on,
+  over a rival's, funneling more trade into their area.
 
 **Diners already modeled** (character folders in the Unity project). *Which place each belongs to is Claude's guess, to confirm:*
 
