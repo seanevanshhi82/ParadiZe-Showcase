@@ -115,6 +115,10 @@ region. Each region holds **a few large settlements**. Major ones so far:
   between, between the coast and the mountains, **picked one or the other** and moved there, leaving the middle mostly empty.
   - **"Mostly empty"** means no large settlements. Just like today, you'll find small groups everywhere: a single family or a few
     families living off the grid, away from people, ruling their little patch like kings, free of anyone else's rules or laws.
+  - **Discoverable:** you can find these little groups and family clans and **add them to your map**, as possible untapped markets
+    to trade with.
+- **Gulf Coast ports: New Orleans and Houston.** An outpost **outside New Orleans**, and another at **Houston**. Like Savannah, these
+  aren't cities anyone controls: they're about **controlling the port**, plus what little land could be secured around it.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
