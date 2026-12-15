@@ -81,6 +81,10 @@ are kept outside. Part of the reason is a **strict quarantine for new arrivals**
 is 26,400 feet, or about **660 containers end to end** (about 1,320 stacked two high). One ship has enough for the whole wall many
 times over, even if most of the cargo is lost or kept for its contents.
 
+**10. The north end, 25 years later.** With the bridge gone, no new hordes can reach the island, so the infected left on it were a
+**fixed number**. Over 25 years they've been whittled down: killed out of necessity, **hunted** for sport, caught in traps and pits.
+By 2051 the north end is **relatively safe**. Not every last one is gone, but there are too few left to be a real problem.
+
 ## Places outside the main wall
 
 **The high school (Hilton Head Island).** The real school sits toward the north side of the island, outside the main wall. Most
