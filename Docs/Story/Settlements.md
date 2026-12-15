@@ -67,6 +67,14 @@ The **north end** still has infected, and is mostly evacuated.
 - Especially early, when the wall was short, people **made homes in the containers**: a patchwork shanty town, but on a beach, and
   still a pretty nice place to live.
 
+**8. Room to grow.** With thousands of containers left over, the wall can later be made **taller** and the containers used to build
+**larger structures**.
+
+**9. No infected inside, in living memory.** None of the big settlements have had an infected problem in recent memory: the infected
+are kept outside. Part of the reason is a **strict quarantine for new arrivals**.
+- Hilton Head keeps it on-brand: a **sectioned-off stretch of beach with one hotel** is the quarantine zone. New arrivals spend their
+  first week (about) there, already enjoying the vacation, before they're allowed into the rest of the settlement.
+
 **The math (Claude):** the biggest container ships carry about 24,000 TEU, roughly **12,000 forty-foot containers**. A 5-mile wall
 is 26,400 feet, or about **660 containers end to end** (about 1,320 stacked two high). One ship has enough for the whole wall many
 times over, even if most of the cargo is lost or kept for its contents.
