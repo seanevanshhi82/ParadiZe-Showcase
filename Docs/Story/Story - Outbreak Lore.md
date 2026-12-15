@@ -51,7 +51,13 @@ This round is when the fake evacuation is called.
 - *Open:* is this 20% the same immunity as the first-round subjects above, or a different kind?
 - **The CDC broadcast.** Early on, an emergency radio broadcast is heard: the CDC believes about 20% of the population is immune,
   and asks people to report anyone who was bitten, in the hope of making a cure. Within a year of the outbreak, the CDC is long gone.
-- **Sab is immune.** He gets bitten early in the story, in a flashback, and doesn't turn.
+- **Sab is immune.** He gets bitten early in the story, in a flashback, and doesn't turn. He isn't shot because he's only around
+  people who know him, and it's so early that nobody is sure how any of it works yet.
+- **Humanity learned the rules slowly.** In the first days people had only seen a handful of infected, and nobody was even calling
+  them zombies yet. A bite didn't mean "kill them before they turn" to anyone. How to deal with the infected was learned at different
+  rates in different parts of the country, passed from group to group or learned the hard way, never a fact everyone just knew.
+  *Design note (Claude):* this can run on the same rumor and memory systems as everything else: a group that has never seen a
+  turning doesn't know to fear a bite until someone tells them, or until it happens to them.
 
 ## The "cure"
 
