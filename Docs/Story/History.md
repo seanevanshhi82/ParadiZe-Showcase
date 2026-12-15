@@ -199,3 +199,35 @@ no army can easily cross them.
 - The **Virginia bunker government** sits in the Mid-Atlantic, and **NORAD** (Cheyenne Mountain, Colorado) on the edge of the Mountain
   West, looking out over the Dead Plains: an East/West split between the two governments.
 - *Open:* what keeps the Dead Plains' infected from drifting **south into Texas and the Gulf Coast**, or **north into Canada**?
+
+## The diner network: how trade keeps moving (Sean, 2026-12-15)
+
+- **Rest stops that grew up.** Trade runs on a chain of stops that began as little more than **secured rest stops**, where convoys
+  could safely refuel and make repairs. Many have since grown into **high-class resort areas**.
+- **Every one is different**, but all of them have a **retro diner** that feels pulled straight from the 1950s, known for the best
+  food around, and some have drive-in movies.
+- **Free for registered convoy crews.**
+- **Security, funding and tolls.** Every stop has its own **security force**, receives **funds from the regions**, and some collect
+  **tolls**. Everyone understands how important they are.
+- **The lock keepers** on the Mississippi are part of the same system: the river's version of the diner stops.
+
+**Diners already modeled** (character folders in the Unity project). *Which place each belongs to is Claude's guess, to confirm:*
+
+| Diner | Might belong to |
+|---|---|
+| Crystal Caverns Cafe | the Crystal Caverns, Kentucky |
+| The Overpass Diner | the highway city, DC |
+| Salt Flats Cafe | Salt Lake City |
+| Mile High Diner | Denver / the I-70 terminal |
+| The Riverboat, Vicks Lounge | the Mississippi, Vicksburg |
+| The Anchor | Norfolk, or a port |
+| Black Gold Diner, Lonestar Cafe | Houston, Texas |
+| Foamtown Brewery and Cafe | Asheville |
+| Golden Horseshoe Casino | Cherokee |
+| The Lodge | Lake Tahoe |
+| The Last Slice, The Metro Diner | New York |
+| 747 Cafe | the Roswell aircraft boneyard |
+| The Last Stop, The Silo | the edge of the Dead Plains |
+
+Not yet placed: Blue Moon Diner, Bud's, Checked Flag Cafe, Moonlight Drive-Thru, Route 66 Cafe, Stadium Cafe, Starlanes Alley Diner,
+Surfside Shack, The Hill, The Cave, The Hole, The Junction, The Mirage, The Pit Stop, The Sandtrap.
