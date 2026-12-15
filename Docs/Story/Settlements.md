@@ -85,6 +85,12 @@ times over, even if most of the cargo is lost or kept for its contents.
 **fixed number**. Over 25 years they've been whittled down: killed out of necessity, **hunted** for sport, caught in traps and pits.
 By 2051 the north end is **relatively safe**. Not every last one is gone, but there are too few left to be a real problem.
 
+**Story hook: the "zombie safari" (Sean, 2026-12-15).** A parody of real-world canned trophy hunts, where a rich tourist pays to
+"hunt a lion" that never had a chance. An NPC runs a zombie-hunting tour business. The brochure promises sneaking through the wilds
+of the north end, stalking and fighting the infected. The reality: you stand **on top of the wall with a rifle** and shoot a zombie
+**trapped in a pit** in front of you. It's a staged kill, sold to wealthy visitors who want to say they hunted a zombie, and it's
+nothing like the adventure they paid for.
+
 ## Places outside the main wall
 
 **The high school (Hilton Head Island).** The real school sits toward the north side of the island, outside the main wall. Most
