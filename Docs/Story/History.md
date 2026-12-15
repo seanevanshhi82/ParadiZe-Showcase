@@ -164,6 +164,9 @@ grow a large share of the food for the surviving groups.
   - **The outliers.** That's true of most people, especially in the later years. But there will be **many exceptions**, above all in
     the chaos of the early days: people who saw the whole world as **theirs for the taking**. Those outliers make great **rivals** to
     drive the story forward.
+  - **Why raiders never win.** Not everyone is tired or enlightened: there are still raiders, thieves, gangs and highwaymen. But their
+    **unwillingness to conform** shuts them out of ever gaining real power or resources. However talented they are and however well
+    they plan, if your whole life is moving, striking and running, *what do you ever own or control beyond what fits in your truck?*
 - **The president hides.** The unelected president almost never leaves the bunker. He spends his time sending out radio broadcasts,
   and later videos, assuring everyone that things will be okay and that the government is still working.
 
