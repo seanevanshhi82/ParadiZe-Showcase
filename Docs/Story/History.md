@@ -92,6 +92,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
   Claude's guess, since it's naval: the Naval Academy at Annapolis.)*
   - **Loyal on paper.** Officially, nearly every ship and base is tied to the old government or to Norfolk. Crews who didn't want to
     serve the old government were smart enough to **stay quiet**: no base has ever declared that it doesn't support the old guard.
+    One that did would be **taken out at once, and its leaders replaced**.
   - **No enemy in sight.** Part of why there have been no wars: there's simply no enemy to point the guns at.
   - **The real authority, unofficially.** Norfolk's naval forces quietly see themselves as the true authority in the area: they're
     the only power that isn't hiding underground.
