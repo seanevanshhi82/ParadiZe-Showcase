@@ -49,6 +49,9 @@ This round is when the fake evacuation is called.
   the 25 years, a lot of people who would have been fine were killed for that reason.
 - **Turning happens in stages**, and caught early enough, it can sometimes be **cured**.
 - *Open:* is this 20% the same immunity as the first-round subjects above, or a different kind?
+- **The CDC broadcast.** Early on, an emergency radio broadcast is heard: the CDC believes about 20% of the population is immune,
+  and asks people to report anyone who was bitten, in the hope of making a cure. Within a year of the outbreak, the CDC is long gone.
+- **Sab is immune.** He gets bitten early in the story, in a flashback, and doesn't turn.
 
 ## The "cure"
 
