@@ -139,6 +139,15 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **Roswell, New Mexico** (near the edge of the Dead Plains): not a real settlement. Flat, open ground with no natural barriers. What
   you find there are a few **off-grid families** living among the UFO museums, **waiting for the aliens to come and pick them up**.
   *(Comic relief. Claude: they could also turn out to be right about the corporation.)*
+- **The Mississippi River route** (Sean): a settlement at the **north end** and one at the **south end**, with smaller outposts along
+  the way, using the river for safe transport and trade. *Claude's picks, to confirm:* north at **Minneapolis–St. Paul** (the head of
+  navigation), south at **Vicksburg** (high bluffs, a famous fortress city; links down to the New Orleans outpost), and **St. Louis**
+  (where the Missouri joins) as a middle hub.
+  - **The lock keepers** (Sean): the upper river has a chain of about 29 locks and dams. They don't run themselves: operators move the
+    gates and valves with powered machinery, though the water itself moves by gravity, so modest power (a generator, solar, or the
+    dam's own flow) keeps one going. Each lock is crewed by a couple of keepers, **aligned with the transport convoys**, who make sure
+    trade keeps moving, working **coordinated rotating month-long shifts**, a bit like lighthouse keepers.
+  - *Claude:* each lock is a chokepoint worth controlling. A broken or seized lock stalls the whole river and makes a natural quest.
 - **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
   port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
