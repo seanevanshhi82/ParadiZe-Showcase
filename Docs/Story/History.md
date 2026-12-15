@@ -10,6 +10,9 @@ The notion of one united country breaks, because everything is so disconnected i
   and government people who survived in a **Cold War bunker system in Virginia**, built to ride out an attack.
 - **NORAD, inside Cheyenne Mountain,** eventually **breaks away** and creates its own version of the government.
 - **Lots of places have their own government.** Some are just figureheads, with limited control over a small area.
+- **The power vacuum breeds self-made leaders.** With no real authority left, plenty of self-aggrandizing people declare themselves
+  leaders of people who never chose them: presidents, governors, generals and kings of a few streets. (Jason naming himself Acting
+  Principal is the same thing on a small scale.)
 
 *Proposal (Claude):* rival "real" governments are a natural source of factions, envoys, taxes, conscription and propaganda for the
 settlements, and a good use of the rumor system: each one tells its own version of who's in charge.
