@@ -4,6 +4,10 @@
 > each ending in [Farm Event: Branches & Outcomes](Farm%20Event%20-%20Branches%20%26%20Outcomes.md). Sab's, Mr Hill's and Kay's lines are the exact lines from that doc.
 > Lines that doc only paraphrases (Mr Hill's promise in *Kay lives*, the first aid kit) are written in here. (Sean + Claude, 2026-12-14.)
 
+**Who goes:** Lucy and Bex both live in the apartment, but one has to stay back with the rescued child, so only one goes to the
+farm. These pages are for when **Lucy** goes. If **Bex** goes instead, she is the witness, and her pages are still to be written in
+her own voice.
+
 **Idea:** in the game these become a **log book of eyewitness accounts** of what you've done. A follower who saw it writes it down,
 and the player (or other characters) can read it later. The witness only knows what they saw, so a rolled result shows up as a
 **Later** note added on a later day.
