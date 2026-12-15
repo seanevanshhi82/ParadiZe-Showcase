@@ -104,8 +104,12 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **California:** the big cities were lost; locals call them **the Concrete Jungle**. The exceptions:
   - **San Francisco**, the one big city that made it: partly luck, partly using its position on a **peninsula** to create
     **choke points**, which were eventually **sealed off**;
-    they refused to destroy the iconic **Golden Gate Bridge**, and blocked it instead with abandoned cars, buses and the like;
-  - a pair of settlements at **Napa Valley** and **Lake Tahoe** *(details to come)*.
+    they refused to destroy the iconic **Golden Gate Bridge**, and blocked it instead with abandoned cars, buses and the like
+    (Hilton Head had two bridges, so blowing one up was an easier choice);
+  - a pair of settlements at **Napa Valley** and **Lake Tahoe**, roughly 3 hours' drive apart, that work together. The road between
+    them runs through mountains and huge stretches of forest, very defensible terrain. **Napa** is a valley with only a few ways in,
+    hemmed by ridges on both sides. **Tahoe** sits high in the Sierra Nevada, reached only by a handful of mountain passes, and winter
+    snow closes those passes for part of the year, a seasonal wall. *(Sean visited both; geography checked by Claude.)*
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
