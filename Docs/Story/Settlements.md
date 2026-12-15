@@ -17,9 +17,53 @@ Hilton Head starts out the same way as everything else.
 **Most named places are locations inside a settlement,** not settlements of their own. The **high school** is protected inside
 Hilton Head's walls. The port enclave, the flotilla and the rest are places within their regions.
 
+## Hilton Head: how the wall came up (Sean, 2026-12-15)
+
+**1. Cutting the island off.** Hilton Head is an island with two bridges. In the early days one is **blockaded** (the one that leads
+to the south end, the big tourist area) and the other, larger one is **blown apart**. No more infected can march across, but the
+ones already on the island stay. People live in small fortified buildings; the rest of the island is still dangerous.
+
+**2. The container ship (a few years later).** A radio call is picked up from a container ship trying to reach the port of Savannah.
+The crew took in a raft of refugees they found floating; the refugees were infected and the crew turned. The last survivor is the
+**cook** (or someone like him), who has no idea how to steer it. Plans are argued over:
+- go out by boat and **take the ship**, with its huge cargo; or
+- **trick him** into turning onto **Coligny Beach**, so it runs aground and spills its containers.
+
+Whichever way it goes, the ship ends up **beached at Coligny**.
+
+**3. The first wall.** The containers become a **U-shaped wall** around the Coligny Beach area and one of the hotels, running from the
+water on one side of the beach back to the water further down. This is the first safe zone, and later the heart of Hilton Head's
+tourism.
+
+**4. The trench.** Stacking containers high is hard, so instead they **dig a trench about 10 feet deep** in front of the wall, which
+adds 10 feet to its height. Because of the high water table the trench **fills with water**, and since it connects to the ocean it
+**rises and falls with the tides**.
+
+**5. The gators.** Local **alligators** move into the trench by choice: the food supply never runs out. Salt water is bad for them,
+so they can't live there forever, but with limited exposure, going in and out, they stay for long stretches. (This is the
+"Gator Trench Story", one of Hilton Head's local legends.)
+
+**6. The big wall: half the island.** The wall is extended in a line of about **5 miles or less**, from Coligny Beach to where the
+flyover bridge meets the south end of the island on **Palmetto Bay Road**. That cuts the island almost in half and secures:
+- **Sea Pines Plantation**, with thousands of homes;
+- the whole **beachfront**: luxury resorts, condos, higher-end properties;
+- many **shops, businesses and restaurants**: room to live and work.
+
+The **north end** still has infected, and is mostly evacuated.
+
+**7. More than a wall.**
+- In places it's stacked **one or two containers high**, as people find easier ways to move them.
+- The top is a **battlement** for patrols.
+- Especially early, when the wall was short, people **made homes in the containers**: a patchwork shanty town, but on a beach, and
+  still a pretty nice place to live.
+
+**The math (Claude):** the biggest container ships carry about 24,000 TEU, roughly **12,000 forty-foot containers**. A 5-mile wall
+is 26,400 feet, or about **660 containers end to end** (about 1,320 stacked two high). One ship has enough for the whole wall many
+times over, even if most of the cargo is lost or kept for its contents.
+
 ## Still to write
 
-- **The walls:** how they come up, and what they enclose. *(Sean to explain.)*
+- **The walls:** Hilton Head is above; Savannah and the others still to come.
 - Does Hilton Head's wall reach the mainland? [Lowcountry Settlements](Story%20-%20Lowcountry%20Settlements.md) puts the high school
   in **Bluffton**.
 - One entry per settlement: what it's like, what it trades, what it needs, and one hook that makes it interesting.
