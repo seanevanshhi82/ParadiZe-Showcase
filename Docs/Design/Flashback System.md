@@ -21,6 +21,9 @@ else's eyes.
 - **Not only origins.** Flashbacks can show any point in the 25 years: the day it began, the year a settlement was founded,
   the night a family was split up.
 - *Proposal:* trust, an anniversary, a place or an object they recognize can also open a flashback later.
+- **Possible later feature: starting one yourself.** You might trigger a flashback on purpose by **telling a certain story
+  to someone**, or while **holding an item** from that time (a hat, a key, a photo). That takes you back to replay that moment.
+  Why you'd want to is still open; it might just be an interesting thing to add later.
 
 ## 3. What a flashback can set
 
