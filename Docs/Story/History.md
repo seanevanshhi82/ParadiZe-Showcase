@@ -73,6 +73,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **The highway city** (Mid-Atlantic, DC area): a city built on top of a huge interstate junction, a web of major highways weaving,
   connecting, and passing over and under each other. *Likely spot (Claude, to confirm):* the **Springfield Interchange** ("the Mixing
   Bowl") in Springfield, Virginia, where I-95, I-395 and the I-495 Capital Beltway meet.
+  - **Why there:** the raised roadways were easy to secure and easy to build on.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
