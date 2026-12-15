@@ -63,6 +63,8 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 region. Each region holds **a few large settlements**. Major ones so far:
 - **Salt Lake City** and the area around it (Mountain West);
 - **Flagstaff, Arizona**, near the Grand Canyon (Desert Southwest);
+- **The Crystal Caverns area** (Appalachia, *exact spot to confirm*): nearly the whole region's population lives **underground**, in
+  abandoned coal mines, newly dug mines and new tunnels.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
