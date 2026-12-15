@@ -110,6 +110,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
     them runs through mountains and huge stretches of forest, very defensible terrain. **Napa** is a valley with only a few ways in,
     hemmed by ridges on both sides. **Tahoe** sits high in the Sierra Nevada, reached only by a handful of mountain passes, and winter
     snow closes those passes for part of the year, a seasonal wall. *(Sean visited both; geography checked by Claude.)*
+- **Carolinas and coastal Georgia** (home region): the vast majority of people live in the **Lowcountry**, on the coast. The region
+  stretches a little further west only because the mountain people prefer to stay in the mountains. Most people from the land in
+  between, between the coast and the mountains, **picked one or the other** and moved there, leaving the middle mostly empty.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
