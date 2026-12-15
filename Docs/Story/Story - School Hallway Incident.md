@@ -1,7 +1,7 @@
 # Story: The School Hallway Incident
 
 > Sean's complete lore record (2026-11-01), moved out of the team-chat notes into its own doc by Claude on 2026-12-15.
-> Reworded into prose and lists; nothing added. Part of the Bluffton high school outpost
+> Reworded into prose and lists; nothing added. Part of the Hilton Head high school outpost
 > ([Lowcountry Settlements](Story%20-%20Lowcountry%20Settlements.md)), and the main example for the
 > [Flashback System](../Design/Flashback%20System.md).
 

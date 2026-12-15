@@ -10,7 +10,9 @@ Sean's background (2026-10-31), recorded by Claude. Design notes only. The story
 - **The ships:** many have fallen into disrepair, and some have become **floating settlements**.
   - Some built **cages below the hull** that hold zombies. Their frantic clawing works as an automatic barnacle-removal system.
 
-## The high school outpost (Bluffton): one of the first outposts
+## The high school outpost (Hilton Head Island): one of the first outposts
+
+*(Corrected 2026-12-15: it's the high school on Hilton Head, not Bluffton.)*
 
 - **The storm shelter:** the high school is used as a shelter during storms, so a lot of people flee there early on.
 - **The principal:** served in the military, and organizes the staff, students and other survivors into a disciplined group.

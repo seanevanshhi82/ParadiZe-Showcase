@@ -74,7 +74,8 @@ times over, even if most of the cargo is lost or kept for its contents.
 ## Still to write
 
 - **The walls:** Hilton Head is above; Savannah and the others still to come.
-- Does Hilton Head's wall reach the mainland? [Lowcountry Settlements](Story%20-%20Lowcountry%20Settlements.md) puts the high school
-  in **Bluffton**.
+- **The high school** is the one on Hilton Head Island (Sean, 2026-12-15), often used as a storm shelter. *Check (Claude):* the real
+  school looks to be mid-island, north of the 5-mile wall line, which would put it in the evacuated north end. Does the wall
+  reach it, does it get a wall of its own, or does it fall later?
 - One entry per settlement: what it's like, what it trades, what it needs, and one hook that makes it interesting.
 - Who governs each one: see [History](History.md).
