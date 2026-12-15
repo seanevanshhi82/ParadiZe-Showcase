@@ -118,6 +118,15 @@ Guidance only lays the foundation (what the faction *is*: the Runners live on th
 
 The geography drives this choice: in a region of rivers and marsh where the roads are full of Infected, boats are the safest way to travel, so whoever controls the waterways holds real power over every faction that needs to move people or goods.
 
+## 3b. You can join any faction, even the villains 📋
+
+*(Sean, 2026-12-15. Designed, not built.)*
+
+- **Any faction can be joined** under the right conditions, including the worst ones: you could side with the people who created the outbreak.
+- **Each faction has its own requirements.** Some want proof of loyalty, a skill they need, or a reputation that fits. Others take you on their terms.
+- **Joining can be forced.** Example: a biker gang (to be designed) that's trying to subjugate people. If you submit to the subjugation and work for them, you have technically joined their faction.
+- **Allies are playable.** Anyone allied with you can be switched to, played and taken out in your squads. That's why nearly all of the 1,000+ characters are playable under the right conditions.
+
 ## 4. Grudges (our own revenge system)
 
 Death is permanent in many cases, so the grudge passes to the people who are left. **Death is permanent, but grudges aren't.**
