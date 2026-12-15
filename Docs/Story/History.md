@@ -63,8 +63,13 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 region. Each region holds **a few large settlements**. Major ones so far:
 - **Salt Lake City** and the area around it (Mountain West);
 - **Flagstaff, Arizona**, near the Grand Canyon (Desert Southwest);
-- **The Crystal Caverns area** (Appalachia, *exact spot to confirm*): nearly the whole region's population lives **underground**, in
-  abandoned coal mines, newly dug mines and new tunnels.
+- **The Crystal Caverns** (Appalachia): **Crystal Cave and Mammoth Cave, Kentucky**, the longest known cave system in the world
+  (400+ miles mapped). Nearly the whole region's population lives **underground**, in the caves, abandoned coal mines, newly dug mines
+  and new tunnels.
+  - **On the region's edge:** secure, and a natural **trade hub** where Appalachia meets its neighbors.
+  - **Safe travel:** moving along the mountains is very safe; the terrain is hard going for the clumsy infected.
+  - **The big project:** a regional civil-engineering effort to one day **connect all the smaller cavern settlements** along the
+    whole mountain range by tunnel.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
