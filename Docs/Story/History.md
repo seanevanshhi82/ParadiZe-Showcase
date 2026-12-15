@@ -59,6 +59,12 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 | Mid-Atlantic | Maryland, Delaware, eastern Virginia, the Chesapeake |
 | **Carolinas and coastal Georgia** (home region) | North and South Carolina, coastal Georgia to Savannah: Hilton Head, Bluffton, Parris Island |
 
+**Inside each region.** Regions aren't walled in: only the natural barriers bound them, and there are still infected inside every
+region. Each region holds **a few large settlements**. Major ones so far:
+- **Salt Lake City** and the area around it (Mountain West);
+- **Flagstaff, Arizona**, near the Grand Canyon (Desert Southwest);
+- *(more to come)*
+
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
 trapped there, unable to cross the Rockies to the west, or the heavily wooded, hilly Mid-South to the east.
 
