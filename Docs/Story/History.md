@@ -125,7 +125,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
 
 **Raiders live in the gaps.** The spaces between settlements are where raider groups live. They're **mobile**, moving in vehicles,
 borrowing an abandoned house now and then, but mostly moving on until they find a good spot for an **ambush** or a raid, then
-moving again fairly quickly.
+moving again fairly quickly. More often than not, **they find you**, not the other way round. *(Claude: they're tracked through
+rumors and sightings, not fixed map markers.)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
 trapped there, unable to cross the Rockies to the west, or the heavily wooded, hilly Mid-South to the east.
