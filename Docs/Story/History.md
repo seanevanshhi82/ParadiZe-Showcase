@@ -101,6 +101,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - **Power with no use.** For all their strength, they've found very little they can actually use it for to help.
 - **The Northeast coast** (from Maine down): the region has gone back to its **whaling and fishing roots**. People stick close to the
   coast, with the ocean as a barrier on one side.
+- **California:** the big cities were lost; locals call them **the Concrete Jungle**. The exceptions:
+  - **San Francisco**, the one big city that made it *(details to come)*;
+  - a pair of settlements at **Napa Valley** and **Lake Tahoe** *(details to come)*.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
