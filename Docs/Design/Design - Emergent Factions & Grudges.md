@@ -177,6 +177,41 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 | Secrets found out later | A deed only counts once someone witnesses it or hears the rumor | Timing it years later; the "found out" event |
 | Group simulation, encounters, formation stages, tribute, splits | Not covered (Love/Hate tracks feelings, not what groups do) | All ours |
 
+### Love/Hate memory: a closer look (Claude read the plugin code, 2026-12-15)
+
+**What it already does**
+- **Two memories per person.** Short-term memories change their current mood (PAD). Long-term memories are what they pass on
+  as rumors. When a long-term memory runs out it's forgotten, and the plugin fires a "forgot this deed" event our code can react to.
+- **Strong memories last longer.** How long something is remembered is scaled by how much it changed that person's feelings.
+  Small things fade fast; big things stick. That's our "minor memories fade, strong memories remain" rule, built in.
+- **Trivial things are never stored.** Anything below an importance threshold isn't remembered at all.
+- **A memory cap.** Each person keeps up to 50 memories by default; the oldest are dropped first.
+- **Rumors lose confidence as they spread.** Belief in a rumor = its confidence x your trust in the teller, so third-hand stories
+  weigh less. Hearing the same story again keeps the higher of the two confidences.
+- **Repetition wears off.** The same deed done again has less and less effect.
+- **Saved with the game,** including how long each memory has left.
+
+**What it doesn't do (ours to build)**
+- **Changing the memory itself.** A rumor always keeps who did it and who it was done to. Nothing turns "the Bikers did it" into
+  "outsiders did it", or "Mike saved the school" into "Jason saved the school". The plugin has a slot for our own data on each
+  memory, plus "remembered" and "forgot" hooks, so this can be built on top.
+- **Lies and false memories.** No difference between what happened and what someone believes happened.
+- **Community memory.** Memories belong to single people; there's no shared settlement history (Founder's Day, the Jason myth).
+
+**Time frames: must be tuned (Sean, 2026-12-15)**
+- The defaults are **5 minutes** (short-term) and **1 hour** (long-term) of game time: far too short for a game that spans 25 years.
+- Check that Love/Hate's clock (`GameTime`) follows our in-game clock and time skips. None of our scripts set it yet.
+- *Claude's proposed starting point, to tune in play:*
+
+| Memory | Lasts (for the strongest memories) |
+|---|---|
+| Short-term (mood) | A few in-game days |
+| Long-term, small deeds | Weeks |
+| Long-term, big deeds | Years |
+| Historic events (ripple tier 4: the Farm Event, the Hallway Incident) | Never forgotten; only the details drift (our code) |
+
+- Make sure the 50-memory cap can't push out a historic or life-changing memory.
+
 ## 8. Systems this needs (not built yet)
 
 - Off-screen group simulation: groups choose destinations and times, and encounters only happen when choices overlap
