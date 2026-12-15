@@ -113,6 +113,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **Carolinas and coastal Georgia** (home region): the vast majority of people live in the **Lowcountry**, on the coast. The region
   stretches a little further west only because the mountain people prefer to stay in the mountains. Most people from the land in
   between, between the coast and the mountains, **picked one or the other** and moved there, leaving the middle mostly empty.
+  - **"Mostly empty"** means no large settlements. Just like today, you'll find small groups everywhere: a single family or a few
+    families living off the grid, away from people, ruling their little patch like kings, free of anyone else's rules or laws.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
