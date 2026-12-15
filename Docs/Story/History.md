@@ -128,6 +128,13 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **Cherokee, North Carolina** (near Asheville, at the edge of the Great Smoky Mountains): a settlement built by the **Eastern Band of
   Cherokee Indians** around the casino area. Facing the apocalypse, they welcome the support of being part of a larger region, as
   long as they keep their **independence**.
+- **Los Alamos, New Mexico** (Desert Southwest): the region's main settlement, picked by Sean. *(Claude's notes, to confirm:)* it sits on
+  narrow mesa tops ringed by sheer canyons, with only a few roads up, so it's very defensible; and it's home to a national lab full of
+  scientists and equipment, which could make it the country's best hope for **real cure research**, and a target for the corporation,
+  snake-oil sellers and both governments.
+- **Roswell, New Mexico** (near the edge of the Dead Plains): not a real settlement. Flat, open ground with no natural barriers. What
+  you find there are a few **off-grid families** living among the UFO museums, **waiting for the aliens to come and pick them up**.
+  *(Comic relief. Claude: they could also turn out to be right about the corporation.)*
 - **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
   port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
