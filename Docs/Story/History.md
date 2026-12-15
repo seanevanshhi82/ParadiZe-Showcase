@@ -90,6 +90,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
   army, **the Navy has split**: every ship that's left answers either to the **old government** or to the **Norfolk fleet**. Norfolk
   together with the **base in Maryland** is the **second-strongest power** in the country. *(Which Maryland base: to confirm.
   Claude's guess, since it's naval: the Naval Academy at Annapolis.)*
+  - **Loyal on paper.** Officially, nearly every ship and base is tied to the old government or to Norfolk. Crews who didn't want to
+    serve the old government were smart enough to **stay quiet**: no base has ever declared that it doesn't support the old guard.
+  - **No enemy in sight.** Part of why there have been no wars: there's simply no enemy to point the guns at.
   - **The real authority, unofficially.** Norfolk's naval forces quietly see themselves as the true authority in the area: they're
     the only power that isn't hiding underground.
   - **Power with no use.** For all their strength, they've found very little they can actually use it for to help.
