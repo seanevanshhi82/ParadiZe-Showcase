@@ -74,6 +74,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
   connecting, and passing over and under each other. *Likely spot (Claude, to confirm):* the **Springfield Interchange** ("the Mixing
   Bowl") in Springfield, Virginia, where I-95, I-395 and the I-495 Capital Beltway meet.
   - **Why there:** the raised roadways were easy to secure and easy to build on.
+- **New York City** (Northeast coast): still alive, despite being one of the cities the false "cure" was aimed at. Life is very
+  different now: people live in **communities inside the old skyscrapers**, towers that were once just offices.
+  *Open:* how did New York survive the cure? (People who refused it? Arrivals from outside afterwards?)
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
