@@ -133,6 +133,12 @@ points of view.
 Flashbacks use the **ripple tiers** in
 [Master Design](Master%20Design%20-%20Character%2C%20History%20%26%20Society.md): immediate, near, life stage, historical.
 
+**The map shows only what was known then (Sean, 2026-12-15).** In a flashback you see only what people knew at that time. In
+year 2 there are no trade routes and no distant settlements on your map: the whole map is the **local area, zoomed in**, with a few
+small communities on it: the high school, the people at the hotel, the floating raft town on the May River, the people at Hill's
+Farm, and the apartment. In some scenarios these eventually **merge**. By **2051** the map is the **whole continental United
+States**, with settlements dotted across it.
+
 ## 8. Other flashbacks already planned
 
 - **Kay** appears in later flashbacks after the Farm Event

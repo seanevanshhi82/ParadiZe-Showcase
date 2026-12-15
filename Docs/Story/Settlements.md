@@ -17,6 +17,14 @@ Hilton Head starts out the same way as everything else.
 **Most named places are locations inside a settlement,** not settlements of their own. The **high school** is protected inside
 Hilton Head's walls. The port enclave, the flotilla and the rest are places within their regions.
 
+## The map grows over time
+
+**The map shows only what was known then (Sean, 2026-12-15).** In a flashback you see only what people knew at that time. In
+year 2 there are no trade routes and no distant settlements on your map: the whole map is the **local area, zoomed in**, with a few
+small communities on it: the high school, the people at the hotel, the floating raft town on the May River, the people at Hill's
+Farm, and the apartment. In some scenarios these eventually **merge**. By **2051** the map is the **whole continental United
+States**, with settlements dotted across it.
+
 ## Hilton Head: how the wall came up (Sean, 2026-12-15)
 
 **1. Cutting the island off.** Hilton Head is an island with two bridges. In the early days one is **blockaded** (the one that leads
