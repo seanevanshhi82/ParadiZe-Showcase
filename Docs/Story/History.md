@@ -161,6 +161,9 @@ grow a large share of the food for the surviving groups.
 - **Content, not conquering.** After nearly being wiped out, and 25 hard years to reach a fairly comfortable life, the usual human
   urge to expand and take over has been **suppressed**. Most people are more than happy to keep what they have. As many would put
   it: *"I survived the zombies for 25 years. You think I want to get shot just to move my property line five miles down the road?"*
+  - **The outliers.** That's true of most people, especially in the later years. But there will be **many exceptions**, above all in
+    the chaos of the early days: people who saw the whole world as **theirs for the taking**. Those outliers make great **rivals** to
+    drive the story forward.
 - **The president hides.** The unelected president almost never leaves the bunker. He spends his time sending out radio broadcasts,
   and later videos, assuring everyone that things will be okay and that the government is still working.
 
