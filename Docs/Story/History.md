@@ -87,7 +87,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
     The "lucky" first people to get the cure began dying (about a week later, per the lore) before most residents had even reached a
     distribution point. Word spread, and the rest never took it.
 - **Norfolk naval base** (Mid-Atlantic, Virginia): a major settlement based at the large naval base in Norfolk. Like much of the
-  army, **the Navy has split**. Norfolk together with the **base in Maryland** is the **second-strongest power** in the country.
+  army, **the Navy has split**: every ship that's left answers either to the **old government** or to the **Norfolk fleet**. Norfolk
+  together with the **base in Maryland** is the **second-strongest power** in the country. *(Which Maryland base: to confirm.
+  Claude's guess, since it's naval: the Naval Academy at Annapolis.)*
   - **The real authority, unofficially.** Norfolk's naval forces quietly see themselves as the true authority in the area: they're
     the only power that isn't hiding underground.
   - **Power with no use.** For all their strength, they've found very little they can actually use it for to help.
