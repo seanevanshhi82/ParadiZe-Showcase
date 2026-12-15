@@ -59,6 +59,9 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 | Mid-Atlantic | Maryland, Delaware, eastern Virginia, the Chesapeake |
 | **Carolinas and coastal Georgia** (home region) | North and South Carolina, coastal Georgia to Savannah: Hilton Head, Bluffton, Parris Island |
 
+**What a region is.** Regions aren't countries or ruling powers. They're people who **share borders**, and who end up defending the
+rest of their region simply by defending their own. Nobody rules a region; settlements inside it keep their independence.
+
 **Inside each region.** Regions aren't walled in: only the natural barriers bound them, and there are still infected inside every
 region. Each region holds **a few large settlements**. Major ones so far:
 - **Salt Lake City** and the area around it (Mountain West);
@@ -123,7 +126,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
   densely packed, but **spread out across the neighboring mountains**. The home of the "mountain people". Its spread straddles the
   line, so it has **roots in both regions** and is accepted by both, which makes it a natural **trading post between them**.
 - **Cherokee, North Carolina** (near Asheville, at the edge of the Great Smoky Mountains): a settlement built by the **Eastern Band of
-  Cherokee Indians** around the casino area. *(Details to come.)*
+  Cherokee Indians** around the casino area. Facing the apocalypse, they welcome the support of being part of a larger region, as
+  long as they keep their **independence**.
 - **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
   port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
