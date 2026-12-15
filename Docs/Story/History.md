@@ -132,6 +132,10 @@ region. Each region holds **a few large settlements**. Major ones so far:
   narrow mesa tops ringed by sheer canyons, with only a few roads up, so it's very defensible; and it's home to a national lab full of
   scientists and equipment, which could make it the country's best hope for **real cure research**, and a target for the corporation,
   snake-oil sellers and both governments.
+- **The Very Large Array** (New Mexico): the "listening station", a ring of giant radio dishes alone on a high desert plain. A natural
+  place to hear broadcasts, signals from other regions, and maybe one day the rest of the world. *(Sean has quest ideas for it.)*
+- **White Sands Missile Range and Alamogordo** (New Mexico): the missile base, with an Air Force base nearby, out in the white gypsum
+  desert. *(Sean has ideas for it.)*
 - **Roswell, New Mexico** (near the edge of the Dead Plains): not a real settlement. Flat, open ground with no natural barriers. What
   you find there are a few **off-grid families** living among the UFO museums, **waiting for the aliens to come and pick them up**.
   *(Comic relief. Claude: they could also turn out to be right about the corporation.)*
