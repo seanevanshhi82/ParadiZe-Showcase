@@ -84,6 +84,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - **How it survived the false cure:** the company shipped plenty of doses, but getting them to people was very hard. Many didn't
     trust the cure, and many more didn't trust the trip: walking to a distribution point meant risking a huge crowd, where one
     infected could start a disaster. The ones who stayed home lived.
+    The "lucky" first people to get the cure began dying (about a week later, per the lore) before most residents had even reached a
+    distribution point. Word spread, and the rest never took it.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
