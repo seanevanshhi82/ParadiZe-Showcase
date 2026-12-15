@@ -68,6 +68,33 @@ This round is when the fake evacuation is called.
 - In truth it's an **airborne strain that kills within about a week**, with symptoms only at the very end.
 - **The aim:** wipe out big population centres before they can join the horde. The bodies are also **deadly to the infected that eat them**.
 
+## Cures, false cures and strains (Sean, 2026-12-15)
+
+**Why the corporation's "cure" happened.** Their reasoning: a huge city like New York (millions of people) could never feed or
+sustain itself. When the infection reached it, all those people would become one enormous horde, big enough that humanity might not
+be able to put it down. So the "cure" was really a way to make city populations **poisonous to the infected**: a zombie that feeds on
+someone who took it eventually dies from the toxin, but the person who took it is doomed too.
+
+**Everyone distrusts cures.** Over the 25 years, many people claim to have invented a cure, and most are false. After the first
+"cure", people are deeply skeptical of every one. Even when someone seems cured, nobody can tell whether the cure worked or they were
+one of the **20% who are immune** anyway.
+
+**Immunity only covers the bite.** The 20% are immune to the initial bite, but the virus has **incubation phases** with their own
+symptoms, which may or may not be curable:
+- itching and scratching;
+- restlessness, not being able to sit still, twitchy, "spazzy" behavior;
+- staring blankly into the distance;
+- and many others.
+
+**Strains.** The symptoms during incubation can show **which strain** someone has. But many of them are **temporary**: they disappear
+once the person fully turns. After that it's very hard to know what the original strain was, and so very hard to cure.
+
+**Real cures are rare and hard to pin down.** The few people who are cured have usually been through so many treatments that nobody
+can say what actually fixed them. And no treatment works on every case, because of the different strains.
+
+**Why it matters:** this is what the [infected-rights movement](History.md) is arguing about. The more the story reveals about
+strains and early cures, the more their "they're still people" position holds up.
+
 ## The main character
 
 - Ignored the evacuation warning.
