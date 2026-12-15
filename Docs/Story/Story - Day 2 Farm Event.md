@@ -12,6 +12,11 @@ Sean's design (2026-10-31), recorded by Claude. Design notes only, nothing built
 
 The main character and 2 roommates leave their apartment and walk a short way through the woods to a farm.
 
+**Before the farm: the apartment (Sean, 2026-12-15).** The group starts in the apartment: the main character (Sab), **Lucy** and
+**Bex**. After the outbreak starts and they realize there are infected, they check on the other apartments in the building. In one
+of them they find a **child whose parents have turned**, and they rescue the child. Someone has to stay back with the child, so
+only **one** of the two roommates goes with Sab to the farm; the other stays at the apartment.
+
 **Arrival.** At the tree line there's a small wagon with supplies on it and bags beside it. No one is around. Choices:
 - grab some supplies and rush back to the woods
 - look around for the farmer
