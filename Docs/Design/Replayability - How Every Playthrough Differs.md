@@ -52,8 +52,38 @@ Each group gets a **randomized amount of resources and tools** it can draw from 
 
 ---
 
-## Phase 2 and later
-*To come.*
+### Phase 1 complete: each survivor's record
+All through Phase 1, every survivor keeps track of a few statistics that add up to a **score**:
+
+1. **Did they lose anyone they cared for?** Mostly for survivors who start as families or similar groups; it also shows how many of the group made it.
+2. **How many deaths did they witness?**
+3. **Were they forced to kill any infected themselves?**
+4. **Did they get help?**
+5. **Did they help anyone?**
+6. **Were they turned away?**
+7. **Did they take big risks, or play it safe?**
+8. **Did people follow them, or did they follow someone?**
+
+...and more.
+
+These values help **set each survivor's Moral Compass, outlook and some of their traits**. *(Still being worked out.)*
+
+---
+
+## Phase 2: Factions take shape... or don't
+
+Groups of survivors now get new goals on top of "find safety and survive". They have **three basic needs**:
+
+- **Food**
+- **Fresh water**
+- **Defense**, of two types:
+  - **Passive:** walls and obstacles.
+  - **Active:** weapons.
+
+Each group takes stock of the resources it can draw on, then works out **how much it needs based on its population**. Sources come in two kinds:
+
+- **Short term:** *(to come)*
+- **Long term:** *(to come)*
 
 ---
 
@@ -61,5 +91,6 @@ Each group gets a **randomized amount of resources and tools** it can draw from 
 
 - **Ties to existing systems:** this is the outbreak version of the off-screen group simulation already planned in [Emergent Factions & Grudges](Design%20-%20Emergent%20Factions%20%26%20Grudges.md), where groups choose destinations and encounters only happen when choices overlap. The groups that form here are the seeds of emergent factions.
 - **(proposal) Show the math.** A short worked example would make the claim concrete, for example: if 10 systems each had only 5 possible outcomes, that's 5^10, about **9.7 million** combinations. The real numbers are far larger once each of the 4,000 survivors is counted.
+- **(proposal) A survivor's Phase 1 record becomes their story.** The same eight statistics could later feed flashbacks and dialogue: a survivor who was turned away remembers it, and may hold a grudge against the group that did it.
 - **(proposal) Cheap to run.** Because Phase 1 survivors are light (name, basic stats, a few traits), the scramble can run as simple off-screen math, not full characters walking around, so 4,000 survivors cost little. Characters only get fully built when they matter.
 - **(proposal) Keep a seed.** Recording the random seed for each game would allow a player to share or replay a specific world, and would make bugs reproducible.
