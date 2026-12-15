@@ -38,3 +38,35 @@ survived. Like today's animal-rights protesters, they picket things like the zom
   immune**, so "they're still people" has some truth to it. That makes them a real moral position the player can side with or against,
   in line with "nobody is 100% good or 100% evil". It also sets up a generation gap: survivors who remember the first years against
   young people who only know the walls.
+
+## Regions of the continental US (Sean, 2026-12-15)
+
+**Regions formed mostly along natural barriers:** mountain ranges, heavy forest, rivers. An early baseline map has 12 regions
+(the final version will differ a little):
+
+| Region (working name) | Rough area |
+|---|---|
+| Pacific Northwest | Washington and Oregon coast |
+| California | California |
+| Mountain West | Idaho, Nevada, Utah, western Montana, Wyoming, Colorado |
+| Desert Southwest | Arizona, New Mexico, Las Vegas, El Paso |
+| **The Dead Plains** | The Great Plains: the Dakotas, Nebraska, Kansas, Oklahoma, Texas panhandle |
+| Great Lakes / Midwest | Minnesota, Wisconsin, Michigan, Iowa, Illinois, Indiana, Ohio |
+| Mid-South | Missouri, Arkansas, Mississippi, west Tennessee, Dallas |
+| Gulf Coast | South Texas, Louisiana, the Gulf shore, Florida |
+| Appalachia and the inland Northeast | Tennessee, Kentucky, West Virginia, Pennsylvania, upstate New York, New England, north Georgia and Alabama |
+| Northeast coast | Boston to New York and New Jersey |
+| Mid-Atlantic | Maryland, Delaware, eastern Virginia, the Chesapeake |
+| **Carolinas and coastal Georgia** (home region) | North and South Carolina, coastal Georgia to Savannah: Hilton Head, Bluffton, Parris Island |
+
+**The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
+trapped there, unable to cross the Rockies to the west, or the heavily wooded, hilly Mid-South to the east.
+
+**The Great Wall of the Midwest** *(working name, Claude)*. Along the border between the Dead Plains and the Great Lakes / Midwest,
+a huge wall and trench has been dug and improved over the years: a large-scale effort to protect the Midwest's fields, which now
+grow a large share of the food for the surviving groups.
+
+*Notes (Claude):*
+- The **Virginia bunker government** sits in the Mid-Atlantic, and **NORAD** (Cheyenne Mountain, Colorado) on the edge of the Mountain
+  West, looking out over the Dead Plains: an East/West split between the two governments.
+- *Open:* what keeps the Dead Plains' infected from drifting **south into Texas and the Gulf Coast**, or **north into Canada**?
