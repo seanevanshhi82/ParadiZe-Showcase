@@ -88,6 +88,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
     distribution point. Word spread, and the rest never took it.
 - **Norfolk naval base** (Mid-Atlantic, Virginia): a major settlement based at the large naval base in Norfolk. Like much of the
   army, **the Navy has split**. Norfolk together with the **base in Maryland** is the **second-strongest power** in the country.
+  - **The real authority, unofficially.** Norfolk's naval forces quietly see themselves as the true authority in the area: they're
+    the only power that isn't hiding underground.
+  - **Power with no use.** For all their strength, they've found very little they can actually use it for to help.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
