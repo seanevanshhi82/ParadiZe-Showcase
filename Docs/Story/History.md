@@ -70,6 +70,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - **Safe travel:** moving along the mountains is very safe; the terrain is hard going for the clumsy infected.
   - **The big project:** a regional civil-engineering effort to one day **connect all the smaller cavern settlements** along the
     whole mountain range by tunnel.
+- **The highway city** (Mid-Atlantic, DC area): a city built on top of a huge interstate junction, a web of major highways weaving,
+  connecting, and passing over and under each other. *Likely spot (Claude, to confirm):* the **Springfield Interchange** ("the Mixing
+  Bowl") in Springfield, Virginia, where I-95, I-395 and the I-495 Capital Beltway meet.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
