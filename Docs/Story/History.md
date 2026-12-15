@@ -86,6 +86,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
     infected could start a disaster. The ones who stayed home lived.
     The "lucky" first people to get the cure began dying (about a week later, per the lore) before most residents had even reached a
     distribution point. Word spread, and the rest never took it.
+- **Norfolk naval base** (Mid-Atlantic, Virginia): a major settlement based at the large naval base in Norfolk. *(Details to come.)*
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
