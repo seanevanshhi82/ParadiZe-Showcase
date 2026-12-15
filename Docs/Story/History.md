@@ -76,6 +76,11 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - **Why there:** the raised roadways were easy to secure and easy to build on.
 - **New York City** (Northeast coast): still alive, despite being one of the cities the false "cure" was aimed at. Life is very
   different now: people live in **communities inside the old skyscrapers**, towers that were once just offices.
+  - **Car walls:** abandoned cars wall off the gaps between buildings, closing off whole blocks.
+  - **Basement traps:** basements are used to trap the infected, lured down by false calls, or by brave runners who lead a pack
+    down, jump into an elevator and ride it back up.
+  - **Empty lower floors:** the bottom few floors of most towers are kept empty.
+  - **Linking the towers:** people have tried to connect the buildings to each other, with some successes and many failed attempts.
   *Open:* how did New York survive the cure? (People who refused it? Arrivals from outside afterwards?)
 - *(more to come)*
 
