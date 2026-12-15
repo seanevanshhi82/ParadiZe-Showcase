@@ -48,10 +48,10 @@ This round is when the fake evacuation is called.
 - **Nobody knows if they're one of the 20%.** If you're bitten, the people around you may kill you just in case you turn. Over
   the 25 years, a lot of people who would have been fine were killed for that reason.
 - **Turning happens in stages**, and caught early enough, it can sometimes be **cured**.
-- *Open:* is this 20% the same immunity as the first-round subjects above, or a different kind?
+- **Where immunity comes from:** mostly pure genetic luck. It isn't the same thing as the first-round soldiers' immunity above.
 - **The CDC broadcast.** Early on, an emergency radio broadcast is heard: the CDC believes about 20% of the population is immune,
   and asks people to report anyone who was bitten, in the hope of making a cure. Within a year of the outbreak, the CDC is long gone.
-- **Sab is immune.** He gets bitten early in the story, in a flashback, and doesn't turn. He isn't shot because he's only around
+- **Sab is immune.** He gets bitten early in the story, in a flashback. The bite makes him sick, but he doesn't turn. He isn't shot because he's only around
   people who know him, and it's so early that nobody is sure how any of it works yet.
 - **Humanity learned the rules slowly.** In the first days people had only seen a handful of infected, and nobody was even calling
   them zombies yet. A bite didn't mean "kill them before they turn" to anyone. How to deal with the infected was learned at different
