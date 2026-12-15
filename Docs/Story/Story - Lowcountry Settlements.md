@@ -24,6 +24,7 @@ Sean's background (2026-10-31), recorded by Claude. Design notes only. The story
   - the principal is a legend, and his birthday is a local holiday
 - **The football captain:** the hailed sole survivor of the group that cleared the main hallway in the early days.
   - **A flashback twist:** maybe he wasn't the hero. Someone else was, and he took the credit when that person died.
+  - The full story: [The School Hallway Incident](Story%20-%20School%20Hallway%20Incident.md).
 
 ## The May River flotilla: an early outpost
 
