@@ -79,6 +79,9 @@ someone who took it eventually dies from the toxin, but the person who took it i
 "cure", people are deeply skeptical of every one. Even when someone seems cured, nobody can tell whether the cure worked or they were
 one of the **20% who are immune** anyway.
 
+**Snake-oil sellers.** On top of the honest mistakes there are con artists: traveling sellers with a "miracle cure" in a bottle,
+yours for everything you own. They make anyone think twice before trying a new cure.
+
 **Immunity only covers the bite.** The 20% are immune to the initial bite, but the virus has **incubation phases** with their own
 symptoms, which may or may not be curable:
 - itching and scratching;
