@@ -75,6 +75,20 @@ ties into:
   keep both a **lie** the narrator knows they're telling, and a **false memory** they truly believe (remembering themselves as
   braver). They look the same in the flashback; the difference shows later.
 
+## 5b. Rise and fall
+
+Flashbacks don't only catch people at their worst. They can show someone who was once great, and what became of them, or the
+other way round: a decline, a rise, or both.
+
+**Example: Ben** ([School Hallway Incident](../Story/Story%20-%20School%20Hallway%20Incident.md)). A 14-year-old freshman who
+really did his part: he ran the hallways with the others and survived. Young and impressionable, he believed the older player he
+looked up to when he said the others were already lost. It was easy to believe at the beginning. Over the years doubt crept in,
+and the guilt sent him into a long spiral of drinking. Play his flashback and you see the brave kid; meet him in 2051 and you see
+the wreck. The evidence in the science room can start his way back.
+
+So across the 25 years a character can go from their worst to their best and back to their worst. Flashbacks are how the player
+sees the whole arc, not just where someone ended up.
+
 ## 6. The player knows; the character only has a hunch
 
 A flashback tells **the player** something. It does not tell **the character.**
