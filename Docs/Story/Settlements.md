@@ -14,8 +14,10 @@
 **By 2051: whole regions.** A settlement is an entire area, not a single named building: all of **Savannah**, all of **Hilton Head**.
 Hilton Head starts out the same way as everything else.
 
-**Most named places are locations inside a settlement,** not settlements of their own. The **high school** is protected inside
-Hilton Head's walls. The port enclave, the flotilla and the rest are places within their regions.
+**Most named places are locations inside a settlement,** not settlements of their own. The port enclave, the flotilla and the rest
+are places within their regions.
+
+**A faction isn't a settlement.** A settlement is usually made up of **many different factions** living side by side.
 
 ## The map grows over time
 
@@ -79,11 +81,19 @@ are kept outside. Part of the reason is a **strict quarantine for new arrivals**
 is 26,400 feet, or about **660 containers end to end** (about 1,320 stacked two high). One ship has enough for the whole wall many
 times over, even if most of the cargo is lost or kept for its contents.
 
+## Places outside the main wall
+
+**The high school (Hilton Head Island).** The real school sits toward the north side of the island, outside the main wall. Most
+people evacuate to the protected south end, but the school stays **its own area**: some of the leftover containers build a wall around
+it, maybe with a **corridor** linking it to the main wall (along the top of the containers, or between two rows of them). It's still
+counted as part of the **Hilton Head settlement**, even though it sits outside the main walls. Often used as a storm shelter.
+
+**The apartment and the farm (Bluffton).** Sab's group eventually leaves the apartment and moves to the south end of Hilton Head.
+Before they go, they build a wall (not containers) around the apartments and, more importantly, **the farm next door**. The farm keeps
+running, and people still live in the apartments and work it; it's the **apartment faction** that relocates, not everyone.
+
 ## Still to write
 
 - **The walls:** Hilton Head is above; Savannah and the others still to come.
-- **The high school** is the one on Hilton Head Island (Sean, 2026-12-15), often used as a storm shelter. *Check (Claude):* the real
-  school looks to be mid-island, north of the 5-mile wall line, which would put it in the evacuated north end. Does the wall
-  reach it, does it get a wall of its own, or does it fall later?
 - One entry per settlement: what it's like, what it trades, what it needs, and one hook that makes it interesting.
 - Who governs each one: see [History](History.md).
