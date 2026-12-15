@@ -98,6 +98,25 @@ can say what actually fixed them. And no treatment works on every case, because 
 **Why it matters:** this is what the [infected-rights movement](History.md) is arguing about. The more the story reveals about
 strains and early cures, the more their "they're still people" position holds up.
 
+## The corporation: not purely evil (Sean, 2026-12-15)
+
+The corporation fits "nobody is 100% good or 100% evil".
+
+- **The intent wasn't evil at first.** The original experiment aimed to make more capable soldiers. Even if it had worked, that's
+  arguably evil too: it builds weapons of war that hurt people. Once it became the virus, it was plainly evil.
+- **The real cause was hubris.** They thought they could play God: create, fix and improve things they didn't truly understand.
+- **The fake "cure"** later caused the deaths of many millions of people worldwide.
+- **A company changes with its leaders.** Over 25 years, under new leadership, it may be trying as hard as it can to fix its mistake.
+
+**Story arc: the broadcast.** Living so close to Parris Island, the player can discover the corporation's ties to the experiment,
+gather evidence, and plan to release it all in a **radio broadcast**. Then the hard questions:
+- If the company is now genuinely trying to fix things, would exposing it collapse the one organization able to help?
+- Could any government even raise a force to go out and punish an organization that powerful?
+- What happens to the people who work there now, who had nothing to do with it?
+
+It's the [School Hallway Incident](Story%20-%20School%20Hallway%20Incident.md) at the scale of the whole world: the truth is fixed,
+but what to do with it is a moral choice, and the truth has victims too.
+
 ## The main character
 
 - Ignored the evacuation warning.
