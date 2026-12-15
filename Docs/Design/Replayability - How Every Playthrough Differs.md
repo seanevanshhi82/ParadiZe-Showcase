@@ -1,0 +1,65 @@
+# Replayability: How Every Playthrough Differs
+
+*Started 2026-12-15 from Sean's notes. Sean's own plans are written as his; anything marked **(proposal)** is Claude's suggestion, not yet agreed.*
+
+The game claims that no two playthroughs are alike. This page sets out **how** that is achieved, so the claim isn't just talk.
+
+## The core method: stacked variables
+
+Many systems each carry their own variables. Each system alone has a modest number of outcomes, but they **multiply** together. With enough systems layered on top of each other, the number of possible combinations becomes so large that seeing the exact same world twice would be extremely rare.
+
+---
+
+## Phase 1: The outbreak (the world sorts itself)
+
+### Step 1: Light randomization at game start
+At the start of each game, **nearly every character** gets a layer of **limited randomization** and is run through the setup. It's limited on purpose: characters stay recognizably themselves, but the details shift.
+
+### Step 2: The off-screen scramble
+While you live through the outbreak as your starting character, the rest of the world plays out **off-screen**:
+
+- About **4,000 survivors** and **500 infected** are placed at different starting points, in different randomized scenarios.
+- Each survivor's main goal is simple: **reach safety and survive.**
+- At this stage survivors are kept light: a **name**, the most **basic randomized stats**, and a few **traits** that decide behavior under pressure, such as how likely they are to:
+  - help, fight or flee;
+  - defend others or abandon them;
+  - betray or help.
+
+### What "safety" means
+Safety is a **combined score** built from many factors. For example:
+
+- how many infected are nearby, and how close;
+- how many other survivors are nearby;
+- **indoors or outdoors** (indoors counts as safer);
+- whether any infected or other survivors **know where they are**.
+
+### The base behavior
+Put simply, survivors:
+1. **avoid the infected** unless forced to fight;
+2. try to **join other survivors** in a **secure position**.
+
+Anyone caught by the infected **becomes infected**, and that randomly generated character is **removed from the world**.
+
+The result: survivors **naturally form into different groups at different locations**, made of a different mix and number of people every game.
+
+### Safehouses and routes
+- Every possible **safehouse** gets scores that combine into **how safe it is**.
+- **Outdoor areas** get a similar score for **how dangerous they are to cross**.
+- Together these decide the **routes** survivors take, and so **where groups form** and **who ends up in them**.
+
+### Local resources
+Each group gets a **randomized amount of resources and tools** it can draw from in its immediate area. Two groups in similar buildings can end up in very different situations depending on what's on hand.
+
+---
+
+## Phase 2 and later
+*To come.*
+
+---
+
+## Notes and proposals
+
+- **Ties to existing systems:** this is the outbreak version of the off-screen group simulation already planned in [Emergent Factions & Grudges](Design%20-%20Emergent%20Factions%20%26%20Grudges.md), where groups choose destinations and encounters only happen when choices overlap. The groups that form here are the seeds of emergent factions.
+- **(proposal) Show the math.** A short worked example would make the claim concrete, for example: if 10 systems each had only 5 possible outcomes, that's 5^10, about **9.7 million** combinations. The real numbers are far larger once each of the 4,000 survivors is counted.
+- **(proposal) Cheap to run.** Because Phase 1 survivors are light (name, basic stats, a few traits), the scramble can run as simple off-screen math, not full characters walking around, so 4,000 survivors cost little. Characters only get fully built when they matter.
+- **(proposal) Keep a seed.** Recording the random seed for each game would allow a player to share or replay a specific world, and would make bugs reproducible.
