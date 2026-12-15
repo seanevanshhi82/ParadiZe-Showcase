@@ -81,7 +81,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
     down, jump into an elevator and ride it back up.
   - **Empty lower floors:** the bottom few floors of most towers are kept empty.
   - **Linking the towers:** people have tried to connect the buildings to each other, with some successes and many failed attempts.
-  *Open:* how did New York survive the cure? (People who refused it? Arrivals from outside afterwards?)
+  - **How it survived the false cure:** the company shipped plenty of doses, but getting them to people was very hard. Many didn't
+    trust the cure, and many more didn't trust the trip: walking to a distribution point meant risking a huge crowd, where one
+    infected could start a disaster. The ones who stayed home lived.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
