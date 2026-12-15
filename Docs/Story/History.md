@@ -119,7 +119,13 @@ region. Each region holds **a few large settlements**. Major ones so far:
     to trade with.
 - **Gulf Coast ports: New Orleans and Houston.** An outpost **outside New Orleans**, and another at **Houston**. Like Savannah, these
   aren't cities anyone controls: they're about **controlling the port**, plus what little land could be secured around it.
+- **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
+  port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
+
+**Raiders live in the gaps.** The spaces between settlements are where raider groups live. They're **mobile**, moving in vehicles,
+borrowing an abandoned house now and then, but mostly moving on until they find a good spot for an **ambush** or a raid, then
+moving again fairly quickly.
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
 trapped there, unable to cross the Rockies to the west, or the heavily wooded, hilly Mid-South to the east.
