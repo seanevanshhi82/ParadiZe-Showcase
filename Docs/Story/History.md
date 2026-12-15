@@ -111,6 +111,9 @@ grow a large share of the food for the surviving groups.
     evacuated, the vast majority of Floridians left early. Once they'd gone there was no easy way back, and no real reason to return.
 - **The South wants its own way.** It isn't only East versus West. The **Gulf Coast** states and the **Desert Southwest** (the
   desert and mountains along the southern border) dream of **independence**, the way Texans always said they should be.
+- **All talk, no war.** Everyone wants to be free, but nobody has done more than send messages and make declarations that no one has
+  the reach or the will to carry out. And why would they? The country is still infested. The people who lived through the early
+  days, when the threat never stopped, are content to be safe somewhere with food for tomorrow. Why risk it?
 - **The president hides.** The unelected president almost never leaves the bunker. He spends his time sending out radio broadcasts,
   and later videos, assuring everyone that things will be okay and that the government is still working.
 
