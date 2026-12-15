@@ -26,3 +26,15 @@ settlements, and a good use of the rumor system: each one tells its own version 
   fairly dependable **transit system** between settlements.
 - **Cleared roads bring raiders.** The same highways give clever raider gangs places to set **ambushes**. Out on the road, in most of
   the country, **raiders are a bigger threat than the infected**.
+
+## The infected-rights movement (Sean, 2026-12-15)
+
+By 2051 a part of the population sees killing the infected as **murdering sick people**, not destroying the threat the world barely
+survived. Like today's animal-rights protesters, they picket things like the zombie safari.
+
+- They're mostly people **born well after the outbreak**, who have never had to live in fear of the infected, and hope they never will.
+- To them, an infected person is **someone with a virus who is being abused**.
+- *Claude's notes:* they aren't simply wrong. The lore says turning can sometimes be **cured if caught early**, and **20% of people are
+  immune**, so "they're still people" has some truth to it. That makes them a real moral position the player can side with or against,
+  in line with "nobody is 100% good or 100% evil". It also sets up a generation gap: survivors who remember the first years against
+  young people who only know the walls.

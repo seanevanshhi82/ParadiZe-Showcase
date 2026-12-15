@@ -90,6 +90,8 @@ By 2051 the north end is **relatively safe**. Not every last one is gone, but th
 of the north end, stalking and fighting the infected. The reality: you stand **on top of the wall with a rifle** and shoot a zombie
 **trapped in a pit** in front of you. It's a staged kill, sold to wealthy visitors who want to say they hunted a zombie, and it's
 nothing like the adventure they paid for.
+- **Brochure extra:** *"Don't forget to mount your kill!"* Trophy heads for the wall, like a hunting lodge.
+- **The protesters:** see "The infected-rights movement" in [History](History.md).
 
 ## Places outside the main wall
 
