@@ -102,6 +102,10 @@ fast. They were already trapped,"* and you watch him pull the door shut. Your ch
 to the sealed science room, the chalkboard and Mike's backpack: the evidence that lets you reveal everything, remove Jason
 quietly, blackmail him, or keep the myth alive.
 
+**Exposing the truth isn't automatically right.** Years later, people have built their lives on the lie: family, friends, a
+whole community. Exposing the guilty often harms the innocent people who love them. The flashback gives you the truth; what
+you do with it is a moral choice, not a reward.
+
 ## 7. Historic events: the facts are fixed
 
 Flashbacks to big historic events (Day 1, a settlement's founding, a major battle) show what really happened, from different

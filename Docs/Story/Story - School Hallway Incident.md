@@ -165,3 +165,16 @@ The story is **not** "did Jason lock the door?" We know he did; the flashback an
 
 The real question: **what should happen when a whole community finds out that one of its founding myths was never completely
 true?**
+
+## The truth has victims too (Sean, 2026-12-15)
+
+It's almost never black and white whether revealing the truth is right, because **so much time has passed.** Twenty-five years
+on, there are people who built their lives on the lie and did nothing wrong: Jason's friends, the people who love him, a
+settlement that took pride in its hero, and a boy who was raised as Jason's son.
+
+In many cases **you can't expose someone guilty without harming someone innocent.** The guilty one's family and friends get
+hurt by the truth coming out, even though they themselves did nothing. That's what makes the four choices hard: every one of
+them costs someone.
+
+On the Moral Compass this is where **Deceitful – Honest** and **Cold – Compassionate** can pull in opposite directions: the
+honest choice may not be the compassionate one.
