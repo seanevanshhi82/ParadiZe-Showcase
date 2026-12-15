@@ -4,6 +4,8 @@
 > [Flow Charts](../Flow%20Charts.md) are drawn from. The older built prototype is in
 > Farm Event Prototype - Implementation Script (not in this repo).
 > (Sean + Claude, 2026-12-14.)
+>
+> Every ending told by an eyewitness: [Lucy's Journal: the Farm Event](Story%20-%20Lucy's%20Journal%20-%20Farm%20Event.md).
 
 ## Words used in this doc
 
