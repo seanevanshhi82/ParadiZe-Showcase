@@ -119,8 +119,9 @@ region. Each region holds **a few large settlements**. Major ones so far:
     to trade with.
 - **Gulf Coast ports: New Orleans and Houston.** An outpost **outside New Orleans**, and another at **Houston**. Like Savannah, these
   aren't cities anyone controls: they're about **controlling the port**, plus what little land could be secured around it.
-- **Asheville, North Carolina** (Blue Ridge mountains; home region or Appalachia, *to confirm*): a settlement that isn't densely
-  packed, but **spread out across the neighboring mountains**. The home of the "mountain people".
+- **Asheville, North Carolina** (Blue Ridge mountains, **on the border** of the home region and Appalachia): a settlement that isn't
+  densely packed, but **spread out across the neighboring mountains**. The home of the "mountain people". Its spread straddles the
+  line, so it has **roots in both regions** and is accepted by both, which makes it a natural **trading post between them**.
 - **Cherokee, North Carolina** (near Asheville, at the edge of the Great Smoky Mountains): a settlement built by the **Eastern Band of
   Cherokee Indians** around the casino area. *(Details to come.)*
 - **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
