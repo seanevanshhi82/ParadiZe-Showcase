@@ -106,6 +106,9 @@ grow a large share of the food for the surviving groups.
 - **Norfolk and the Maryland base come second** (see Norfolk above).
 - **The East Coast sides with the old government.** Nearly the whole East Coast, except Florida, is loyal to the remains of the old
   government in the Virginia bunker, though really only out of tradition.
+  - **Why not Florida:** Florida didn't break away; it **emptied out**. The fake mandatory evacuation covered the whole South-East and
+    was announced as the most dangerous storm ever. Florida knew it would take the brunt, and with places 400 miles further north being
+    evacuated, the vast majority of Floridians left early. Once they'd gone there was no easy way back, and no real reason to return.
 - **The president hides.** The unelected president almost never leaves the bunker. He spends his time sending out radio broadcasts,
   and later videos, assuring everyone that things will be okay and that the government is still working.
 
