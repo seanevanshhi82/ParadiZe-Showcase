@@ -104,6 +104,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **California:** the big cities were lost; locals call them **the Concrete Jungle**. The exceptions:
   - **San Francisco**, the one big city that made it: partly luck, partly using its position on a **peninsula** to create
     **choke points**, which were eventually **sealed off**;
+    they refused to destroy the iconic **Golden Gate Bridge**, and blocked it instead with abandoned cars, buses and the like;
   - a pair of settlements at **Napa Valley** and **Lake Tahoe** *(details to come)*.
 - *(more to come)*
 
