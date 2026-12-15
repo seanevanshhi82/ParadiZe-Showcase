@@ -158,6 +158,9 @@ grow a large share of the food for the surviving groups.
 - **All talk, no war.** Everyone wants to be free, but nobody has done more than send messages and make declarations that no one has
   the reach or the will to carry out. And why would they? The country is still infested. The people who lived through the early
   days, when the threat never stopped, are content to be safe somewhere with food for tomorrow. Why risk it?
+- **Content, not conquering.** After nearly being wiped out, and 25 hard years to reach a fairly comfortable life, the usual human
+  urge to expand and take over has been **suppressed**. Most people are more than happy to keep what they have. As many would put
+  it: *"I survived the zombies for 25 years. You think I want to get shot just to move my property line five miles down the road?"*
 - **The president hides.** The unelected president almost never leaves the bunker. He spends his time sending out radio broadcasts,
   and later videos, assuring everyone that things will be okay and that the government is still working.
 
