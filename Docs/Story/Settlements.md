@@ -61,6 +61,8 @@ The **north end** still has infected, and is mostly evacuated.
 
 **7. More than a wall.**
 - In places it's stacked **one or two containers high**, as people find easier ways to move them.
+- **Buildings become part of the wall.** The containers run up to a building, and the wall starts again on the other side of it.
+  Long shopping centers and similar buildings act as whole sections of wall.
 - The top is a **battlement** for patrols.
 - Especially early, when the wall was short, people **made homes in the containers**: a patchwork shanty town, but on a beach, and
   still a pretty nice place to live.
