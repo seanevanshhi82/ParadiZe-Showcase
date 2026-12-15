@@ -94,6 +94,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
     serve the old government were smart enough to **stay quiet**: no base has ever declared that it doesn't support the old guard.
     One that did would be **taken out at once, and its leaders replaced**.
   - **No enemy in sight.** Part of why there have been no wars: there's simply no enemy to point the guns at.
+  - **Their part comes later.** Probably another 25 years on (around 2076), the Navy has its part to play **when the rest of the world
+    comes knocking**. *(Far-future story, beyond the main game.)*
   - **The real authority, unofficially.** Norfolk's naval forces quietly see themselves as the true authority in the area: they're
     the only power that isn't hiding underground.
   - **Power with no use.** For all their strength, they've found very little they can actually use it for to help.
