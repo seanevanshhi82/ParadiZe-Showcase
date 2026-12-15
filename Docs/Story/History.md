@@ -87,8 +87,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
     The "lucky" first people to get the cure began dying (about a week later, per the lore) before most residents had even reached a
     distribution point. Word spread, and the rest never took it.
 - **Norfolk naval base** (Mid-Atlantic, Virginia): a major settlement based at the large naval base in Norfolk. Like much of the
-  army, **the Navy has split**. The fleet is **largely untouchable** at sea, but **limited in range**: it can't reach far inland.
-  *(Claude's reading, to confirm.)*
+  army, **the Navy has split**. Norfolk together with the **base in Maryland** is the **second-strongest power** in the country.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
@@ -98,8 +97,16 @@ trapped there, unable to cross the Rockies to the west, or the heavily wooded, h
 a huge wall and trench has been dug and improved over the years: a large-scale effort to protect the Midwest's fields, which now
 grow a large share of the food for the surviving groups.
 
-**East versus West.** Of all the regions, the **NORAD area** (Mountain West) is considered the most populous and is home to the
-**new government**. Ironically, the infected of the **Dead Plains** are the biggest reason the East Coast is safe from the West Coast:
+**East versus West.**
+- **NORAD is the strongest power.** The NORAD area (Mountain West) is home to the **new government**. Inside the mountain fortress
+  bunker it is **perfectly secure and largely untouchable**, but **limited in range**.
+- **Norfolk and the Maryland base come second** (see Norfolk above).
+- **The East Coast sides with the old government.** Nearly the whole East Coast, except Florida, is loyal to the remains of the old
+  government in the Virginia bunker, though really only out of tradition.
+- **The president hides.** The unelected president almost never leaves the bunker. He spends his time sending out radio broadcasts,
+  and later videos, assuring everyone that things will be okay and that the government is still working.
+
+Ironically, the infected of the **Dead Plains** are the biggest reason the East Coast is safe from the West Coast:
 no army can easily cross them.
 
 *Notes (Claude):*
