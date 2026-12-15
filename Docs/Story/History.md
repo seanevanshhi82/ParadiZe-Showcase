@@ -55,7 +55,7 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 | Mid-South | Missouri, Arkansas, Mississippi, west Tennessee, Dallas |
 | Gulf Coast | South Texas, Louisiana, the Gulf shore, Florida |
 | Appalachia and the inland Northeast | Tennessee, Kentucky, West Virginia, Pennsylvania, upstate New York, New England, north Georgia and Alabama |
-| Northeast coast | Boston to New York and New Jersey |
+| Northeast coast | The coast from Maine down through Boston to New York and New Jersey |
 | Mid-Atlantic | Maryland, Delaware, eastern Virginia, the Chesapeake |
 | **Carolinas and coastal Georgia** (home region) | North and South Carolina, coastal Georgia to Savannah: Hilton Head, Bluffton, Parris Island |
 
@@ -99,6 +99,8 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - **The real authority, unofficially.** Norfolk's naval forces quietly see themselves as the true authority in the area: they're
     the only power that isn't hiding underground.
   - **Power with no use.** For all their strength, they've found very little they can actually use it for to help.
+- **The Northeast coast** (from Maine down): the region has gone back to its **whaling and fishing roots**. People stick close to the
+  coast, with the ocean as a barrier on one side.
 - *(more to come)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
