@@ -87,8 +87,8 @@ The "Locked Survivor Structure".
 - **For later:** Fear of Failure.
 
 **What's built.** Assets are in `Assets/-Data/Fears`. FearSensor feeds Stress.
-- **26 detect by themselves.**
-- **14 need a Fear Trigger Zone or a script:** Water, Afraid of Depths, Storms, Underground, Ruins, Cold, Outsiders, Hospitals, Needles, Radios, Phones, Mirrors, Children's Voices, Sacred Places.
+- **36 detect by themselves.** Water and depths from swimming, nightfall from the sun, underground from being below the ground, ruins / hospitals / churches / mirrors from named objects nearby, sirens / screams / radios / phones / children's voices from sounds playing, vehicles, being grabbed, and strangers who aren't in your squad.
+- **4 need a Fear Trigger Zone or a script:** Cold, Storms, Needles, Specific Dates (no weather, temperature or game clock yet). Zones still work for every fear.
 - The full table is in Docs/Trait Master List - Sorted.md.
 - **Breaking points are built** (BreakingPoint, on every survivor). At Fraying (75) the break they're heading for is picked from the Moral Compass, Resolve, Composure, Hope, wounds and what's around them, and shown with the reason, so at 100 it's no surprise. Panic, Frozen (can't move), Shutdown (can't move or act), Aggression, Desperate Heroism (fear can't touch them for a while) and Obsession. Afterward Stress drops, Trauma rises, and a freeze can leave the Failed To Act wound.
 

@@ -236,7 +236,7 @@ Fears are their own type (`Assets/-Data/Fears`), not traits.
 
 | Fear | | Trigger | Stress | Behaviour | Comfort |
 |---|---|---|---|---|---|
-| **Afraid of Depths** | Zone | Water too deep to stand in, diving, being underwater. | 15 + 3/s | Panics in deep water (flails, burns stamina). | A companion holding on to them. |
+| **Afraid of Depths** | Live | Water too deep to stand in, diving, being underwater. | 15 + 3/s | Panics in deep water (flails, burns stamina). | A companion holding on to them. |
 | **Being Cornered** | Live | Enemies close and the ways out blocked. | 15 + 3/s | Panics: lashes out or tries to break out. | Allies nearby, a weapon in hand. |
 | **Claustrophobic** | Live | Tight rooms, vents, crawlspaces, crowds pressing in. | 5 + 2/s | Hesitates at the way in; wants out as stress builds. | Getting out, company, time. |
 | **Cold / Deep Snow** | Zone | Freezing cold, deep snow (zone). | 3 + 1/s | Huddles, wants fire. | Fire, shelter. |
@@ -244,13 +244,13 @@ Fears are their own type (`Assets/-Data/Fears`), not traits.
 | **Falling** | Live | Falling / dropping a long way. | 15 once | Panics on landing (flinches, slow to act). | A companion nearby, time. |
 | **Fear of Heights** | Live | Climbing ladders, ledges, roofs, looking down a drop. | 10 + 2/s | Freezes at the ladder - won't climb unless calm (Composure 5) or determined (Resolve 6). | A trusted companion nearby, a safety rope, time. |
 | **Fog** | Live | Thick fog (scene fog density). | 3 + 1/s | Slows down, stays close to others. | Company, a light. |
-| **Hydrophobic** | Zone | Wading, swimming, heavy rain. | 5 + 1/s | Avoids going into water; hesitates at crossings. | A companion, getting out of the water. |
+| **Hydrophobic** | Live | Wading, swimming, heavy rain. | 5 + 1/s | Avoids going into water; hesitates at crossings. | A companion, getting out of the water. |
 | **Nightfall** | Live | Night falling (game clock), and the night itself. | 10 + 0.5/s | Wants to be inside before dark; uneasy all night. | Shelter, light, company. |
 | **Open Spaces** (watch) | Live | Wide open ground with no cover or roof nearby. | 3 + 1/s | Hugs cover, moves quickly between shelter. | Cover / shelter nearby, company. |
 | **Pyrophobic** | Live | Open flame, burning buildings, fire weapons. | 10 + 1/s | Keeps away from fire; worse with fire weapons. | Distance, water / an extinguisher nearby. |
-| **Ruins** (watch) | Zone | Ruined / collapsing structures (zone). | 5 + 1/s | Avoids going in, rushes through. | Company, distance. |
+| **Ruins** (watch) | Live | Ruined / collapsing structures (zone). | 5 + 1/s | Avoids going in, rushes through. | Company, distance. |
 | **Storms** | Zone | Thunder, lightning, heavy wind (zone / weather hook - no weather system yet). | 5 + 1/s | Seeks shelter, flinches at thunder. | Shelter, company. |
-| **Underground Areas** (watch) | Zone | Tunnels, basements, sewers (zone). | 5 + 1/s | Wants to go back up. | Light, company. |
+| **Underground Areas** (watch) | Live | Tunnels, basements, sewers (zone). | 5 + 1/s | Wants to go back up. | Light, company. |
 
 ### Infected (9)
 
@@ -273,21 +273,21 @@ Fears are their own type (`Assets/-Data/Fears`), not traits.
 | **Abandonment** | Live | Alone: no friendly survivor within 30 m. | 5 + 1/s | Calls out, goes looking for the others. | A companion nearby, radio contact. |
 | **Captivity** | Live | Grabbed / held / pinned. | 15 + 2/s | Panics, struggles. | Rescue. |
 | **Crowds** | Live | Many people close (8+ within 6 m). | 3 + 1/s | Moves to the edge of the group. | Space, distance. |
-| **Outsiders** | Zone | Strangers / other factions (zone / script). | 5 once | Distrusts, keeps distance. | Allies, a weapon. |
+| **Outsiders** | Live | Strangers / other factions (zone / script). | 5 once | Distrusts, keeps distance. | Allies, a weapon. |
 
 ### Trigger (PTSD) (12)
 
 | Fear | | Trigger | Stress | Behaviour | Comfort |
 |---|---|---|---|---|---|
 | **Animals** | Live | Animals close by (within 10 m). | 8 + 1/s | Backs away. | A companion, a weapon. |
-| **Children's Voices** | Zone | Children's voices (zone / script). | 10 once | Freezes, may go looking. | A companion. |
+| **Children's Voices** | Live | Children's voices (zone / script). | 10 once | Freezes, may go looking. | A companion. |
 | **Gunshots** | Live | Gunshots heard (first full, then x0.5 each within 5 s, min 1). | 8 once | Flinches, ducks. | A companion, a weapon. |
-| **Hospitals** | Zone | Hospitals, clinics (zone). | 5 + 1/s | Avoids going in. | A companion. |
-| **Mirrors** | Zone | Mirrors, reflections (zone). | 5 once | Looks away. | A companion. |
+| **Hospitals** | Live | Hospitals, clinics (zone). | 5 + 1/s | Avoids going in. | A companion. |
+| **Mirrors** | Live | Mirrors, reflections (zone). | 5 once | Looks away. | A companion. |
 | **Needles** | Zone | Needles, injections (script). | 10 once | Refuses injections. | A trusted companion. |
-| **Phones** | Zone | Phones ringing (zone / script). | 8 once | Freezes. | A companion. |
-| **Radios** | Zone | Radio static / broadcasts (zone / script). | 8 once | Freezes, listens. | A companion. |
-| **Sacred Places** | Zone | Churches, graveyards, shrines (zone). | 5 + 1/s | Avoids, uneasy inside. | A companion. |
+| **Phones** | Live | Phones ringing (zone / script). | 8 once | Freezes. | A companion. |
+| **Radios** | Live | Radio static / broadcasts (zone / script). | 8 once | Freezes, listens. | A companion. |
+| **Sacred Places** | Live | Churches, graveyards, shrines (zone). | 5 + 1/s | Avoids, uneasy inside. | A companion. |
 | **Sirens** | Live | Sirens, alarms, loudspeakers (car alarms, speakers). | 15 once | Freezes, flashbacks. | A companion. |
 | **Specific Dates** | Live | An anniversary (Trigger Param month-day, e.g. 10-17): 15 at the start of the day, raised all day. | 15 + 0.2/s | Withdrawn all day. | A companion. |
 | **Vehicles** | Live | Riding in, or near a moving, vehicle. | 5 + 1/s | Tense, hesitates to get in. | A companion. |
