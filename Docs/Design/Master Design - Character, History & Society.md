@@ -45,7 +45,7 @@ The "Locked Survivor Structure".
   - **Resolve** = "I keep going": fear and panic resistance, sticking with hard tasks, resisting surrender, continuing under pain.
   - **Composure** = "I keep my cool": accuracy under pressure, mistakes, outbursts, precision.
 - **Moral Compass (six scales, the more negative end on the left):** Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate.
-  - The first four are in the game. 📋 **Deceitful-Honest** and **Cold-Compassionate** were added 2026-12-14 from the farm event.
+  - All six are in the game. **Deceitful-Honest** and **Cold-Compassionate** came from the farm event.
   - **Deceitful-Honest:** lying, keeping or breaking your word, and honorable vs dishonorable conduct.
   - **Cold-Compassionate:** the tone and intent of what you say (Cold / Blunt ↔ Understanding / Empathetic). It also lets short choice
     labels like [Offer condolences] tell the system what a reply means.
@@ -90,7 +90,7 @@ The "Locked Survivor Structure".
 - **26 detect by themselves.**
 - **14 need a Fear Trigger Zone or a script:** Water, Afraid of Depths, Storms, Underground, Ruins, Cold, Outsiders, Hospitals, Needles, Radios, Phones, Mirrors, Children's Voices, Sacred Places.
 - The full table is in Docs/Trait Master List - Sorted.md.
-- **Breaking points are not built yet.**
+- **Breaking points are built** (BreakingPoint, on every survivor). At Fraying (75) the break they're heading for is picked from the Moral Compass, Resolve, Composure, Hope, wounds and what's around them, and shown with the reason, so at 100 it's no surprise. Panic, Frozen (can't move), Shutdown (can't move or act), Aggression, Desperate Heroism (fear can't touch them for a while) and Obsession. Afterward Stress drops, Trauma rises, and a freeze can leave the Failed To Act wound.
 
 ## Core design philosophy
 

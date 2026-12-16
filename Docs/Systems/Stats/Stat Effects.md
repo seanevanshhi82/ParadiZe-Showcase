@@ -115,14 +115,14 @@ Level-ups give **1 point per level** (was 2 on the 1-20 scale); AI survivors spe
 | Composure | Today only the ladder gate (Fear of Heights). |
 | Still open | Awareness, Immunity, Luck. (Hope is a meter now.) |
 
-**Stress triggers (design notes, not built):** taking damage; losing allies; low Hope; being greatly outnumbered.
-Personal triggers per character - the same event hits some far harder (e.g. seeing a dead child), and seeing signs of carnage.
+**Stress triggers (built, in FearSensor - everyone has them, held fear or not):** getting hurt (by how much health was lost); a squad mate dying (double if you saw it, plus Hope loss and Trauma); being outnumbered (infected in sight against your side, worse for Jumpy, half for Steady Nerves); low Hope (a slow creep below 30); each body seen up close, and carnage (4+ bodies around you). Trauma-Hardened takes the dead and losses at half.
+Still to come: personal triggers per character - the same event hits some far harder (e.g. seeing a dead child).
 **Fears (data built 2026-10-31, Assets/-Data/Fears):** Fear of Heights, Claustrophobic, Pyrophobic, Hydrophobic, Afraid of Depths - each with a trigger, a stress amount and a behaviour, and a per-survivor severity (Uneasy .. Traumatized). Trigger detection is not built; each tied to its own triggers
 (feeding the Stress meter / gating actions the way Fear of Heights gates ladders).
 Open: what each stress level does, and what happens at 100 (breaking point).
 
 ## Moral Compass and outlook (not 1-10 stats)
-- **Moral Compass scales** (-1 .. +1): the code has the first four, named Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious. The design now has six, written negative end first (Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate); Deceitful-Honest and Cold-Compassionate aren't in code yet. Read only by dialogue: Ink `lean("Ruthless")`, `nudge(...)`, `check("Bold > 0.3")` (`World/InkDialogue.cs`, `CharacterStats.Check`). No gameplay system reads them yet.
+- **Moral Compass scales** (-1 .. +1): all six are in the code, named Bold-Cautious, Selfless-Selfish, Merciful-Ruthless, Trusting-Suspicious, Honest-Deceitful, Compassionate-Cold (the design writes them negative end first: Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate). Breaking points read them to pick how someone breaks. Read only by dialogue: Ink `lean("Ruthless")`, `nudge(...)`, `check("Bold > 0.3")` (`World/InkDialogue.cs`, `CharacterStats.Check`). No gameplay system reads them yet.
 - **Outlook** (Expectation: Optimistic / Realistic / Pessimistic / Fatalistic; Worldview: Idealist / Realist / Cynic): only `check("outlook:...")` / Requirement lists. Nothing in gameplay yet.
 
 ## Notes

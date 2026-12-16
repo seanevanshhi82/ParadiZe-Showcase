@@ -18,8 +18,8 @@ Status key: ✅ in the game · 🔨 in progress · 📋 designed, not built.
 spend points. *Full: Master Design - Character, History & Society.*
 
 **Moral Compass** ✅: six sliding scales for how a survivor naturally makes decisions, the more negative end on the left:
-**Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate**. The first four are in the game; Deceitful-Honest (lying, keeping your word, honorable conduct) and
-Cold-Compassionate (the tone and intent of what you say) are 📋 designed. Choices push them over time (lying pushes toward Deceitful). They shape
+**Cautious-Bold, Ruthless-Merciful, Selfish-Selfless, Suspicious-Trusting, Deceitful-Honest, Cold-Compassionate**. All six are in the game; Deceitful-Honest covers lying, keeping your word and honorable conduct, and
+Cold-Compassionate covers the tone and intent of what you say. Choices push them over time (lying pushes toward Deceitful). They shape
 dialogue, decisions, relationships and breaking points. *Full: Master Design.*
 
 **Outlook** ✅: how a survivor interprets events. **Expectation** (Optimistic, Realistic, Pessimistic, Fatalistic) plus **Worldview**
