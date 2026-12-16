@@ -159,6 +159,23 @@ A group tied to one of these places **must take one of its options as its core**
 
 **Tactics:** clear sightlines across open fields; ditches and fences; guard towers.
 
+### Desert
+*(New Mexico, Flagstaff, the Desert Southwest)*
+
+Tactics: sand pits and buried traps, heat-shimmer cover, dune ambushes, dry riverbed routes, sand berms. Doctrine options to be decided (see [Proposals](Proposals.md)).
+
+### Plains
+*(The Midwest, the edge of the Dead Plains)*
+
+Tactics: grass-covered trenches, long-range firing lines, open-ground bait, flooding fields into mud. Doctrine options to be decided (see [Proposals](Proposals.md)).
+
+### Snow & ice
+*(The North, the Midwest, the Rockies; even the Lowcountry sees snow some years)*
+
+In the North and the Midwest, **winter can be deadlier than the infected.** Unlike the other categories, this one is **seasonal**: it applies wherever and whenever winter sets in hard.
+
+Tactics: ice-break traps, avalanches, snow caves, white camouflage, moving fast over frozen lakes, approaching in a snowstorm. Doctrine options to be decided (see [Proposals](Proposals.md)).
+
 ---
 
 ## Anywhere
