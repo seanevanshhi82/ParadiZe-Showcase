@@ -1,8 +1,30 @@
 # Story: Lowcountry Settlements and Factions
 
-Design notes only. The story spans about **25 years**. Hilton Head is in its own doc (Docs/Story - Hilton Head Settlement.md).
+Design notes only. The story spans about **25 years**.
 
-## Savannah (GA): the port enclave
+## Settlements vs factions in the Lowcountry
+
+The area has only **two settlements**: **Hilton Head** (its own page: [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md)) and **Savannah**. They're extremely close to each other, especially by water.
+
+Everything else in the area is a **faction**, not a settlement. The main ones:
+- the apartments and Hill's Farm, combined
+- the high school
+- the hotel at Coligny Beach
+- the garage group
+- the May River floating town
+- the hospital out by I-95
+- the prison
+- Parris Island: the corporation's private security and the surviving Marines
+- Sun City
+- the Yacht Club
+
+There are other small factions still to be added.
+
+---
+
+## Settlements
+
+### Savannah (GA): the port enclave
 
 - **Most of Savannah has fallen**, except the area around the port.
 - **A cramped enclave:** vertical dwellings built from shipping containers, with containers also used to blockade the gaps between buildings.
@@ -10,9 +32,20 @@ Design notes only. The story spans about **25 years**. Hilton Head is in its own
 - **The ships:** many have fallen into disrepair, and some have become **floating settlements**.
   - Some built **cages below the hull** that hold zombies. Their frantic clawing works as an automatic barnacle-removal system.
 
-## The high school outpost (Hilton Head Island): one of the first outposts
+### Hilton Head
 
-*(Corrected 2026-12-15: it's the high school on Hilton Head, not Bluffton.)*
+See [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md).
+
+---
+
+## Factions
+
+### The apartments and Hill's Farm
+
+- The main character's apartment complex and the farm next door, eventually **combined into one faction**.
+- Later the original apartment group moves to the south end of Hilton Head, but the farm keeps running, and people who work it still live in the apartments, behind a wall around both.
+
+### The high school (Hilton Head Island): one of the first outposts
 
 - **The storm shelter:** the high school is used as a shelter during storms, so a lot of people flee there early on.
 - **The principal:** served in the military, and organizes the staff, students and other survivors into a disciplined group.
@@ -28,15 +61,53 @@ Design notes only. The story spans about **25 years**. Hilton Head is in its own
   - **A flashback twist:** maybe he wasn't the hero. Someone else was, and he took the credit when that person died.
   - The full story: [The School Hallway Incident](Story%20-%20School%20Hallway%20Incident.md).
 
-## The May River flotilla: an early outpost
+### The hotel at Coligny Beach
 
-- At the mouth of the May River: boats and platforms chained or tied together.
+- Vacationers who stayed instead of evacuating and fortified a beachfront hotel.
+- Later it becomes part of the first container-wall safe zone at Coligny (see [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md)).
+
+### The garage group
+
+- A group based in an auto garage: mechanics and people good with vehicles and tools.
+- Also appears as the Gearheads in [Emergent Factions & Grudges](../Design/Design%20-%20Emergent%20Factions%20%26%20Grudges.md).
+
+### The May River floating town
+
+- At the mouth of the May River: boats, rafts and platforms tied or chained together into a **fixed floating town**.
 - Lives on **fishing** and a constant supply of **fresh water**.
 
-## The Ridgeland prison: the biker gang
+### The hospital by I-95
 
-- The nearby prison in Ridgeland (to confirm the real location) becomes home to a **biker gang**.
-- They organize former inmates and other outlaws into **raiding parties**.
+- Medical staff often **stay behind during evacuations**, and the hospital doubles as a **shelter**.
+- So from the start it has doctors, nurses and medicine, and a lot of patients and frightened people to look after.
+
+### The prison (Ridgeland, location to confirm)
+
+- **The first experiments:** many of the inmates were **experimented on first**. They were never expected to get out.
+- **After the collapse, the prison fights itself:**
+  - the **corrupt warden and his guards**, who took bribes for the experiments;
+  - **rival gangs** among the inmates.
+- **The guards pull back:** most of the corrupt guards and the warden retreat to their homes, leaving a couple of **rookie guards** behind. The prisoners are still locked inside, but the rookies know they'll likely be killed if they open the secure door to bring food.
+- **The biker gang arrives:** shortly after the outbreak, an **outlaw motorcycle club** rides up, led by the **son of a man serving time there**. They find the prison barely guarded.
+- **Father and son:** the son springs his father, who **takes back leadership** of the club. The tension between the two over who really leads drives their story.
+- **Down to the island:** the club then decides to ride down to Hilton Head.
+- **Raiding parties:** they organize former inmates and other outlaws into raiding parties.
 - Somewhere in the 25 years, either:
   - they're defeated, and retired former members now live in the settlement, or
   - a deal is made and they work as a **security force**.
+
+### Parris Island: the Marine base
+
+- The base is **divided** between the **corporation's private security forces** (the company that started all this) and the **Marines stationed there who survived**.
+- The split **widens as the truth comes out** about what happened on the base.
+
+### Sun City
+
+- A gated, walled **retirement community** out towards I-95.
+- It's full of retirees, but more than a few are **ex-military who have seen war first hand**. They were smart enough to get the gates closed and watched early, and they've kept it safe.
+- They use **golf carts** to move into position fast, or shoot from them and drive off.
+
+### The Yacht Club
+
+- **Extremely wealthy people** who were either **connected to the corporation** or **warned ahead of time** by it.
+- They took their families **out to sea** and are **hoarding supplies**.
