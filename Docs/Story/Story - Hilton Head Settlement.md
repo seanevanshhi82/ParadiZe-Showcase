@@ -31,6 +31,14 @@ One of the lighter, hopeful substories. Design notes only.
 5. **The night run:** one night, the player drives it from the school down to the beach, through the neighbourhoods and the hotels, playing the music and giving away free ice cream. The **local kids and the tourist kids** come **rushing out, shocked and amazed**. It becomes a memory they treasure.
 6. **The landmark:** after its rounds, the truck is **parked in the middle of the beach** and becomes a permanent **ice cream stand**. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
 
+## Planned: the Hilton Head brochure
+
+*(Long-term plan.)*
+
+- A **tourist brochure for Hilton Head as it is in the infected future**, not a present-day one: the walled beach, the hotels, the trench, the attractions.
+- **It changes as the world does.** After the ice cream truck story, the truck appears on the brochure as a new attraction. Other events and landmarks could be added the same way, so the brochure **shows the settlement's growth over time**.
+- Ties in with the zombie safari brochure idea (see [Settlements](Settlements.md)).
+
 ## Story hooks
 
 - **Vehicles:** the Vehicle system, repair traits like Grease Monkey and Mechanic Mind, and the planned Street Smarts repair bonus.
