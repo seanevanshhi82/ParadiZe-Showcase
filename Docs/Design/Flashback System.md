@@ -2,7 +2,9 @@
 
 > Flashbacks let you see the world at different points across the 25 years: not only the successes, but the failures too.
 > You play other people's past through their own eyes, and what you see shapes who they become, what you believe about them,
-> and what you do next. (Designed, not built.)
+> and what you do next. (Designed. The scenes aren't built yet, but the off-screen history already produces each survivor's
+> **flashback seeds**: what they could tell you about, what really happened, how they tell it, what it can set, and what brings
+> it up.)
 
 ---
 

@@ -68,7 +68,7 @@ These values help **set each survivor's Moral Compass, outlook and some of their
 
 ---
 
-> **Status: a first working version of Phase 1 exists.** It builds the world from a seed, runs the first week hour by hour (4,000 survivors and 500 infected in about a second and a half), forms the groups, and turns each survivor's record into starting Moral Compass, outlook and trait nudges. Every number is still a first pass to tune. Not yet hooked into game start.
+> **Status: a first working version of Phase 1 exists.** It builds the world from a seed and runs the first days hour by hour: 200 survivors and 600 infected in the Lowcountry, until about half are left (day 4 or 5). It forms the groups and turns each survivor's record into starting Moral Compass, outlook and trait nudges. Only about a hundred people are worked out this early; the rest of the world's people are made later, closer to when the player meets them, with more history behind them. Every number is still a first pass to tune. Not yet hooked into game start.
 
 ## Phase 2: Factions take shape... or don't
 
@@ -275,6 +275,8 @@ So the idea is always in the world, but **who fills that role** changes each gam
 - **Leaders have emerged** or been chosen.
 - Groups have **assessed their situation** and **made plans** as best they can.
 - The last piece: each **settlement's doctrines** (how it lives and defends its home) and each **faction's strategy** (how it fights). Those are on their own page: [Settlement Doctrines & Faction Strategies](Design%20-%20Faction%20Doctrines.md).
+
+> **Status: a first working version of Phase 2 exists.** It runs straight after Phase 1, one day at a time for about three months: food and water, the infected, plans and votes, people walking out, groups hiding from each other, leaders rising and falling. At the end, signature factions are filled (by the original or a new version) and every faction picks its strategy, with an experience level earned from the fights it actually saw. Seasons matter: rain, the sun on the stills, fishing and gardens follow the time of year. Settlement doctrines come later, once settlements exist.
 
 *(More to come.)*
 
