@@ -149,6 +149,52 @@ Starving groups raid, raids breed resentment, resentment brings more raids. Left
 
 *(Sean: more ideas to add here.)*
 
+### Leadership: why it usually starts with one person
+When there's no clear choice or agreement, a group may decide **a single leader isn't the answer**. At the end of the day that's a dictatorship.
+
+**Sean's take:** in the **most dangerous times**, a decent leader who **acts quickly with a clear plan**, even a flawed one where some parts fail, is often far better than a council of the ten best leaders in history who miss chances and lose the initiative while they weigh every point of view. You don't send an army into battle with two commanders who confer before every order. The ranking officer is given an overall strategy and goal, then gives orders to those below him, making small tactical changes to carry out the original orders. It's a clear, straight line that gets things done without getting stuck second-guessing. **Once things are stable** and danger isn't immediate, other forms of leadership are usually better.
+
+So groups **often start with a single leader in charge**, which lasts until either:
+- **things stabilize and slow down**, or
+- the leader makes **one mistake too many, or one big one** that people can't forgive.
+
+### Forms of leadership
+These can and do **change as the group grows**.
+
+1. **Dictatorship**
+   - **What he says goes**, no questions asked.
+   - **Listens to advice if time allows**, but once he makes the final call, the discussion is over.
+   - **One ruler plus a 3-person elected council** that can overrule a decision with a **unanimous** vote.
+   - **One ruler sets the agenda**, and a small council carries out his orders.
+2. **Co-leaders**
+   - **A:** two people with **different views**. Both must agree; if they don't, a **public vote** or a **council** settles it.
+   - **B:** two rulers. One handles **long-term strategy**, the other **day-to-day rule**.
+3. **Triad**
+   - **Three leaders with defined roles**, each the final word in their area: **Security**, **Community**, and **Logistics & Resources**.
+   - **Voting triad:** three people vote on each issue and **2 votes carry**. They can be **elected, selected or appointed**.
+4. **Single ruler plus the people:** one ruler handles day-to-day issues. **Major issues** go to a **public vote** or a **randomly selected jury**.
+5. **Elected council:** an **odd number** of members, majority rule.
+6. **Representative council:** each member is elected to fill **a specific role**, but can be **overruled by a majority** of the other members.
+7. **War leader** *(optional)*: in wartime a council can choose one leader with **absolute power until the war ends**, when power returns to the council.
+
+### Forms of security
+Some of these are only practical for a large group, but they're all options.
+
+1. **Town watch:** everyone takes turns on guard. Fair, but not the best use of everyone's skills.
+2. **Militia:** mainly a defense force of volunteers, or people called up from their regular jobs. Training varies widely.
+3. **Elected sheriff:** can **deputize** people to handle security and enforce laws. Only as good as the sheriff.
+4. **Trained local security:** highly trained and organized, drawn from the local population. Effective but **expensive**: they eat resources and take workers away from other jobs.
+5. **Ranger corps:** patrols **outside the walls** and spots threats at the borders, on patrols that often last **days or weeks**.
+6. **Outside security:** *(to come)*
+7. **Mercenaries:** highly trained ex-soldiers, **loyal as long as you can pay**.
+8. **A hired biker or road gang:** can be effective, but many may not want to leave. *(Sean: finish this thought.)* This matches the Ridgeland prison bikers, who by 2051 may be working as hired security.
+
+### Tabled: credit and blame
+*(Sean: set aside for now; it needs more work.)* The idea is to track **who or what people credit or blame for big events**. For example: the camp wakes to find the food stockpile broken into. Whose fault is it? The leader's? The guard who was watching outward instead of in?
+
+### (proposal) How these become variables
+Each group's **leadership form** and **security form** could come out of the Phase 2 vote, based on its members' Moral Compass, Influence and how much danger they're in. A frightened group picks a dictator; a stable one drifts toward a council. Those changes **over time** give each playthrough a different political history, and each one leaves its own **weak points**: a dictator who can be toppled by one big mistake, a council too slow in a crisis, mercenaries who leave when the pay stops.
+
 ---
 
 ## Hunger and thirst: a slow decline, not a quick death
