@@ -158,6 +158,8 @@ Starving groups raid, raids breed resentment, resentment brings more raids. Left
 ### Everyone's appetite is different
 Some people eat once a day; others aren't happy without three meals. Each person has their **own expected meals**, and only those count as missed. Being unhappy about a missed meal **doesn't mean losing health.**
 
+**No health-point loss at all (Sean, confirmed).** Hunger and thirst never take HP directly. Their damage comes through **stamina and exhaustion** and a **weaker immune system**. A starving person who dies is killed by sickness, cold or heat they could no longer fight off, not by a hunger bar ticking down their health.
+
 ### The hunger scale (100 = can't eat another bite, 0 = dead)
 
 | Hunger | How it feels |
@@ -170,7 +172,7 @@ Some people eat once a day; others aren't happy without three meals. Each person
 | 40–50 | Constantly thinking about food, worse at most tasks. Up to **2** effects at once, **twice as severe**. |
 | 30–40 | Trouble sleeping, wakes tired and sluggish. Up to **3** effects, more severe. |
 | 20–30 | Weaker immune system, more likely to get sick. All the effects can come and go, more severe. Less resistance to heat and cold, which also ties into sickness. |
-| Below 20 | **The danger zone.** Less and less able to do anything; even moving hurts. Mostly bedridden, slowly wasting away until sickness or death takes them over roughly **another month**. |
+| 20 and below | **The danger zone.** Less and less able to do anything; even moving hurts. Mostly bedridden, slowly wasting away until sickness or death takes them over roughly **another month**. |
 
 ### How fast it drops
 - About **−10 for each expected meal missed**, down to 50. Someone who eats three meals a day starts near 90 after breakfast, is around 80 by lunch and 70 by dinner. Skip dinner and they wake up hungry, but still only around 60.
@@ -196,7 +198,7 @@ Off-screen, people find their own ways to stay out of the danger zone, and **the
 ### Compared with the current code
 *(Claude's note.)* The current survivor hunger (Formulas and Percentages, section 11) already has some of this: drain slows near empty, personal meal times, and appetite per person. But it differs in three ways:
 - it drains **by the hour** instead of **by missed meals**;
-- **health starts dropping after 3 days** at 0 food and 2 days at 0 water, far faster than this design;
+- **health starts dropping after 3 days** at 0 food and 2 days at 0 water. This design removes HP loss from hunger and thirst entirely;
 - there's **no starvation recovery period**.
 
 These are changes for the code later.
