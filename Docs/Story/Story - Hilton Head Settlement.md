@@ -28,6 +28,7 @@ One of the lighter, hopeful substories. Design notes only.
    - **repair it**, or
    - **haul it back in secret** to the **high school's machine shop** to be fixed. The students get to see it first, and they **keep it a secret**.
    - **A way into the hallway story:** time spent at the school while the truck is repaired can be the player's entry into [The School Hallway Incident](Story%20-%20School%20Hallway%20Incident.md). For example, the students proudly retell the football captain's legend, and something about it doesn't sit right.
+   - **Something to bond over:** the truck can be finished around the time the hallway story's painful truths come out. Working on it together, and the joy of the finished truck, gives the people at the school something to **come together over** after hearing about the horrible things in their past.
 5. **The night run:** one night, the player drives it from the school down to the beach, through the neighbourhoods and the hotels, playing the music and giving away free ice cream. The **local kids and the tourist kids** come **rushing out, shocked and amazed**. It becomes a memory they treasure.
 6. **The landmark:** after its rounds, the truck is **parked in the middle of the beach** and becomes a permanent **ice cream stand**. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
 
