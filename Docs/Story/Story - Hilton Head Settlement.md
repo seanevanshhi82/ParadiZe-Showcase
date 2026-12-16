@@ -31,6 +31,7 @@ One of the lighter, hopeful substories. Design notes only.
    - **Something to bond over:** the truck can be finished around the time the hallway story's painful truths come out. Working on it together, and the joy of the finished truck, gives the people at the school something to **come together over** after hearing about the horrible things in their past.
 5. **The night run:** one night, the player drives it from the school down to the beach, through the neighbourhoods and the hotels, playing the music and giving away free ice cream. The **local kids and the tourist kids** come **rushing out, shocked and amazed**. It becomes a memory they treasure.
 6. **The landmark:** after its rounds, the truck is **parked in the middle of the beach** and becomes a permanent **ice cream stand**. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
+   - **The stand: ParadiZe Cones.** A white vintage truck with a blue-and-white striped awning and a giant three-scoop cone on the roof. The menu is just **Chocolate, Vanilla or Swirl**: what the settlement can make. Its sign reads "Ice Cream, Treats, Good Vibes. Only at Hilton Head Island."
 
 ## Planned: the Hilton Head brochure
 
