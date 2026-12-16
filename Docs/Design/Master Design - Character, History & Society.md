@@ -176,6 +176,10 @@ Each wound has an **Origin** (what caused it), a **Vulnerability** (situations t
 
 Wounds are not necessarily permanent. Depending on time, support and choices they may heal, scar over, or transform into Traits.
 
+**What's built (wounds).** All ten wounds exist, each with what aggravates it, a stat cost, Hope lost per day and a recovery path. What can cause them (always a chance, never certain):
+- **From the first days and months (off-screen history):** losing family (Unresolved Grief), leaving someone behind and watching them die (Survivor's Guilt), being left behind or shut out (Broken Trust), seeing many people die (Shell Shock), always having to make the call (Burdened), being pushed out as leader (Failed Leader), doing things they were against (Self Loathing).
+- **In play:** freezing at a breaking point (Failed To Act), lashing out (Self Loathing, likelier for kind people), panicking under fire (Shell Shock), breaking again and again (Emotional Numbness), losing a loved one (Unresolved Grief), losing their last anchor (Death Wish).
+
 ### 7. Anchors - why does this person keep going?
 Among the most important systems in the game.
 - **Person:** Spouse, Child, Friend, Mentor.
