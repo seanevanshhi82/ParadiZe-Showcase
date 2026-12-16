@@ -12,7 +12,6 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 
 **Hooks:**
 - **Settlement growth over time:** Settlement.cs / base systems.
-- **Vehicles:** the Vehicle system, repair traits like Grease Monkey and Mechanic Mind, and the planned Street Smarts repair bonus.
 - **Hope:** morale and Hope (the stat has no effect yet). A natural place for the hopeful counterweight to the Stress / trauma events.
 - **Trench + gators:** a hazard that hurts the infected. An environmental defence idea for other bases too.
 - **Barter / labour economy:** seasonal workers as recruitable NPCs.

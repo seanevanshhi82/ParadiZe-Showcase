@@ -26,3 +26,7 @@ One of the lighter, hopeful substories. Design notes only.
    - **haul it back in secret**
 4. **Repaired:** drive it through the neighbourhoods and the hotels, playing the music and giving away free ice cream.
 5. **The landmark:** the truck finally settles on the beach as an immobile ice cream stand. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
+
+## Story hooks
+
+- **Vehicles:** the Vehicle system, repair traits like Grease Monkey and Mechanic Mind, and the planned Street Smarts repair bonus.

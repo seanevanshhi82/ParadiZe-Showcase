@@ -72,7 +72,10 @@ See [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md).
 - **Defence:**
   - armour made from football and baseball pads
   - the sports teams serve as the defence force against raiders and infected
-- **The workshop:** fabricates items, including an **armoured school bus**.
+- **The workshop:** the school's machine shop, where car repair was taught, fabricates items, including an **armoured school bus**.
+  - **The teenagers' bus:** the students keep coming up with wild ideas and suggestions, and finally convince the principal to let them try on one of the buses.
+  - The result is an **armoured transport** full of ideas that sound crazy on paper and that no adult ever thought of, but that **work**.
+  - It makes the school one of the **first places seen with a heavily modified vehicle**.
 - **The science teacher:** teaches students to make gunpowder, explosives, perhaps antibiotics, and much more.
 - **Years later:**
   - the students are now the teachers
