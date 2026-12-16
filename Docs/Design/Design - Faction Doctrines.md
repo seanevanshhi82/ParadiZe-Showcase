@@ -1,14 +1,17 @@
 # Settlement Doctrines & Faction Strategies
 
-*Started 2026-12-15. The lists were collected by Sean. Anything marked **(proposal)** is Claude's suggestion. Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
+*Started 2026-12-15. Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
 
-- **Settlements have doctrines.** A settlement is bigger than a faction, so it has a doctrine: how it lives and defends its home.
-- **Factions have strategies and tactics.** Each faction has **one strategy**: how it fights.
+- **Settlements** A settlement is comprised of the various Factions within its borders. Settlements set a core Military Doctrine.
+   It may adopt additional Military Doctrines as needed. (Up to two additioal.)
+- **Factions** Each faction adopts its own **Strategy** that tactics to advance the Settlements Doctrine. 
+  **Each Faction** may work with or independently of other factions.
 
 ---
 
-## The following locations always have the location-specific doctrine below
+## Settlements located at certain locations must choose as its core Military Doctrine. 
 **Then each selects up to 2 more from the list to create different strategies.**
+Example: A Faction based at May River must adopt the Floating City Doctrine as its core Doctrine. 
 
 *Note: settlements may adopt different doctrines as the need arises.*
 
@@ -23,7 +26,8 @@
 | The highway city (Mixing Bowl) | Bridge Control | |
 | Asheville | Mountain Hold | Hive |
 
-### Factions that already fit a strategy
+### The following Factions must adopt 1 Strategy that is tied to that location:  
+Example: A faction located at Norfolk Naval Base must adopt at its core a Naval focused strategy. 
 
 | Faction | Strategy |
 |---|---|
