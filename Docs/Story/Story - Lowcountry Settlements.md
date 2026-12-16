@@ -44,6 +44,13 @@ There are other small factions still to be added.
 - **Thrives on the port:** sea transport is still a working network.
 - **The ships:** many have fallen into disrepair, and some have become **floating settlements**.
   - Some built **cages below the hull** that hold zombies. Their frantic clawing works as an automatic barnacle-removal system.
+    - **The cage:** chain-link or wire fencing shaped to the curve of the hull, joined into one long **U-shaped cage**, open on top.
+    - **Hooks at every corner:** the cage rests on the bottom when not in use, and is **raised against the hull** for cleaning.
+    - **Riling them up:** people inside **tap on the hull**. The infected claw at the sound and scrape off the barnacles, harmless to the steel.
+    - **Fresh crews:** fingers wear down on barnacles, so cages need new infected now and then. Ports keep a steady demand for **live captures**.
+    - **It works only with the infected:** they don't need to breathe, so they can stay underwater indefinitely.
+    - **Slows rust:** keeping the hull clean stops growth from trapping moisture, part of why the ships still float after 25 years.
+    - **The danger:** a cage that breaks loose, or a raise gone wrong near the dock, makes a natural **accident or sabotage** event.
 
 ### Hilton Head
 
@@ -126,3 +133,14 @@ See [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md).
 
 - **Extremely wealthy people** who were either **connected to the corporation** or **warned ahead of time** by it.
 - They took their families **out to sea** and are **hoarding supplies**.
+
+---
+
+## Story hooks
+
+- **Factions and settlements:** Savannah, Hilton Head and the factions above. Fits Settlement.cs and the faction design (Docs/Faction-Base-Camp-Design.md).
+- **Sea travel:** a viable network for trade and travel between coastal settlements. Floating settlements need a boat / sea layer.
+- **Gear:** sports-pad armour and the armoured school bus (vehicles + crafting).
+- **Book Smarts:** the science teacher (gunpowder, explosives, antibiotics) fits the planned Book Smarts "create systems" role.
+- **Trauma, reputation and secrets:** the football captain's stolen heroism, like the farmer's hidden-truth branch.
+- **Timeline:** the 25-year span means flashbacks plus "years later" states for each place.

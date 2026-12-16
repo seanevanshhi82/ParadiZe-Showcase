@@ -8,17 +8,6 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 - **Plains options:** *Wall and Trench* (the Midwest wall: long earthworks across open ground), *Open-Ground Watch* (nothing can cross the flatland unseen), *Mobile Plains* (vehicles or horses; distance is the defense).
 - **Snow & ice options:** *Winter Fortress* (stock up and wait out the winter behind walls), *Let Winter Fight* (retreat, burn or hide supplies, and let the cold finish the enemy, like the Frozen Trap), *Winter Raiders* (the season others hide in is when they strike, across frozen lakes and in storms).
 
-## Lowcountry Settlements
-
-**Hooks:**
-- **Factions and bases:** port enclave, high school, flotilla, prison gang, Hilton Head. Fits Settlement.cs / faction design (Docs/Faction-Base-Camp-Design.md).
-- **Sea travel:** a viable network for trade and travel between coastal settlements. Floating settlements need a boat / sea layer.
-- **Gear:** sports-pad armour and the armoured school bus (vehicles + crafting).
-- **Book Smarts:** the science teacher (gunpowder, explosives, antibiotics) fits the planned Book Smarts "create systems" role.
-- **Trauma, reputation and secrets:** the football captain's stolen heroism, like the farmer's hidden-truth branch.
-- **Timeline:** the 25-year span means flashbacks plus "years later" states for each place.
-
-
 ## Hilton Head Settlement
 
 **Hooks:**
