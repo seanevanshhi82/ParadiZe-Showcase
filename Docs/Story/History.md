@@ -33,6 +33,13 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 - They're mostly people **born well after the outbreak**, who have never had to live in fear of the infected, and hope they never will.
 - To them, an infected person is **someone with a virus who is being abused**.
 
+## Speech, accents and media
+
+- **Accents come back.** Before the outbreak, kids heard the same shared voices on TV, the radio and the internet, so regional speech had been evening out. By 2051, nobody has had broadcast TV or the internet for 25 years. A child born behind a settlement's walls learns to talk only from family and neighbors.
+- **The young sound like where they're from.** Older survivors still talk much as people did in 2026, fairly neutral. Those born after the outbreak each sound like their own settlement, with local words and sayings no other region uses. Regions drift apart in speech as well as politics: a trader from the Northeast coast and one from the Desert Southwest may struggle with each other's slang.
+- **Speech gives people away.** How a stranger talks can reveal which settlement they grew up in, or that they're lying about it.
+- **Media in 2051.** People are far more likely to listen to something like an **old-time radio show** than to watch any broadcast video. Video is watched at home, on old VHS tapes and DVDs, wherever there's power to run them. *(Radio's bigger role: to be developed.)*
+
 ## Regions of the continental US
 
 **Regions formed mostly along natural barriers:** mountain ranges, heavy forest, rivers. An early baseline map has 12 regions
