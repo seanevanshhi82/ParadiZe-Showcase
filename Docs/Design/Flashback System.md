@@ -17,8 +17,12 @@ else's eyes.
 
 - **Meeting someone new.** When you meet a new character, there's a chance a flashback is offered. You ask them something
   like *"Where were you when it started?"* and they begin to tell you. The scene cuts to that moment, and you play as them.
+- **Stepping out of a flashback.** All that's really happening is the player listening to someone recall an event, so for
+  flashbacks that aren't **critical to the story** or **time-sensitive**, the player can break off: *"Hold that thought, I've got
+  something I need to do."* The story can be picked up again later.
 - **Not only origins.** Flashbacks can show any point in the 25 years: the day it began, the year a settlement was founded,
   the night a family was split up.
+- **More triggers:** trust, an anniversary, a place or an object they recognize can also open a flashback later.
 - **Possible later feature: starting one yourself.** You might trigger a flashback on purpose by **telling a certain story
   to someone**, or while **holding an item** from that time (a hat, a key, a photo). That takes you back to replay that moment.
   Why you'd want to is still open; it might just be an interesting thing to add later.
@@ -42,6 +46,8 @@ The person telling the story is standing in front of you, so they survived. If t
 flashback, **the scene cuts off.** Back in the present they go quiet, get uncomfortable, and refuse to keep talking about it.
 The story never breaks.
 
+**Refusals aren't forever.** With more trust, or on the anniversary of that day, they may try again.
+
 ### Someone else's story: the outcome is open
 
 Some flashbacks are played as people who aren't in front of you, so what happens to them really is open.
@@ -52,7 +58,8 @@ behind him. The player believes him. Then a flashback shows what really happened
 ago. When the other arrives, they're carrying the ashes. Six years of keeping a promise: they never came to visit, they came to
 bring her here.
 
-The flashback isn't explaining a twist the player already saw: **it is the twist.**
+The flashback isn't explaining a twist the player already saw: **it is the twist.** The player decides who died,
+by how the flashback is played; the scene happens either way.
 
 ## 5. Unreliable narrators
 
@@ -67,6 +74,8 @@ ties into:
 
 - **Deceitful – Honest** on the Moral Compass: a lying narrator is a Deceitful character showing it.
 - **Memory** ("What happened? Who remembers it? What do they believe happened?"). Not every mismatch is a lie.
+  Keep both a **lie** the narrator knows they're telling, and a **false memory** they truly believe (remembering themselves as
+  braver). They look the same in the flashback; the difference shows later.
 
 ## 5b. Rise and fall
 
@@ -97,6 +106,9 @@ A flashback tells **the player** something. It does not tell **the character.**
   they'll find.
 - **Only evidence lets you act.** Without it, it's just a feeling in your head. You can't expose the truth with nothing to show
   anyone.
+- You *can* still accuse someone on a hunch, but it costs you. With no proof, people side with the person you
+  accused, your reputation drops, and they now know you're digging. With evidence, the same accusation lands. So the choice is
+  real: act on the feeling now, or wait until you can prove it.
 
 This ties into **Suspicious – Trusting** (the hunch), **rumors** (a hunch is a low-confidence rumor), and **reputation**.
 

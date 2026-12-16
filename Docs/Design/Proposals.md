@@ -4,34 +4,9 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 
 ## Settlement Doctrines & Faction Strategies
 
-- **How these become variables:**
-  - A settlement's doctrines: its core (from its location category, if it has one) plus up to 2 more from anywhere on the list its home allows.
-  - A faction's strategy comes out of who's in it (Moral Compass, traits, Phase 1 experiences), where it lives and who leads it.
-  - Both can change over time, but a new one starts at Theory.
-  - Every weakness is a story hook the player can exploit or has to defend against, such as cutting a Moving City's fuel or flooding out a Swamp group.
 - **Desert options:** *Oasis Hold* (control the only water for miles; whoever holds it holds the region), *Heat Wait* (stay sheltered by day and let the heat and thirst wear attackers down), *Night Movers* (travel, trade and fight only in the cool of night).
 - **Plains options:** *Wall and Trench* (the Midwest wall: long earthworks across open ground), *Open-Ground Watch* (nothing can cross the flatland unseen), *Mobile Plains* (vehicles or horses; distance is the defense).
 - **Snow & ice options:** *Winter Fortress* (stock up and wait out the winter behind walls), *Let Winter Fight* (retreat, burn or hide supplies, and let the cold finish the enemy, like the Frozen Trap), *Winter Raiders* (the season others hide in is when they strike, across frozen lakes and in storms).
-
-## Flashback System
-
-- **More triggers:** trust, an anniversary, a place or an object they recognize can also open a flashback later.
-- **Refusals aren't forever:** with more trust, or on the anniversary of that day, a character who stopped telling a flashback may try again.
-- **The player decides who died** (the husband's story), by how the flashback is played; the scene happens either way.
-- **Lies vs false memories:** keep both a **lie** the narrator knows they're telling, and a **false memory** they truly believe (remembering themselves as braver). They look the same in the flashback; the difference shows later.
-- **Accusing on a hunch:** you *can* still accuse someone on a hunch, but it costs you. With no proof, people side with the person you accused, your reputation drops, and they now know you're digging. With evidence, the same accusation lands. So the choice is real: act on the feeling now, or wait until you can prove it.
-
-## Emergent Factions & Grudges
-
-- **Memory time frames, starting point to tune in play:**
-
-| Memory | Lasts (for the strongest memories) |
-|---|---|
-| Short-term (mood) | A few in-game days |
-| Long-term, small deeds | Weeks |
-| Long-term, big deeds | Years |
-| Historic events (ripple tier 4: the Farm Event, the Hallway Incident) | Never forgotten; only the details drift (our code) |
-
 
 ## History
 

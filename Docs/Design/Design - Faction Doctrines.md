@@ -56,6 +56,8 @@ Settlements and factions get **better and more effective the more they actually 
 
 Past Well Trained, only **real use** moves a group up. Experience lives in the **people**: if veterans die or leave, the group can **slide back**. A faction that loses its old hands in one battle may suddenly fight like beginners.
 
+**Veteran leadership.** Loosely organized forces, such as a militia, a town watch or deputies, get a **solid boost** when they're **led and trained by a veteran**. A veteran can't make them veterans, but can lift them well above what their own experience would give them. Losing that veteran takes the boost with them.
+
 ---
 
 ## Location categories
@@ -226,3 +228,11 @@ These are better thought of as **tactics** than doctrines:
 - **Ranger:** scouting, patrols, tracking and observation far from home. Early warning, but troops spread out.
 - **Hunter:** hunting infected and tracking raiders before threats grow. Constant risk.
 - **Veteran:** a small force of very experienced survivors instead of a large army.
+
+---
+
+## How these become variables
+- A **settlement's** doctrines: its core (from its location category, if it has one) plus up to 2 more from anywhere on the list its home allows.
+- A **faction's** strategy comes out of **who's in it** (Moral Compass, traits, Phase 1 experiences), **where it lives** and **who leads it**.
+- Both can **change over time**, but a new one starts at **Theory** (see Experience above).
+- Every weakness is a **story hook** the player can exploit or has to defend against, such as cutting a Moving City's fuel or flooding out a Swamp group.
