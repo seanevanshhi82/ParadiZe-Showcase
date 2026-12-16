@@ -15,7 +15,7 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
   - The immune first-round soldiers: allies, enemies or recruitable, with exceptional stats and possible mental-defect traits.
   - A super-soldier archetype could use stats above the normal 1–10 cap, or special traits (no fear, little sleep or food, pain resistance).
 - **The giants:** advanced-stage infected from the carrier as boss-tier infected.
-- **The "cure":** areas where it was given (cities) are dead zones whose corpses poison the infected. People may still be carrying it.
+- **The "cure":** areas where it was given (cities) are dead zones whose corpses poison the infected. A rare few who were immune to it survived and may still carry it.
 - **The corporation:** the shadowy company as a long-term faction or antagonist.
 - **The carrier:** the wreck at Gibraltar, and the Admiral, as late-game or lore discoveries.
 - **The cover-up:** the hurricane-evacuation cover story; survivors who evacuated versus those who stayed.

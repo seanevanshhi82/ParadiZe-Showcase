@@ -65,6 +65,7 @@ This round is when the fake evacuation is called.
 - Weeks after the event, the corporation announces a cure and hands out large doses in major population centres.
 - In truth it's an **airborne strain that kills within about a week**, with symptoms only at the very end.
 - **The aim:** wipe out big population centres before they can join the horde. The bodies are also **deadly to the infected that eat them**.
+- **It killed the people who took it, too.** So it isn't carried around by the living, except in **rare cases of people who were immune to the "cure" itself** and survived it.
 
 ## Cures, false cures and strains
 
