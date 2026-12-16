@@ -127,6 +127,92 @@ If the group picks a plan someone voted against, that person decides whether to 
 
 This voting is part of what decides **who leads the group**, and the **agenda and methods** that leader uses.
 
+### Who really decides: honesty and influence
+- **Public vote vs private action.** Where someone sits on the **Deceitful–Honest** scale decides whether their public vote matches what they actually do. A deceitful member can agree out loud and then secretly take extra food, which is a natural source of betrayals.
+- **Not every vote counts the same.** A member's **Influence** stat weighs their vote and sways others. Influence can come from opposite ends:
+  - an **imposing presence** that intimidates people into going along;
+  - the ability to **inspire or convince** with words.
+
+  Two different routes to the same effect, like the rest of the game. This is how a strong personality, or a Jason, can end up running a group without winning it fairly. *(Influence already exists as one of the 13 stats, "will others follow me?", so this extends it rather than adding a new one.)*
+
+### Breaking the cycle of war
+Starving groups raid, raids breed resentment, resentment brings more raids. Left alone, every world would end with everyone at war, which would hurt replayability. These things break the cycle:
+
+- **People inside each group look for a way out.** Two groups stuck in constant war will have members looking for options.
+- **A change of leader,** by force or peacefully, gives the other side an excuse to **de-escalate without losing face**, because the new leader vows to change things.
+- **The infected keep everyone busy.** The same fear that keeps the regions at peace in 2051 is even stronger in the early days. People are confused and scared, and some think the human race is already doomed. They don't yet have 25 years of experience in tricking, distracting, rerouting and trapping hordes.
+- **Not every raid ends in a wipe-out,** or even a death.
+- **Not every loss means war,** especially when nobody died, or when both sides lost people and decide that makes things even.
+- **Food is easy early on.** People left full pantries when they locked up to evacuate, expecting to return within a week. Grocery stores and gas stations aren't picked bare yet.
+- **Cruelty takes time to grow.** Even the bad people of the early days are far less brazen and ruthless than they become years later. Nobody goes from a suit and tie at work one day to scrap-metal armor and a necklace of infected ears the next.
+- **So early war is rare.** Desperate people see little point in dodging hordes to fight a group that's barely surviving itself. It's far more likely they **join forces**, or that **half the group leaves** to find another group. Maybe they make it, maybe they die, but the group of 10 that's now 5 needs half the food, and its luck may start to turn.
+
+*(Sean: more ideas to add here.)*
+
+---
+
+## Hunger and thirst: a slow decline, not a quick death
+
+**The problem:** in most survival games people starve or die of thirst in minutes. Even allowing for sped-up game time, that's very unrealistic. A person can take **two to three months** to die of starvation, and around **two to three days without water**, depending on how much they sweat. In this game, **death by starvation or thirst should be almost impossible.** Hunger should be a long decline with real stakes, not a timer and not just an annoyance.
+
+### Everyone's appetite is different
+Some people eat once a day; others aren't happy without three meals. Each person has their **own expected meals**, and only those count as missed. Being unhappy about a missed meal **doesn't mean losing health.**
+
+### The hunger scale (100 = can't eat another bite, 0 = dead)
+
+| Hunger | How it feels |
+|---|---|
+| 90–100 | Stuffed. |
+| 80–90 | Comfortable. Would probably turn food down. |
+| 70–80 | A slight feeling of hunger, barely noticeable. |
+| 60–70 | Notices they want to eat. |
+| 50–60 | First negative effects, mild. One randomly picked effect: slight headache, rumbling stomach, slower stamina regen or more stamina used running, or slightly moody. |
+| 40–50 | Constantly thinking about food, worse at most tasks. Up to **2** effects at once, **twice as severe**. |
+| 30–40 | Trouble sleeping, wakes tired and sluggish. Up to **3** effects, more severe. |
+| 20–30 | Weaker immune system, more likely to get sick. All the effects can come and go, more severe. Less resistance to heat and cold, which also ties into sickness. |
+| Below 20 | **The danger zone.** Less and less able to do anything; even moving hurts. Mostly bedridden, slowly wasting away until sickness or death takes them over roughly **another month**. |
+
+### How fast it drops
+- About **−10 for each expected meal missed**, down to 50. Someone who eats three meals a day starts near 90 after breakfast, is around 80 by lunch and 70 by dinner. Skip dinner and they wake up hungry, but still only around 60.
+- **Below 50 the drop slows to a crawl,** but the **effects speed up**.
+
+### Recovery from starvation
+- A starving person **can't just be handed a pile of food** to recover instantly. In real life that's dangerous, and recovery can take months.
+- **In game, after reaching the danger zone:** max stamina and stamina regen are **halved**, and recovery takes **about two weeks**:
+  - **Week 1:** resting; sleeps more.
+  - **After week 1:** can move and work again but tires easily.
+  - **End of week 2:** about **90%** of previous max stamina.
+  - **The last 10%** returns over **one more in-game week**.
+- **The hungrier you are, the more each bite helps.** After going without for so long, scraps feel like a feast.
+
+### Thirst
+- Works like hunger, but the effects are **dizziness, loss of focus and lower stamina**.
+- Recovery is **nearly instant, with no long-term effects**.
+- In the Lowcountry, where the game starts, **water is easy to find**, so people should never get this far, even off-screen, unless they're **trapped** with no way out to get water.
+
+### People are resourceful
+Off-screen, people find their own ways to stay out of the danger zone, and **the game doesn't need to explain how**. Someone hungry enough will eat bugs, a rat, a lizard, a snake: whatever they find.
+
+### Compared with the current code
+*(Claude's note.)* The current survivor hunger (Formulas and Percentages, section 11) already has some of this: drain slows near empty, personal meal times, and appetite per person. But it differs in three ways:
+- it drains **by the hour** instead of **by missed meals**;
+- **health starts dropping after 3 days** at 0 food and 2 days at 0 water, far faster than this design;
+- there's **no starvation recovery period**.
+
+These are changes for the code later.
+
+---
+
+## Signature factions always appear, in a new form
+
+Some of Sean's faction ideas are too good to lose to a random roll. So many factions get **several alternate versions**:
+- each version **keeps the core of the idea**;
+- but has **different names, goals and alignments**, and other variables tweaked enough to feel new.
+
+**Example:** the **floating river city** is too good to lose. If chance removes the May River flotilla, a **different version of a floating river city** appears instead, with its own goals and alignment.
+
+So the idea is always in the world, but **who fills that role** changes each game.
+
 *(More to come.)*
 
 ---
