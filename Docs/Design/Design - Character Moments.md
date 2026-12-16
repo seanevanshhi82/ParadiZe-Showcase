@@ -1,8 +1,7 @@
 # Design: Character Moments
 
 > Small, funny or human moments that come from traits, so they can happen in any playthrough, plus a
-> few hand-placed ones. Many characters are drawn from real people; some moments are inside jokes that read as normal dialogue to
-> everyone else. Planned, not built.
+> few hand-placed ones. Planned, not built.
 
 ## How they work
 
