@@ -185,9 +185,11 @@ Some of these are only practical for a large group, but they're all options.
 3. **Elected sheriff:** can **deputize** people to handle security and enforce laws. Only as good as the sheriff.
 4. **Trained local security:** highly trained and organized, drawn from the local population. Effective but **expensive**: they eat resources and take workers away from other jobs.
 5. **Ranger corps:** patrols **outside the walls** and spots threats at the borders, on patrols that often last **days or weeks**.
-6. **Outside security:** *(to come)*
+6. **Outside security:** like mercenaries, but **not paid as well**. Quality depends on **who trained them**.
 7. **Mercenaries:** highly trained ex-soldiers, **loyal as long as you can pay**.
-8. **A hired biker or road gang:** can be effective, but many may not want to leave. *(Sean: finish this thought.)* This matches the Ridgeland prison bikers, who by 2051 may be working as hired security.
+8. **A hired biker or road gang:** can be effective, but they're dangerous and **may not want to leave**. They can easily become **worse than the problem you hired them for**, and start **acting like they own the town**. This matches the Ridgeland prison bikers, who by 2051 may be working as hired security.
+
+**These are faction-level options.** Once Hilton Head becomes a settlement that many factions call home, **each faction brings its own force** to bear against threats to the whole settlement.
 
 ### Tabled: credit and blame
 *(Sean: set aside for now; it needs more work.)* The idea is to track **who or what people credit or blame for big events**. For example: the camp wakes to find the food stockpile broken into. Whose fault is it? The leader's? The guard who was watching outward instead of in?
@@ -260,6 +262,19 @@ Some of Sean's faction ideas are too good to lose to a random roll. So many fact
 **Example:** the **floating river city** is too good to lose. If chance removes the May River flotilla, a **different version of a floating river city** appears instead, with its own goals and alignment.
 
 So the idea is always in the world, but **who fills that role** changes each game.
+
+---
+
+## End of Phase 2: where things stand
+
+**Characters:** by now each character has **a lot of experiences** to draw on, which fleshes them out and makes them unique.
+
+**Factions:** more established.
+- **People who wanted to leave have mostly left,** and some have joined other groups. That sets up **twists later on**.
+  - *Example:* Kathy is kicked out of her group, or leaves. Years later her old faction threatens her new one, with no idea she's there. She gives her new boss their base location, and he sends a secret force around to take their base and force a surrender.
+- **Leaders have emerged** or been chosen.
+- Groups have **assessed their situation** and **made plans** as best they can.
+- The last piece is each faction's **doctrine**: its style, methods and tactics for fighting and defending. Those are on their own page: [Faction Doctrines](Design%20-%20Faction%20Doctrines.md).
 
 *(More to come.)*
 
