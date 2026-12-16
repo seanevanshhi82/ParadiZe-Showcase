@@ -1,7 +1,5 @@
 # Replayability: How Every Playthrough Differs
 
-*Anything marked **(proposal)** is an idea, not yet agreed.*
-
 The game claims that no two playthroughs are alike. This page sets out **how** that is achieved, so the claim isn't just talk.
 
 ## The core method: stacked variables
@@ -194,9 +192,6 @@ Some of these are only practical for a large group, but they're all options.
 ### Tabled: credit and blame
 *(Set aside for now; it needs more work.)* The idea is to track **who or what people credit or blame for big events**. For example: the camp wakes to find the food stockpile broken into. Whose fault is it? The leader's? The guard who was watching outward instead of in?
 
-### (proposal) How these become variables
-Each group's **leadership form** and **security form** could come out of the Phase 2 vote, based on its members' Moral Compass, Influence and how much danger they're in. A frightened group picks a dictator; a stable one drifts toward a council. Those changes **over time** give each playthrough a different political history, and each one leaves its own **weak points**: a dictator who can be toppled by one big mistake, a council too slow in a crisis, mercenaries who leave when the pay stops.
-
 ---
 
 ## Hunger and thirst: a slow decline, not a quick death
@@ -280,10 +275,6 @@ So the idea is always in the world, but **who fills that role** changes each gam
 
 ---
 
-## Notes and proposals
+## Notes
 
 - **Ties to existing systems:** this is the outbreak version of the off-screen group simulation already planned in [Emergent Factions & Grudges](Design%20-%20Emergent%20Factions%20%26%20Grudges.md), where groups choose destinations and encounters only happen when choices overlap. The groups that form here are the seeds of emergent factions.
-- **(proposal) Show the math.** A short worked example would make the claim concrete, for example: if 10 systems each had only 5 possible outcomes, that's 5^10, about **9.7 million** combinations. The real numbers are far larger once each of the 4,000 survivors is counted.
-- **(proposal) A survivor's Phase 1 record becomes their story.** The same eight statistics could later feed flashbacks and dialogue: a survivor who was turned away remembers it, and may hold a grudge against the group that did it.
-- **(proposal) Cheap to run.** Because Phase 1 survivors are light (name, basic stats, a few traits), the scramble can run as simple off-screen math, not full characters walking around, so 4,000 survivors cost little. Characters only get fully built when they matter.
-- **(proposal) Keep a seed.** Recording the random seed for each game would allow a player to share or replay a specific world, and would make bugs reproducible.

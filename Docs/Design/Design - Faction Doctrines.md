@@ -44,16 +44,7 @@ Example: A faction located at Norfolk Naval Base must adopt at its core a Naval 
 ---
 
 ## Experience: you get better by doing
-*(The rule is settled; the levels are an idea, not final.)*
-
 Settlements and factions get **better and more effective the more they actually use** a doctrine or strategy. Real battle experience can't be replaced by training. A group that **switches** strategy because it's losing starts with **only the theory**, so it's **less effective** until it has real experience.
-
-- **(proposal) Three levels:**
-  - **Theory:** newly adopted; clearly less effective.
-  - **Practiced:** used in real fights, raids or defenses a few times; normal effectiveness.
-  - **Veteran:** long, hard-won experience; a real bonus.
-- **(proposal)** Only **real use** moves a group up a level. Training and drills help a little, but never past Theory on their own.
-- **(proposal)** Experience lives in the **people**. If veterans die or leave, the group can **slide back**. A faction that loses its old hands in one battle may suddenly fight like beginners.
 
 ---
 
@@ -208,11 +199,3 @@ These are better thought of as **tactics** than doctrines:
 - **Ranger:** scouting, patrols, tracking and observation far from home. Early warning, but troops spread out.
 - **Hunter:** hunting infected and tracking raiders before threats grow. Constant risk.
 - **Veteran:** a small force of very experienced survivors instead of a large army.
-
----
-
-## (proposal) How these become variables
-- A **settlement's** doctrines: its core (from its location category, if it has one) plus up to 2 more from anywhere on the list its home allows.
-- A **faction's** strategy comes out of **who's in it** (Moral Compass, traits, Phase 1 experiences), **where it lives** and **who leads it**.
-- Both can **change over time**, but a new one starts at **Theory** (see Experience above).
-- Every weakness is a **story hook** the player can exploit or has to defend against, such as cutting a Moving City's fuel or flooding out a Swamp group.

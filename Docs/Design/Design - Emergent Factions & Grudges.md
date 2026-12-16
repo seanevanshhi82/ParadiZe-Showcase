@@ -201,14 +201,7 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 **Time frames: must be tuned**
 - The defaults are **5 minutes** (short-term) and **1 hour** (long-term) of game time: far too short for a game that spans 25 years.
 - Check that Love/Hate's clock (`GameTime`) follows our in-game clock and time skips. None of our scripts set it yet.
-- *Proposed starting point, to tune in play:*
-
-| Memory | Lasts (for the strongest memories) |
-|---|---|
-| Short-term (mood) | A few in-game days |
-| Long-term, small deeds | Weeks |
-| Long-term, big deeds | Years |
-| Historic events (ripple tier 4: the Farm Event, the Hallway Incident) | Never forgotten; only the details drift (our code) |
+- Starting values: see [Proposals](Proposals.md).
 
 - Make sure the 50-memory cap can't push out a historic or life-changing memory.
 

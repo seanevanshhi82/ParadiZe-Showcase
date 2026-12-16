@@ -59,8 +59,6 @@ This round is when the fake evacuation is called.
 - **Humanity learned the rules slowly.** In the first days people had only seen a handful of infected, and nobody was even calling
   them zombies yet. A bite didn't mean "kill them before they turn" to anyone. How to deal with the infected was learned at different
   rates in different parts of the country, passed from group to group or learned the hard way, never a fact everyone just knew.
-  *Design note:* this can run on the same rumor and memory systems as everything else: a group that has never seen a
-  turning doesn't know to fear a bite until someone tells them, or until it happens to them.
 
 ## The "cure"
 
@@ -122,14 +120,3 @@ but what to do with it is a moral choice, and the truth has victims too.
 - Ignored the evacuation warning.
 - Was, luckily, far enough from the big population centres that they were never given the "cure".
 - Lives near Bluffton, SC. Day 2 starts the farm event (Docs/Story - Day 2 Farm Event.md).
-
-## Possible hooks
-
-- **Super-soldiers:**
-  - The immune first-round soldiers: allies, enemies or recruitable, with exceptional stats and possible mental-defect traits.
-  - A super-soldier archetype could use stats above the normal 1–10 cap, or special traits (no fear, little sleep or food, pain resistance).
-- **The giants:** advanced-stage infected from the carrier as boss-tier infected.
-- **The "cure":** areas where it was given (cities) are dead zones whose corpses poison the infected. People may still be carrying it.
-- **The corporation:** the shadowy company as a long-term faction or antagonist.
-- **The carrier:** the wreck at Gibraltar, and the Admiral, as late-game or lore discoveries.
-- **The cover-up:** the hurricane-evacuation cover story; survivors who evacuated versus those who stayed.
