@@ -20,6 +20,19 @@ Everything else in the area is a **faction**, not a settlement. The main ones:
 
 There are other small factions still to be added.
 
+## Storyline: the first settlement
+
+*(Planned storyline; plot not final.)*
+
+- **Word from far away.** As the map grows, news starts arriving from other regions, and people are no longer limited to the area right around them. **Trade slowly begins.**
+- **The first sign.** Trade comes in from different areas. Then someone notices that the supply boxes from one region, which used to carry a **faction's mark**, now carry a **settlement's name**. *(Where is still to be decided.)*
+- **How it happened.** Asked about it, they explain how their factions organized into a settlement. That plants the seed that eventually grows into the whole **trade settlement network**.
+- **Savannah vs Hilton Head.** Early on, the two compete over which should be the region's settlement:
+  - **Savannah:** it should be them, because they already have the big port.
+  - **Hilton Head:** Savannah has no storage and everyone is crammed into a small area.
+  - Things go back and forth, with all sorts of trouble along the way.
+- **The lost container ship.** This rivalry may tie into the plot of the container ship that runs aground at Coligny (see [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md)).
+
 ---
 
 ## Settlements
@@ -107,7 +120,7 @@ See [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md).
 - A gated, walled **retirement community** out towards I-95.
 - It's full of retirees, but more than a few are **ex-military who have seen war first hand**. They were smart enough to get the gates closed and watched early, and they've kept it safe.
 - They use **golf carts** to move into position fast, or shoot from them and drive off.
-- Too close to the others to be a full settlement: it stays a **faction outside the settlements**. *(To be finalized.)*
+- It **never officially joins** a settlement and stays independent. But it's so close that the settlements still **help defend it** against any outside threat, seeing it as a possible **forward operating base**, or at least a **buffer zone**.
 
 ### The Yacht Club
 
