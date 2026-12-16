@@ -2,10 +2,10 @@
 
 *Started 2026-12-15. Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
 
-- **Settlements** A settlement is comprised of the various Factions within its borders. Settlements set a core Military Doctrine.
+- **Settlements:** A settlement is comprised of the various Factions within its borders. Settlements set a core Military Doctrine.
    It may adopt additional Military Doctrines as needed. (Up to two additioal.)
-- **Factions** Each faction adopts its own **Strategy** that tactics to advance the Settlements Doctrine. 
-  **Each Faction** may work with or independently of other factions.
+- **Factions:** Each faction adopts its own **Strategy** that tactics to advance the Settlements Doctrine. 
+  **Each Faction:** may work with or independently of other factions.
 
 ---
 
