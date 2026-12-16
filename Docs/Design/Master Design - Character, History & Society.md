@@ -192,6 +192,10 @@ Rules: anchors reduce Stress, increase Hope and aid healing. Losing an anchor ca
 Not every trauma creates weakness. Examples: Protective, Self Reliant, Community Builder, Crisis Leader, Determined, Tireless, Excellent Judge of Character.
 Strengths often emerge from healed Wounds.
 
+**What's built (healing).** Wounds heal slowly while the survivor is calm (Stress under 50), faster with their anchors near and Hope high, slower the deeper the wound. A breaking point sets healing back. A wound halfway healed eases (its triggers hit softer); fully healed it either scars over or, if their Hope is 50 or more, turns into a Strength trait. Scripts can push healing along a wound's recovery path, and a moment of Desperate Heroism heals Failed To Act by half (they acted this time).
+
+**Strength traits (built):** Protective, Self Reliant, Community Builder, Crisis Leader, Determined, Tireless, Excellent Judge of Character, each worth +1 to a stat. Failed To Act can become Protective, Survivor's Guilt can become Determined.
+
 ## Active meters
 
 - **Stress (0-100):** short-term pressure that changes constantly.
