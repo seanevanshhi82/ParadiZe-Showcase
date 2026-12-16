@@ -68,6 +68,8 @@ These values help **set each survivor's Moral Compass, outlook and some of their
 
 ---
 
+> **Status: a first working version of Phase 1 exists.** It builds the world from a seed, runs the first week hour by hour (4,000 survivors and 500 infected in about a second and a half), forms the groups, and turns each survivor's record into starting Moral Compass, outlook and trait nudges. Every number is still a first pass to tune. Not yet hooked into game start.
+
 ## Phase 2: Factions take shape... or don't
 
 Groups of survivors now get new goals on top of "find safety and survive". They have **three basic needs**:
