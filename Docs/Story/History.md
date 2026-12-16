@@ -14,6 +14,8 @@ The notion of one united country breaks, because everything is so disconnected i
   leaders of people who never chose them: presidents, governors, generals and kings of a few streets. (Jason naming himself Acting
   Principal is the same thing on a small scale.)
 
+Rival "real" governments are a natural source of factions, envoys, taxes, conscription and propaganda for the
+settlements, and a good use of the rumor system: each one tells its own version of who's in charge.
 
 ## The world grows with you
 
@@ -32,6 +34,10 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 
 - They're mostly people **born well after the outbreak**, who have never had to live in fear of the infected, and hope they never will.
 - To them, an infected person is **someone with a virus who is being abused**.
+- They aren't simply wrong. The lore says turning can sometimes be **cured if caught early**, and **20% of people are
+  immune**, so "they're still people" has some truth to it. That makes them a real moral position the player can side with or against,
+  in line with "nobody is 100% good or 100% evil". It also sets up a generation gap: survivors who remember the first years against
+  young people who only know the walls.
 
 ## Speech, accents and media
 
@@ -129,13 +135,17 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **Cherokee, North Carolina** (near Asheville, at the edge of the Great Smoky Mountains): a settlement built by the **Eastern Band of
   Cherokee Indians** around the casino area. Facing the apocalypse, they welcome the support of being part of a larger region, as
   long as they keep their **independence**.
-- **Los Alamos, New Mexico** (Desert Southwest): the region's main settlement.
+- **Los Alamos, New Mexico** (Desert Southwest): the region's main settlement. It sits on
+  narrow mesa tops ringed by sheer canyons, with only a few roads up, so it's very defensible; and it's home to a national lab full of
+  scientists and equipment, which could make it the country's best hope for **real cure research**, and a target for the corporation,
+  snake-oil sellers and both governments.
 - **The Very Large Array** (New Mexico): the "listening station", a ring of giant radio dishes alone on a high desert plain. A natural
   place to hear broadcasts, signals from other regions, and maybe one day the rest of the world. *(Quest ideas planned.)*
 - **White Sands Missile Range and Alamogordo** (New Mexico): the missile base, with an Air Force base nearby, out in the white gypsum
   desert. *(Ideas planned.)*
 - **Roswell, New Mexico** (near the edge of the Dead Plains): not a real settlement. Flat, open ground with no natural barriers. What
   you find there are a few **off-grid families** living among the UFO museums, **waiting for the aliens to come and pick them up**.
+  They could also turn out to be right about the corporation.
 - **The Mississippi River route**: a settlement at the **north end** and one at the **south end**, with smaller outposts along
   the way, using the river for safe transport and trade. *Likely picks, to confirm:* north at **Minneapolis–St. Paul** (the head of
   navigation), south at **Vicksburg** (high bluffs, a famous fortress city; links down to the New Orleans outpost), and **St. Louis**
@@ -144,13 +154,15 @@ region. Each region holds **a few large settlements**. Major ones so far:
     gates and valves with powered machinery, though the water itself moves by gravity, so modest power (a generator, solar, or the
     dam's own flow) keeps one going. Each lock is crewed by a couple of keepers, **aligned with the transport convoys**, who make sure
     trade keeps moving, working **coordinated rotating month-long shifts**, a bit like lighthouse keepers.
+  - Each lock is a chokepoint worth controlling. A broken or seized lock stalls the whole river and makes a natural quest.
 - **The southern sea route**: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
   port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
 
 **Raiders live in the gaps.** The spaces between settlements are where raider groups live. They're **mobile**, moving in vehicles,
 borrowing an abandoned house now and then, but mostly moving on until they find a good spot for an **ambush** or a raid, then
-moving again fairly quickly. More often than not, **they find you**, not the other way round.
+moving again fairly quickly. More often than not, **they find you**, not the other way round. They're tracked through
+rumors and sightings, not fixed map markers.
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
 trapped there, unable to cross the Rockies to the west, or the heavily wooded, hilly Mid-South to the east.

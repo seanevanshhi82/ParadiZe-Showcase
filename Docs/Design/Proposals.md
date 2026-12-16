@@ -8,15 +8,6 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 - **Plains options:** *Wall and Trench* (the Midwest wall: long earthworks across open ground), *Open-Ground Watch* (nothing can cross the flatland unseen), *Mobile Plains* (vehicles or horses; distance is the defense).
 - **Snow & ice options:** *Winter Fortress* (stock up and wait out the winter behind walls), *Let Winter Fight* (retreat, burn or hide supplies, and let the cold finish the enemy, like the Frozen Trap), *Winter Raiders* (the season others hide in is when they strike, across frozen lakes and in storms).
 
-## History
-
-- **Rival governments as story fuel:** rival "real" governments are a natural source of factions, envoys, taxes, conscription and propaganda for the settlements, and a good use of the rumor system: each one tells its own version of who's in charge.
-- **The infected-rights movement isn't simply wrong:** turning can sometimes be cured if caught early, and 20% of people are immune, so "they're still people" has some truth to it. That makes them a real moral position the player can side with or against, and sets up a generation gap: survivors who remember the first years against young people who only know the walls.
-- **Los Alamos:** it sits on narrow mesa tops ringed by sheer canyons, with only a few roads up, so it's very defensible; and it's home to a national lab full of scientists and equipment, which could make it the country's best hope for real cure research, and a target for the corporation, snake-oil sellers and both governments.
-- **Roswell twist:** the alien-watchers could turn out to be right about the corporation; nobody listens because they also believe in aliens.
-- **Locks as quests:** each lock is a chokepoint worth controlling. A broken or seized lock stalls the whole river and makes a natural quest.
-- **Tracking raiders:** raiders are tracked through rumors and sightings, not fixed map markers.
-
 ## Outbreak Lore
 
 **Hooks:**
