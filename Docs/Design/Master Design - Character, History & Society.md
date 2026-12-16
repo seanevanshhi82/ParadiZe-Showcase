@@ -186,6 +186,8 @@ Among the most important systems in the game.
 
 Rules: anchors reduce Stress, increase Hope and aid healing. Losing an anchor causes high Stress and Hope loss, and may create or worsen Wounds (not automatically).
 
+**What's built.** Every survivor carries their anchors. While one is present (the person close by, being at the place, still having the object, a duty or routine done recently) it slowly drains Stress and raises Hope. Losing one costs Stress, Hope and Trauma, and may leave a grief wound, likelier for a strong anchor or someone already carrying a lot; losing your last one hits hardest. Survivors from the off-screen history start with theirs: family who lived, the people who saved them, keepsakes, a pet, a duty they took on. Not yet: anchors helping wounds heal, and new anchors forming over time.
+
 ### Strengths - how has hardship improved this person?
 Not every trauma creates weakness. Examples: Protective, Self Reliant, Community Builder, Crisis Leader, Determined, Tireless, Excellent Judge of Character.
 Strengths often emerge from healed Wounds.
