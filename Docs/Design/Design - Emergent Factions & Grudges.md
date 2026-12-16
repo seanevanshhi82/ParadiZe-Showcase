@@ -1,6 +1,6 @@
 # Design: Emergent Factions & Grudges
 
-> Planned, not built.
+> Partly built: first versions of grudges, fading and misplaced blame, tribute and formation stages run in the off-screen history's first three months (see section 8).
 > Related: `Faction-Base-Camp-Design.md` (how a faction runs once it exists), `Master Design - Character, History & Society.md`
 > (Moral Compass, Outlook, memory), `Story - Day 2 Farm Event.md` ("Later paths of Option C": misplaced blame and guilt).
 
@@ -259,7 +259,18 @@ is just cleared a little later, where nobody can see it.
 **Cost, in short:** the archive costs some save space and a little work at the moments it's needed; the constant background cost
 stays small and doesn't grow with the number of characters on the map.
 
-## 8. Systems this needs (not built yet)
+## 8. Systems this needs
+
+**Built (first versions, in the off-screen history's first three months):**
+- Groups choose plans and parties every few days; encounters only happen when parties cross paths, and groups keep their homes hidden from people they don't trust.
+- Grudges: a death in a raid starts grudges in the people who loved the dead (family, and the people whose lives were tied to theirs in the first days). Wrongs from the first days count too: the person who ran and left them, the door kept shut on them. The Moral Compass picks the response: **hunt**, **wait** (it barely cools), **confront** or **forgive**. When the holder dies with it still burning, someone who loved them **takes it up**.
+- Memory that fades: the details drift, and blame can move onto a group they already dislike (**misplaced blame**) or blur into "outsiders did it".
+- Revenge: a group whose people burn to get even weighs going after the other group, even when they aren't hungry. Killing the blamed person ends that grudge, and starts new ones on the other side.
+- Tribute: a winning raid on a much weaker group can become "pay us every week, or else" (20-45% of their food). Resentment builds, and some day they stop paying.
+- Formation stages: every group ends as **strangers**, **a loose group** or **an organized faction**, from its size, leadership, walls, how long it has held together and what it has been through.
+- Each grudge also becomes a **flashback seed** ("Who they blame for..."), told wrong when the blame has drifted.
+
+**Not built yet:**
 
 - Off-screen group simulation: groups choose destinations and times, and encounters only happen when choices overlap
 - Group-vs-group encounter resolution using both groups' Moral Compasses, numbers and needs
