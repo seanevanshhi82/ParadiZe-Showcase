@@ -3,7 +3,7 @@
 *Started 2026-12-15. Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
 
 - **Settlements:** A settlement is comprised of the various Factions within its borders. Settlements set a core Military Doctrine.
-   It may adopt additional Military Doctrines as needed. (Up to two additioal.)
+   It may adopt additional Military Doctrines as needed. (Up to two additional.)
 - **Factions:** Each faction adopts its own **Strategy** that tactics to advance the Settlements Doctrine. 
   **Each Faction:** may work with or independently of other factions.
 
@@ -13,12 +13,12 @@
 **Then each selects up to 2 more from the list to create different strategies.**
 Example: A Faction based at May River must adopt the Floating City Doctrine as its core Doctrine. 
 
-*Note: settlements may adopt different doctrines as the need arises but it takes time to become profiecent in it.*
+*Note: settlements may adopt different doctrines as the need arises but it takes time to become proficient in it.*
 
 | Location | Always | Likely extras |
 |---|---|---|
 | Crystal Caverns | Burrow | Hive (the tunnel project to link the cavern settlements) |
-| May River flotilla | Floating Flotilla | |
+| May River | Floating City | |
 | Lake Tahoe | Lake Fortress, Mountain Hold | |
 | New York City | Vertical City | |
 | Hill's Farm and the Bluffton apartments | Fortress Farm | |
@@ -28,6 +28,8 @@ Example: A Faction based at May River must adopt the Floating City Doctrine as i
 
 ### The following Factions must adopt 1 Strategy that is tied to that location:  
 Example: A faction located at Norfolk Naval Base must adopt at its core a Naval focused strategy. 
+
+**Core:** the core is always the **first** doctrine a settlement chooses, or the first strategy a faction chooses. At a specific location, the core is always one tied to that location. Each location has **at least two** core options (see [Location strategies and tactics](#location-strategies-and-tactics)), so the same place doesn't always play the same way.
 
 | Faction | Strategy |
 |---|---|
@@ -54,6 +56,7 @@ Each list is split in two:
 | Name | Needs | Tactics | Strengths | Weaknesses |
 |---|---|---|---|---|
 | **Burrow** | Caves, mines or tunnels | Tunnel networks, hidden entrances, collapsible passages, underground food | Very hard to find; few exposed borders | Cave-ins; depends on ventilation; losing a main tunnel cuts communities off |
+| **Floating City** | Sheltered water: a river, bay or harbor | A fixed floating town: rafts, platforms, boats and ships tied together with thick ropes or chains, linked by walkways. As it grew, some boats were boxed in by new platforms; freeing them is possible but not easy | Water on every side; the infected barely matter; can grow outward | Can't move like a flotilla; storms and fire spread fast; food and fresh water |
 | **Floating Flotilla** | Coast or a big river, plus boats | Linked fleet of ships, barges and platforms; constant movement; naval patrols | Mobile; the infected barely matter | Weather; fuel; growing food |
 | **Lake Fortress** | A lake (no islands needed: they build their own from floating platforms, ships and rafts) | Lake settlements on real or built islands (floating platforms, ships, rafts); ferry access; boat patrols; destroy bridges when threatened | Excellent defense | Isolation; depends on fishing |
 | **Vertical City** | Tall buildings | Skyscrapers, elevated walkways, roof farms, controlled stairways | Small perimeter to defend | Losing elevators; fire |
@@ -137,6 +140,85 @@ Each list is split in two:
 - **Veteran:** a small force of very experienced survivors instead of a large army.
 - **Redundancy:** every role has backups, replacements and contingency plans.
 - **Community:** success is measured by keeping settlements running, not by enemy casualties.
+
+---
+
+## Location strategies and tactics
+Each location-bound option has **at least two core strategies** a faction can choose, plus **tactics** suited to the place. *(Sean's ideas are marked **Sean**; the rest are Claude's proposals.)*
+
+### Water and naval (Norfolk, ports, the Gulf, the Northeast coast)
+**Core strategies**
+- **Blockade:** close ports, rivers and channels so the enemy's trade and supplies can't get through, and starve them out.
+- **Bombardment:** stay out of reach and use ship guns to hit targets on shore.
+- **Amphibious raiding:** land a force from the water, strike, and leave by boat before anyone can respond.
+- **Escort and sea control:** own the shipping lanes and protect friendly convoys and the southern sea route.
+
+**Tactics:** mine or block channels with sunken hulls; chains or booms across harbor mouths; boats disguised as traders; fire ships; evacuate by sea when the shore is lost.
+
+### Mountains (Mountain Hold: Asheville, Lake Tahoe, the Rockies)
+**Core strategies**
+- **The frozen trap (Sean):** lure enemies deep into the mountains, cut off their retreat and resupply, and leave them trapped in the canyons below to freeze.
+- **Hold the pass:** everything comes through one narrow road; defend that point and nothing else.
+- **Vanish into the mountain (Sean):** when a strong enemy comes, the people disappear into the mountain and strike back once the enemy spreads out or gives up.
+
+**Tactics:** planned explosions to bring rockslides down on threats and block roads **(Sean)**; snipers on high ground; cutting switchback roads; leading enemies into winter weather.
+
+### Caves and tunnels (Burrow: Crystal Caverns)
+**Core strategies**
+- **Seal and wait:** collapse or seal the entrances and outlast the enemy outside.
+- **Let them in:** allow attackers into tunnels they don't know, then fight them in the dark.
+
+**Tactics:** collapsible passages; hidden exits to strike from behind; lights out; smoking or flooding a tunnel.
+
+### Lakes (Lake Fortress: Lake Tahoe)
+**Core strategies**
+- **Pull back onto the water:** move everyone onto the floating settlements and wait the enemy out.
+- **Deny the shore:** control every boat and dock so nobody can cross.
+
+**Tactics:** cut the ferries; sink or burn enemy boats; night raids by boat.
+
+### Floating towns (Floating City: May River; Floating Flotilla)
+**Core strategies**
+- **Water wall (Floating City):** hold position; no boat gets close.
+- **Cut loose:** unchain sections and drift away from the threat. Easy for a flotilla; slow and partial for a Floating City, whose boxed-in boats are hard to free.
+- **Always moving (Flotilla):** never stay anywhere long enough to be attacked.
+
+**Tactics:** cut walkways to isolate a section that's been boarded; fire on any boat that approaches; push attackers into the water.
+
+### Tall buildings (Vertical City: New York)
+**Core strategies**
+- **Cut the stairs:** seal the lower floors and defend from above.
+- **Tower to tower:** fall back across connected buildings one at a time.
+
+**Tactics:** drop things from height; rooftop snipers; elevator traps; luring infected or enemies into basements (as New York already does).
+
+### Marsh and forest (Swamp, Forest Ghost)
+**Core strategies**
+- **Lure into the marsh or woods:** draw enemies onto ground only the locals know.
+- **Never be seen:** stay hidden; attack only when it's safe.
+
+**Tactics:** hidden routes and raised walkways that can be cut; terrain traps; deadfalls; using the local wildlife (yes, alligators).
+
+### Crossings (Bridge Control: Hilton Head, the Mixing Bowl)
+**Core strategies**
+- **Hold the crossing:** fortify the bridge or junction and make everyone come through you.
+- **Deny the crossing:** if it can't be held, destroy or block it, as Hilton Head did with the flyover.
+
+**Tactics:** tolls and checkpoints; explosives pre-set on the spans; car and bus barriers.
+
+### Farmland (Fortress Farm: Hill's Farm)
+**Core strategies**
+- **Hold the harvest:** defend the farm compound and its stores above everything else.
+- **Feed the neighbors:** trade food for protection, so allies defend you.
+
+**Tactics:** clear sightlines across open fields; ditches and fences; guard towers.
+
+### Vehicles and roads (Mobile Warfare, Trade Protection, Convoy)
+**Core strategies**
+- **Hit and run:** strike fast and leave before the enemy can respond.
+- **Own the road:** escort convoys and keep routes open; whoever controls the road controls trade.
+
+**Tactics:** roadblocks; vehicle ambushes; scouts driving ahead; safe houses along the route.
 
 ---
 
