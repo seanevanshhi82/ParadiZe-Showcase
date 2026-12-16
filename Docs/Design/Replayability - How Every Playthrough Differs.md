@@ -192,6 +192,9 @@ Some of these are only practical for a large group, but they're all options.
 ### Tabled: credit and blame
 *(Set aside for now; it needs more work.)* The idea is to track **who or what people credit or blame for big events**. For example: the camp wakes to find the food stockpile broken into. Whose fault is it? The leader's? The guard who was watching outward instead of in?
 
+### How these become variables
+Each group's **leadership form** and **security form** comes out of the Phase 2 vote, based on its members' Moral Compass, Influence and how much danger they're in. A frightened group picks a dictator; a stable one drifts toward a council. Those changes **over time** give each playthrough a different political history, and each one leaves its own **weak points**: a dictator who can be toppled by one big mistake, a council too slow in a crisis, mercenaries who leave when the pay stops.
+
 ---
 
 ## Hunger and thirst: a slow decline, not a quick death
@@ -278,3 +281,7 @@ So the idea is always in the world, but **who fills that role** changes each gam
 ## Notes
 
 - **Ties to existing systems:** this is the outbreak version of the off-screen group simulation already planned in [Emergent Factions & Grudges](Design%20-%20Emergent%20Factions%20%26%20Grudges.md), where groups choose destinations and encounters only happen when choices overlap. The groups that form here are the seeds of emergent factions.
+- **Show the math.** A short worked example makes the claim concrete: if 10 systems each had only 5 possible outcomes, that's 5^10, about **9.7 million** combinations. The real numbers are far larger once each of the 4,000 survivors is counted.
+- **A survivor's Phase 1 record becomes their story.** The same eight statistics later feed flashbacks and dialogue: a survivor who was turned away remembers it, and may hold a grudge against the group that did it.
+- **Cheap to run.** Phase 1 survivors are light (name, basic stats, a few traits), so the scramble runs as simple off-screen math, not full characters walking around. Characters only get fully built when they matter.
+- **Keep a seed.** Recording the random seed for each game lets a player share or replay a specific world, and makes bugs reproducible.

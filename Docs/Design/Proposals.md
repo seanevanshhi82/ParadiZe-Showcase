@@ -2,14 +2,6 @@
 
 Ideas suggested during design that **aren't agreed yet**. Each one is grouped by the page it came from. Keep, change or drop them; kept ones move back into their page.
 
-## Replayability
-
-- **Leadership and security as variables:** each group's leadership form and security form could come out of the Phase 2 vote, based on its members' Moral Compass, Influence and how much danger they're in. A frightened group picks a dictator; a stable one drifts toward a council. Those changes over time give each playthrough a different political history, and each one leaves its own weak points: a dictator who can be toppled by one big mistake, a council too slow in a crisis, mercenaries who leave when the pay stops.
-- **Show the math:** a short worked example would make the claim concrete, for example: if 10 systems each had only 5 possible outcomes, that's 5^10, about **9.7 million** combinations. The real numbers are far larger once each of the 4,000 survivors is counted.
-- **A survivor's Phase 1 record becomes their story:** the same eight statistics could later feed flashbacks and dialogue: a survivor who was turned away remembers it, and may hold a grudge against the group that did it.
-- **Cheap to run:** Phase 1 survivors are light (name, basic stats, a few traits), so the scramble can run as simple off-screen math, not full characters walking around. Characters only get fully built when they matter.
-- **Keep a seed:** recording the random seed for each game would let a player share or replay a specific world, and would make bugs reproducible.
-
 ## Settlement Doctrines & Faction Strategies
 
 - **Experience levels:**
