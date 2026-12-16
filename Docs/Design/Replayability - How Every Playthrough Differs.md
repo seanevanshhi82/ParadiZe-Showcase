@@ -82,8 +82,52 @@ Groups of survivors now get new goals on top of "find safety and survive". They 
 
 Each group takes stock of the resources it can draw on, then works out **how much it needs based on its population**. Sources come in two kinds:
 
-- **Short term:** *(to come)*
-- **Long term:** *(to come)*
+- **Short term:** supplies on hand (food in the pantry), stockpiles at nearby stores or houses to loot, and sending out search parties.
+- **Long term:** fishing, farming and trapping.
+- **Water:** water already collected, plus water sources (see the water sources discussed in [Food & Survival Resources](Design%20-%20Food%20%26%20Survival%20Resources.md)).
+- **Anything else useful** in the area they can draw supplies from.
+
+Then they compare their **Defense score** against the **known threats**. Defense has many layers, and some leave **weak points a clever enemy could exploit**.
+
+### Morale, surplus and deficit
+**How well the three needs are met sets the group's Morale.** It also shows whether they can supply themselves, and what **surplus or deficit** they have. That is what sets their **goals**.
+
+### Ways to get what they need
+Groups have many options, including:
+
+1. **Trade:** needs a surplus or other goods to offer, and someone to trade with. Some well-off survivors may help.
+2. **Scavenging:** weapons are strongly recommended but may be scarce. Sending people and weapons out **lowers the safehouse's score until they return**.
+3. **Theft and raiding:** how well it works depends on the raiders' weapons and tactics against the defenders' own.
+
+...and more.
+
+### Range
+Each group has a **range** it can search for supplies.
+- Range grows with **fuel supply and transport**.
+- Long trips can still be made **on foot**, with no fuel, but with **more risk and time**.
+
+### Relations between groups
+- **Successful trade and friendly contact raise relations.** Theft and raids breed resentment.
+- **Morale affects relations too.** A **starving** group may start to see everyone else as a threat eating food that could have been theirs. Two groups whose needs are met have **less reason to find things to fight over**.
+
+### Planning and voting
+Members of each group **discuss how to reach their goals** and put forward different plans. Each plan is judged on:
+- how likely it is to **succeed**;
+- how **risky** it is;
+- **what they're willing to do** to reach the goal;
+- how **desperate** the need is.
+
+**The more desperate they are, the more lines they may cross.** Some people struggle to cross certain lines because of their Moral Compass, but **desperate need can force people to act outside it. Each time they do, it gets easier.**
+
+> **Sean's take:** Don't think of it as "he's a good, honest man who hates violence and would never harm an innocent person." Ask instead: that same good man is watching his child slowly starve, and you have food you won't share. What is he capable of then? Just about anything. That one act doesn't instantly make him violent or evil. But being forced to do it **one too many times** can change his core principles. The real question is: **when the hard times are over, does he keep acting that way when he doesn't have to?** The answer shows what his true nature always was, deep down.
+
+**Each survivor weighs each plan** (its chance of success against their own desperation and morals) and **approves or rejects it. That is their vote.**
+
+If the group picks a plan someone voted against, that person decides whether to **accept the result or leave the group**.
+
+This voting is part of what decides **who leads the group**, and the **agenda and methods** that leader uses.
+
+*(More to come.)*
 
 ---
 
