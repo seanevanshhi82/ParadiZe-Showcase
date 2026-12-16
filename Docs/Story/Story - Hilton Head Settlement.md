@@ -19,13 +19,16 @@ One of the lighter, hopeful substories. Design notes only.
 
 ## Substory: the ice cream truck
 
-1. An old woman makes ice cream from spare dairy supplies. Young kids taste it for the first time and are amazed.
-2. She tells them stories: "long ago there were these trucks that drove around people's houses playing music and selling ice cream". The kids are shocked.
-3. Later the player stumbles on a broken-down ice cream truck, with a choice:
+1. **Homemade ice cream:** an older woman makes ice cream from spare dairy supplies. The young kids have never had it, and they're amazed and overjoyed.
+2. **Her story:** she tells them that when she was a kid, trucks used to drive around the neighbourhood **playing music and bringing people ice cream**, and you'd hear them coming.
+   - **Some kids don't believe her** and think she's joking.
+   - **Others think she was so lucky.**
+3. **She tells you:** later she comes to the player and tells the story. The player decides to **keep an eye out for a broken-down ice cream truck**.
+4. **The find:** when the player stumbles on one, there's a choice:
    - **repair it**, or
-   - **haul it back in secret**
-4. **Repaired:** drive it through the neighbourhoods and the hotels, playing the music and giving away free ice cream.
-5. **The landmark:** the truck finally settles on the beach as an immobile ice cream stand. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
+   - **haul it back in secret** and get it fixed somewhere.
+5. **The night run:** one night, the player drives it through the beach area, the neighbourhoods and the hotels, playing the music and giving away free ice cream. The kids come **rushing out, shocked and amazed**. It becomes a memory they treasure.
+6. **The landmark:** after its rounds, the truck is **parked in the middle of the beach** and becomes a permanent **ice cream stand**. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
 
 ## Story hooks
 
