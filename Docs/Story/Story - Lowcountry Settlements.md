@@ -4,7 +4,7 @@ Design notes only. The story spans about **25 years**.
 
 ## Settlements vs factions in the Lowcountry
 
-The area has only **two settlements**: **Hilton Head** (its own page: [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md)) and **Savannah**. They're extremely close to each other, especially by water.
+The area has only **two settlements**: **Hilton Head** (its own page: [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md)) and **Savannah**. They're extremely close to each other, especially by water. **Parris Island** will eventually become a third.
 
 Everything else in the area is a **faction**, not a settlement. The main ones:
 - the apartments and Hill's Farm, combined
@@ -100,12 +100,14 @@ See [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md).
 
 - The base is **divided** between the **corporation's private security forces** (the company that started all this) and the **Marines stationed there who survived**.
 - The split **widens as the truth comes out** about what happened on the base.
+- In time, Parris Island **becomes a settlement** of its own.
 
 ### Sun City
 
 - A gated, walled **retirement community** out towards I-95.
 - It's full of retirees, but more than a few are **ex-military who have seen war first hand**. They were smart enough to get the gates closed and watched early, and they've kept it safe.
 - They use **golf carts** to move into position fast, or shoot from them and drive off.
+- Too close to the others to be a full settlement: it stays a **faction outside the settlements**. *(To be finalized.)*
 
 ### The Yacht Club
 
