@@ -274,7 +274,7 @@ So the idea is always in the world, but **who fills that role** changes each gam
   - *Example:* Kathy is kicked out of her group, or leaves. Years later her old faction threatens her new one, with no idea she's there. She gives her new boss their base location, and he sends a secret force around to take their base and force a surrender.
 - **Leaders have emerged** or been chosen.
 - Groups have **assessed their situation** and **made plans** as best they can.
-- The last piece is each faction's **doctrine**: its style, methods and tactics for fighting and defending. Those are on their own page: [Faction Doctrines](Design%20-%20Faction%20Doctrines.md).
+- The last piece: each **settlement's doctrines** (how it lives and defends its home) and each **faction's strategy** (how it fights). Those are on their own page: [Settlement Doctrines & Faction Strategies](Design%20-%20Faction%20Doctrines.md).
 
 *(More to come.)*
 
