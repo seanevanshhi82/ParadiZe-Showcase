@@ -46,6 +46,16 @@ Example: A faction located at Norfolk Naval Base must adopt at its core a Naval 
 ## Experience: you get better by doing
 Settlements and factions get **better and more effective the more they actually use** a doctrine or strategy. Real battle experience can't be replaced by training. A group that **switches** strategy because it's losing starts with **only the theory**, so it's **less effective** until it has real experience.
 
+**Training still matters.** There's a vast difference between a trained soldier and someone just handed a gun. But training helps less and less the more **complex** the doctrine or strategy is, especially one the group has never used for real.
+
+**Experience levels**
+- **Theory:** newly adopted; clearly less effective.
+- **Well Trained** *(ready for battle)*: reachable through **training alone**, but only for **basic, straightforward** doctrines and strategies (for example Militia, Fortress, Hold the Pass). Complex ones can't be trained this far; they go straight from Theory to Practiced through real use.
+- **Practiced:** used in real fights, raids or defenses a few times; normal effectiveness.
+- **Veteran:** long, hard-won experience; a real bonus.
+
+Past Well Trained, only **real use** moves a group up. Experience lives in the **people**: if veterans die or leave, the group can **slide back**. A faction that loses its old hands in one battle may suddenly fight like beginners.
+
 ---
 
 ## Location categories

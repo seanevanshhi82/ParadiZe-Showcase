@@ -4,12 +4,6 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 
 ## Settlement Doctrines & Faction Strategies
 
-- **Experience levels:**
-  - **Theory:** newly adopted; clearly less effective.
-  - **Practiced:** used in real fights, raids or defenses a few times; normal effectiveness.
-  - **Veteran:** long, hard-won experience; a real bonus.
-- Only **real use** moves a group up a level. Training and drills help a little, but never past Theory on their own.
-- Experience lives in the **people**. If veterans die or leave, the group can **slide back**. A faction that loses its old hands in one battle may suddenly fight like beginners.
 - **How these become variables:**
   - A settlement's doctrines: its core (from its location category, if it has one) plus up to 2 more from anywhere on the list its home allows.
   - A faction's strategy comes out of who's in it (Moral Compass, traits, Phase 1 experiences), where it lives and who leads it.
