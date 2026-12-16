@@ -164,19 +164,34 @@ A group tied to one of these places **must take one of its options as its core**
 ### Desert
 *(New Mexico, Flagstaff, the Desert Southwest)*
 
-Tactics: sand pits and buried traps, heat-shimmer cover, dune ambushes, dry riverbed routes, sand berms. Doctrine options to be decided (see [Proposals](Proposals.md)).
+Tactics: sand pits and buried traps, heat-shimmer cover, dune ambushes, dry riverbed routes, sand berms.
+
+Core options:
+- **Oasis Hold:** control the only water for miles. Whoever holds it holds the region.
+- **Heat Wait:** stay sheltered by day and let the heat and thirst wear attackers down.
+- **Night Movers:** travel, trade and fight only in the cool of night.
 
 ### Plains
 *(The Midwest, the edge of the Dead Plains)*
 
-Tactics: grass-covered trenches, long-range firing lines, open-ground bait, flooding fields into mud. Doctrine options to be decided (see [Proposals](Proposals.md)).
+Tactics: grass-covered trenches, long-range firing lines, open-ground bait, flooding fields into mud.
+
+Core options:
+- **Wall and Trench:** long earthworks across open ground, like the Midwest wall.
+- **Open-Ground Watch:** nothing crosses the flatland unseen.
+- **Mobile Plains:** vehicles or horses; distance is the defense.
 
 ### Snow & ice
 *(The North, the Midwest, the Rockies; even the Lowcountry sees snow some years)*
 
 In the North and the Midwest, **winter can be deadlier than the infected.** Unlike the other categories, this one is **seasonal**: it applies wherever and whenever winter sets in hard.
 
-Tactics: ice-break traps, avalanches, snow caves, white camouflage, moving fast over frozen lakes, approaching in a snowstorm. Doctrine options to be decided (see [Proposals](Proposals.md)).
+Tactics: ice-break traps, avalanches, snow caves, white camouflage, moving fast over frozen lakes, approaching in a snowstorm.
+
+Core options:
+- **Winter Fortress:** stock up and wait out the winter behind walls.
+- **Let Winter Fight:** retreat, burn or hide supplies, and let the cold finish the enemy, like the Frozen Trap.
+- **Winter Raiders:** strike in the season others hide in, across frozen lakes and in storms.
 
 ---
 
