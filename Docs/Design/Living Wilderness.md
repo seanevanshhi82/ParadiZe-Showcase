@@ -1,6 +1,6 @@
-# Living Wilderness - sound as a warning system (design, 2026-11-01)
+# Living Wilderness - sound as a warning system
 
-Sean's design, written up by Claude before building. **Order of awareness:** wildlife reacts → silence → survivor suspicion → visual → threat.
+Design, written up before building. **Order of awareness:** wildlife reacts → silence → survivor suspicion → visual → threat.
 The world warns you before the infected do, but only if you are listening.
 
 ## 1. Ambient life vs. world sounds

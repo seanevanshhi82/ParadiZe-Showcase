@@ -1,8 +1,8 @@
 # Ztopia: Life History System (Skills, Occupations, Hobbies, Life & Missing Experiences)
 
-One clear spec, written 2026-11-07 from Sean's messages that day. It replaces reading the long build log in `Skills Occupations Hobbies Spec.md` (that file stays as the history of how we got here).
+One clear spec. It replaces reading the long build log in `Skills Occupations Hobbies Spec.md` (that file stays as the history of how we got here).
 
-Status: **BUILT** = in the code. **PASS 5** = written 2026-11-07 evening, copied to the project, waiting for a compile + self test. **LATER** = waits for another system.
+Status: **BUILT** = in the code. **PASS 5** = written, copied to the project, waiting for a compile + self test. **LATER** = waits for another system.
 
 ---
 
@@ -79,7 +79,7 @@ Built as: the generation trait gives its skills and hidden modifiers like a life
 - Masters should be rare. Likely masters: retired teacher, farmer, mechanic, doctor, commercial fisherman, carpenter.
 - The old Retired extra (General Knowledge 10+, History Knowledge 5+) is kept for now; say if it should go, since it is "more skills".
 - **Teaching Ability (hidden, PASS 5).** Retirees and teachers can pass knowledge on. A mentor within about 12 m with rank 40+ (Skilled, "can teach others") in a skill makes others learn that skill faster: retired = +25% on their job skills, Teacher occupation = +25% on any skill they are Skilled in. So older survivors are not just workers, they are **knowledge preservation**: a 70-year-old retired electrician may learn new things slowly, but may be the only person alive who can teach five younger survivors to keep a power grid running.
-- **Family Trade (Sean 2026-11-07, pass 6).** Generations of family knowledge in one trade. It is a life experience ("Family Of Farmers", "Family Of Ranchers", "Family Of Fishermen", "Family Of Mechanics", "Family Of Doctors", "Family Of Butchers", "Family Of Bakers"). It gives small childhood ranks (1-8 like any life experience), but the big part shows up in the matching job: inherited years (Farmer 30, Mechanic 25, Doctor 20...) are added to their own years in that job, using the same mastery formula as retired (listed x years / 16, max 85). Inherited years never exceed their own years, so a teen does not start as a master. Ed Hill: Farmer 34 years + Family Of Farmers = Crop Cultivation 85+ (Master) at 52, still working. A 28-year-old with 10 years: about 35 instead of 25. Family-trade people can also teach their job skills (+25%, like retirees). Other characters can get one by adding the life experience.
+- **Family Trade.** Generations of family knowledge in one trade. It is a life experience ("Family Of Farmers", "Family Of Ranchers", "Family Of Fishermen", "Family Of Mechanics", "Family Of Doctors", "Family Of Butchers", "Family Of Bakers"). It gives small childhood ranks (1-8 like any life experience), but the big part shows up in the matching job: inherited years (Farmer 30, Mechanic 25, Doctor 20...) are added to their own years in that job, using the same mastery formula as retired (listed x years / 16, max 85). Inherited years never exceed their own years, so a teen does not start as a master. Ed Hill: Farmer 34 years + Family Of Farmers = Crop Cultivation 85+ (Master) at 52, still working. A 28-year-old with 10 years: about 35 instead of 25. Family-trade people can also teach their job skills (+25%, like retirees). Other characters can get one by adding the life experience.
 - Student learns faster. Veteran pulls Firearms + Survival + 2 random military skills.
 - About 70 occupations in categories (Food Service, Transportation, Military, Entertainment & Hospitality, Technology, Creative, Animal Related, Special Cases...). Full list is in the Skill Catalog asset.
 
@@ -93,7 +93,7 @@ Built as: the generation trait gives its skills and hidden modifiers like a life
 
 ## 5. Life Experiences
 
-Small knowledge packages. Usually 0-3 per survivor (the cap is 6 because Sab has 6). Ranks +1 to +8 (Sean: life experiences usually grant 1-8). They stack on top of jobs and hobbies.
+Small knowledge packages. Usually 0-3 per survivor (the cap is 6 because Sab has 6). Ranks +1 to +8 (life experiences usually grant 1-8). They stack on top of jobs and hobbies.
 
 They can also open **dialogue and rare event options**: `life:Former Boy Scout` in any condition check.
 
@@ -358,15 +358,15 @@ Don has prefabs Don Older and Don Younger. Lucy and Bex have no survivor prefab 
 - Setup: Honestly > Setup > Skills Setup and Honestly > Test > Skills Self Test (both in Full Setup). The cast backgrounds are in `Editor/ZtopiaSkillsSetup.cs`.
 - Conditions for dialogue and events: `skill:Handguns >= 10`, `skill:Firearms`, `perk:Steady Hands`, `life:Watches Horror Movies`, `missing:Never Learned To Drive`, `hobby:Camping`, `occupation:Bartender`.
 
-## 10. Guesses to check (Sean)
+## 10. Guesses to check
 
-- All the numbers in section 5.3 and the hidden modifier sizes are guesses based on Sean's examples.
+- All the numbers in section 5.3 and the hidden modifier sizes are guesses based on the examples given.
 - Don's age. Family trade inherited years (Farmer 30 etc.) and which other characters get one. Ed farming 34 years (since 18). Kay also Never Used Computers ("similar" to Ed).
 - Missing experience slowdown = 2 tries for the first success.
-- Generation ages: 16+ at the outbreak = Old World Adult (was 20+), 5-15 = Grew Up Fast, under 5 = Born To The Fall. Generation trait numbers as Sean gave them.
+- Generation ages: 16+ at the outbreak = Old World Adult (was 20+), 5-15 = Grew Up Fast, under 5 = Born To The Fall. Generation trait numbers as given.
 - Retired -15% learning stacks with the age table (a 67-year-old retired Old World Adult learns a brand-new skill at about x0.6). Nobody in the cast is retired now.
 - Watching: 12 m, 20% XP, only up to rank 10.
-- Hiking and Camping exist as both hobbies and life experiences (Sean listed them both ways).
+- Hiking and Camping exist as both hobbies and life experiences (listed both ways).
 
 ## 11. LATER (needs other systems)
 

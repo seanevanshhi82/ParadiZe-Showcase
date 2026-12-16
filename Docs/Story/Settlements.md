@@ -1,7 +1,7 @@
 # Settlements
 
 > How settlements grow over the 25 years, from a few people barricading a building to whole walled regions.
-> (Sean + Claude, 2026-12-15. Notes so far; the walls are still to be explained, and each settlement will get its own entry.)
+> (Notes so far; the walls are still to be explained, and each settlement will get its own entry.)
 
 ## Two scales of settlement
 
@@ -21,13 +21,13 @@ are places within their regions.
 
 ## The map grows over time
 
-**The map shows only what was known then (Sean, 2026-12-15).** In a flashback you see only what people knew at that time. In
+**The map shows only what was known then.** In a flashback you see only what people knew at that time. In
 year 2 there are no trade routes and no distant settlements on your map: the whole map is the **local area, zoomed in**, with a few
 small communities on it: the high school, the people at the hotel, the floating raft town on the May River, the people at Hill's
 Farm, and the apartment. In some scenarios these eventually **merge**. By **2051** the map is the **whole continental United
 States**, with settlements dotted across it.
 
-## Hilton Head: how the wall came up (Sean, 2026-12-15)
+## Hilton Head: how the wall came up
 
 **1. Cutting the island off.** Hilton Head is an island with two bridges. In the early days one is **blockaded** (the one that leads
 to the south end, the big tourist area) and the other, larger one is **blown apart**. No more infected can march across, but the
@@ -77,7 +77,7 @@ are kept outside. Part of the reason is a **strict quarantine for new arrivals**
 - Hilton Head keeps it on-brand: a **sectioned-off stretch of beach with one hotel** is the quarantine zone. New arrivals spend their
   first week (about) there, already enjoying the vacation, before they're allowed into the rest of the settlement.
 
-**The math (Claude):** the biggest container ships carry about 24,000 TEU, roughly **12,000 forty-foot containers**. A 5-mile wall
+**The math:** the biggest container ships carry about 24,000 TEU, roughly **12,000 forty-foot containers**. A 5-mile wall
 is 26,400 feet, or about **660 containers end to end** (about 1,320 stacked two high). One ship has enough for the whole wall many
 times over, even if most of the cargo is lost or kept for its contents.
 
@@ -85,7 +85,7 @@ times over, even if most of the cargo is lost or kept for its contents.
 **fixed number**. Over 25 years they've been whittled down: killed out of necessity, **hunted** for sport, caught in traps and pits.
 By 2051 the north end is **relatively safe**. Not every last one is gone, but there are too few left to be a real problem.
 
-**Story hook: the "zombie safari" (Sean, 2026-12-15).** A parody of real-world canned trophy hunts, where a rich tourist pays to
+**Story hook: the "zombie safari".** A parody of real-world canned trophy hunts, where a rich tourist pays to
 "hunt a lion" that never had a chance. An NPC runs a zombie-hunting tour business. The brochure promises sneaking through the wilds
 of the north end, stalking and fighting the infected. The reality: you stand **on top of the wall with a rifle** and shoot a zombie
 **trapped in a pit** in front of you. It's a staged kill, sold to wealthy visitors who want to say they hunted a zombie, and it's

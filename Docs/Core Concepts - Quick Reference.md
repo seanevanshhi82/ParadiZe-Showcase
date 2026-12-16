@@ -2,7 +2,7 @@
 
 > Start here. The design docs lean on a lot of systems; these pages define each one briefly so a reader can follow any doc without the whole
 > project's history. Inside the docs, boxes marked **Duplicate Reference from (...)** repeat a short definition right where it matters.
-> (Sean + Claude, 2026-12-13.)
+>
 >
 > **Prefer pictures?** [Flow Charts](Flow%20Charts.md): the Day 2 Farm Event from start to finish, how a survivor is put together, and how a rumor spreads.
 
@@ -10,14 +10,14 @@
 
 People are built from contradictions: opinions, information, actions and feelings that pull against each other and together make
 up who they are. Very little in life is black and white, and every system in the game should leave room for that: no choice that's
-purely right, no character who's purely a hero or a villain. (Sean, 2026-12-15.)
+purely right, no character who's purely a hero or a villain.
 
 - **Six Moral Compass scales, not one good–evil bar.** Someone can be Merciful but Deceitful, or Honest but Cold.
 - **Memory can be wrong.** People believe their own version, so even "the truth" depends on who's telling it.
 - **The truth has victims too.** Exposing someone guilty often harms innocent people who love them.
 - **People rise and fall.** Flashbacks show people at their worst and at their best, and the road between.
 
-**The whole game is about change and choice.** Enemies today, allies tomorrow; the world is a very strange place. (Sean, 2026-12-15.)
+**The whole game is about change and choice.** Enemies today, allies tomorrow; the world is a very strange place.
 
 ## The two reference sheets
 

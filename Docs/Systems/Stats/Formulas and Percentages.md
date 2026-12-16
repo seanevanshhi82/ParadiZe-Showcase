@@ -1,7 +1,7 @@
 # Formulas and Percentages
 
-> **REBUILT 2026-10-25 after the PC crash.** The original (first written 2026-10-20, updated 10-21) was lost.
-> This copy was rebuilt from `Assets/-Data/Claude Changes.txt` and the comments, tooltips and defaults in the
+> **Rebuilt after a PC crash.** The original was lost.
+> This copy was rebuilt from the project's change log and the comments, tooltips and defaults in the
 > current scripts under `Assets/-Scripts`. Where a number here and a script's Inspector value disagree, **the
 > script wins** (scene / prefab values can also override C# defaults). Sections the original had that this copy
 > may be thinner on: vehicles, base rules and light at a point.
@@ -10,10 +10,10 @@ Every game formula and number so far, sorted by system. Times are real seconds u
 
 ---
 
-## 0. Stat curve (all stats - 2026-10-30, Sean; `StatCurve` asset `Assets/-Data/Resources/StatCurve.asset`)
+## 0. Stat curve (all stats; `StatCurve` asset `Assets/-Data/Resources/StatCurve.asset`)
 
 Stats are 1-10: 1 = terrible, 10 = among the best in the world (rare), most people 4-6. Read straight from CharacterStats (above 10 counts
-as 10). The gaps are biggest at the ends, with a jump into the average (Sean 2026-10-31): the steps between points are small (10) except 1-2 (20), 4-5 (25, the jump into average), 8-9 (20) and 9-10 (30).
+as 10). The gaps are biggest at the ends, with a jump into the average: the steps between points are small (10) except 1-2 (20), 4-5 (25, the jump into average), 8-9 (20) and 9-10 (30).
 Same shape for every stat table (carry, stamina...).
 
 | Stat | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
@@ -48,7 +48,7 @@ Same shape for every stat table (carry, stamina...).
 Timer 60-240 s; an infected eating the body speeds it up x5-10. The body only rises while the player can see it.
 
 **Stamina (survivors):** sprint drains 8/s; empty = winded, no sprint until back at 30; regen 18/s after 0.6 s.
-**Endurance on every drain** (2026-10-30, Sean; `CharacterHealth.SpendStamina`, switch Endurance Scales Drain): every stamina cost
+**Endurance on every drain** (`CharacterHealth.SpendStamina`, switch Endurance Scales Drain): every stamina cost
 (sprint, melee swings, blocking, grabbing, holding a bow / charge draw) x (1 - Stat Curve bonus(Endurance) / 100), min 0.15:
 Endurance 1..10 = x1.65, 1.45, 1.35, 1.25, 1, 0.9, 0.8, 0.7, 0.5, 0.2. Sprint = 13.2 / 8 / 1.6 per s at Endurance 1 / 5 / 10.
 
@@ -76,7 +76,7 @@ staggers over 60. Acid = damage per second for a set time.
 - **Lunge / turn onto target:** Lunge Range 3.5 m, Angle 70 deg.
 - **Combos:** Combo Slots 3; a press only counts after the hit window; Combo Drop 0.5 s back to slot 1.
 - **Charge:** hold 0.25 s = charge; hold loop drains 6 stamina/s; damage and knockback x1-2 by hold time (full at 1.2 s).
-- **Swing stamina** (2026-10-30, Sean; `MeleeSettings` asset `Assets/-Data/Resources/MeleeSettings.asset`, `SurvivorCombat.SwingStamina`):
+- **Swing stamina** (`MeleeSettings` asset `Assets/-Data/Resources/MeleeSettings.asset`, `SurvivorCombat.SwingStamina`):
   `cost = (Base 6 + Per Kg 1.2 x weapon kg x Grip x Weight Factor) x Stamina Factor`
   - Stamina Factor = 1 - Stat Curve bonus(**Endurance**) / 100, min 0.15 - Endurance lowers the drain. Since 2026-10-30 this is applied
     once for ALL drains in CharacterHealth.SpendStamina (section 1); the swing itself then only adds the Strength / weight part (no double scaling).
@@ -299,7 +299,7 @@ Succession: leader dies = best standing takes over; -5% morale for 2 days (Singl
 - Moonlight from ~20:00, 0.12; night ambient 0.4.
 - Only the 2 AI carried lights nearest the camera are real lights. Light at a point ignores lights behind a wall.
 
-## 22. Charged shots, kickback, arrows (2026-10-28 b, Claude - placeholders for Sean to tune)
+## 22. Charged shots, kickback, arrows (placeholders to tune)
 
 - Bow draw: aim for Draw Seconds (0.8) = full draw. Firing early: damage x lerp(Min Draw Power 0.3, 1, draw), speed x lerp(0.6, 1, draw). Holding on after full draw: charge level 1 at +2 s, level 2 at +5 s; damage x 1 / 1.25 / 1.5, arrow speed x 1 / 1.2 / 1.4 (RangedWeaponDefinition). Crossbow: no charge levels.
 - Arc (right stick up while aiming a bow / crossbow): launch angle = lerp(max(straight line + 8, 12) deg, 70 deg, stick); speed solved so the arrow lands on the aim point under 9.81 m/s2, capped at the arrow's speed x charge.
@@ -308,7 +308,7 @@ Succession: leader dies = best standing takes over; -5% morale for 2 days (Singl
 - Stuck arrows: slow per arrow head 4%, torso 6%, arm 3%, leg 12%, max 60%. Swing with arrows in: 1 damage each (arms x2, legs x0.5). Pulled: bleed 0.25 / s per arrow up to 600 s + Arrow Wound (2 HP / game hour) until bandaged / stitched / cauterized. Broadhead: bleed 3 / s (bolt 4) for 8 s, Minor Cut 25% (35%). World arrows max 20; 5 per scene kept on unload (30%).
 - XP: infected kill 10 / 25 / 50 by stage, hostile survivor 20; 2 points per level (CharacterStats).
 
-## 23. Props: handling, strength in lb, pushing, barricades (2026-10-29, Claude + Sean - CarrySettings asset: Assets/-Data/Resources/CarrySettings.asset)
+## 23. Props: handling, strength in lb, pushing, barricades (CarrySettings asset: Assets/-Data/Resources/CarrySettings.asset)
 
 - Weight (lb) = Rigidbody mass (kg) x 2.2046, or the prop's Weight Lbs override (HeavyObject).
 - Carry limit (lb) = 50 + per Strength point: points 2-8 +20 each, points 9-10 +30 each -> Str 1 = 50, 5 = 130, 8 = 190, 10 = 250. Points 11-20: +30 (placeholder - UNUSED: stats run 1-10 since 2026-10-30). One person lifts a Light / Heavy Carry prop when weight <= their carry limit, else they can only push it.
@@ -321,8 +321,8 @@ Succession: leader dies = best standing takes over; -5% morale for 2 days (Singl
 - Infected push limits (lb, CarrySettings, per role; a per-definition list beats the role): default 375 (= a Str 4 survivor), Walker 375, Shambler 375, Shuffler 300, Runner 300, Crawler 100 (any crawling infected 100), Fast Crawler 120, Lump / Bloater 900, Bulker / Titan 1500, Behemoth 2000.
 - Barricade: props in a shut door's swing zone (1.4 m deep) on the far side hold it shut. Everyone leaning on the door adds their push limit; it goes into the props shared by weight (stacked props add up) minus anyone pushing back from inside. Once the net push beats the props' weight they slide away, and when the zone is clear the door gives as before (latch / lock / integrity).
 - Real-world masses (Honestly > Props > Set Real-World Masses, report Assets/-Data/Prop Mass Report.txt): chair 7 kg, office chair 15, stool 4, table 12 / 20 / 35 by size, dining 35, desk 40, bench 25, sofa 45, armchair 30, bed 60, bunk 70, wardrobe 70, locker 40, shelf 30, fridge 80, vending 300, crate 20, barrel 25, cardboard 3, concrete barrier 900. Vehicles (curb kg): car 1500, police 1800, Interceptor 2100, SUV 2100, pickup 2200, van 2000, ambulance 4500, box truck / ZIL 7000, semi 9000, bus 12000, fire truck 15000, tank 20000, wreck 900.
-- **Revision 2026-10-29 4 AM (Sean, replaces the push / carry point tables above as the source; the lines above are history):**
-  - **Carry limit, 2026-10-31 (Sean; default, Carry Rule = Strength Table):** Carry Base 30 lb (= Strength 0) + Carry Bonus By Strength, no body weight.
+- **Revision (replaces the push / carry point tables above as the source; the lines above are history):**
+  - **Carry limit (default, Carry Rule = Strength Table):** Carry Base 30 lb (= Strength 0) + Carry Bonus By Strength, no body weight.
     Strength 0..10 = 30, 65, 90, 105, 120, 150, 165, 180, 195, 220, 255 lb (per point +35, +25, +15, +15, +30, +15, +15, +15, +25, +35: the stat shape). Editable on CarrySettings.asset.
     The lines below (body-weight curve) are the Body Weight Curve rule, still selectable; push / pull still uses the body-weight rule.
   - Strength bonus (lb) = body weight (lb) x Curve Scale 1.0 x (Strength / Curve Max Strength 10) ^ Curve Power 2 (CarrySettings "Strength curve").

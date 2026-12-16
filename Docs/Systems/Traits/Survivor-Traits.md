@@ -1,17 +1,17 @@
 # Survivor Traits
 
 
-> **Rule (Sean 2026-11-01):** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
-> **Sorted by category (2026-11-01):** see `Docs/Trait Master List - Sorted.md`. This file stays the original numbered list.
+> **Rule:** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
+> **Sorted by category:** see `Docs/Trait Master List - Sorted.md`. This file stays the original numbered list.
 
-> **REBUILT 2026-10-25 after the PC crash.** The original file was lost. Source: Sean's Grok chat "Zombie Apocalypse
+> **Rebuilt after a PC crash.** The original file was lost. Source: an earlier design chat "Zombie Apocalypse
 > Game Character Traits List" (the combined 115-trait list + the extra 100 = 215). Names and descriptions are exactly
-> as in that chat. **Duplicates removed 2026-10-25 at Sean's request: 215 -> 190 traits** (the cut ones are listed at
+> as in that chat. **Duplicates removed: 215 -> 190 traits** (the cut ones are listed at
 > the bottom with the trait that replaces each). Categories were redone for this rebuild.
 > **2026-10-31 design lock:** Fear of Heights, Claustrophobic, Pyrophobic, Hydrophobic and Afraid of Depths are **Fears** now (Assets/-Data/Fears,
 > FearDefinition), not traits - they stay listed below for reference but the trait builder skips them (185 trait assets). Every trait asset
 > also has a design **Kind**: Background / Personality / Habit / Talent / Mental / Condition (judgment calls: Docs/Trait Categories - Judgment Calls.md).
-> **#** = position in Sean's lists (1-115 = combined list, 116-215 = the extra 100), so gaps are the removed ones.
+> **#** = position in the original lists (1-115 = combined list, 116-215 = the extra 100), so gaps are the removed ones.
 
 ## Status
 
@@ -301,7 +301,7 @@
 | 206 | Cautious Climber | Climbs safer but slower. |  |
 | 207 | Free Solo | Climbs without gear; higher fall risk. |  |
 
-## Removed duplicates (2026-10-25, Sean: "remove all duplicates")
+## Removed duplicates
 
 25 traits removed; each one's effect lives on in the trait kept.
 
@@ -341,6 +341,6 @@ Parts Hoarder (junk vs crafting materials vs vehicle parts), Cautious / Methodic
 
 ## To do
 
-1. Sean: pick how many traits each survivor rolls (and whether some pairs are exclusive, e.g. Night Owl / Early Bird).
+1. Pick how many traits each survivor rolls (and whether some pairs are exclusive, e.g. Night Owl / Early Bird).
 2. Make a `SurvivorTrait` data type (like `InfectedTrait`: enum + modifiers) and a Traits list on survivors.
 3. Wire the traits that plug into existing systems first (the "Ties into" column), then the ones that need new systems.

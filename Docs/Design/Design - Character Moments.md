@@ -1,7 +1,7 @@
 # Design: Character Moments
 
-> Started 2026-12-13 (Sean + Claude). Small, funny or human moments that come from traits, so they can happen in any playthrough, plus a
-> few hand-placed ones. Many characters are drawn from people Sean knows; some moments are inside jokes that read as normal dialogue to
+> Small, funny or human moments that come from traits, so they can happen in any playthrough, plus a
+> few hand-placed ones. Many characters are drawn from real people; some moments are inside jokes that read as normal dialogue to
 > everyone else. Planned, not built.
 
 ## How they work
@@ -36,4 +36,4 @@ pauses between each. Later: *"I was hungry, and I didn't want to wait a couple o
 - **Reactions:** squad members' Stress goes up with each crinkle; affinity toward her drops a little (less for close friends who know her).
 
 ## Ideas to add
-- Moments for other characters as Sean writes them down.
+- Moments for other characters, as they're written.

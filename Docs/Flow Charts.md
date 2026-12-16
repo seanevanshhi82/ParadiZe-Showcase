@@ -1,6 +1,6 @@
 # Flow Charts
 
-> Three systems shown as pictures instead of paragraphs (Sean + Claude, 2026-12-14). GitHub draws these charts automatically; in a plain
+> Three systems shown as pictures instead of paragraphs. GitHub draws these charts automatically; in a plain
 > text editor they show as Mermaid code. Start at [Core Concepts](Core%20Concepts%20-%20Quick%20Reference.md) for the written versions.
 
 1. [The Day 2 Farm Event, from arriving to leaving](#1-the-day-2-farm-event-from-arriving-to-leaving)

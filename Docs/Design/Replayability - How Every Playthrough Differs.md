@@ -1,6 +1,6 @@
 # Replayability: How Every Playthrough Differs
 
-*Started 2026-12-15 from Sean's notes. Sean's own plans are written as his; anything marked **(proposal)** is Claude's suggestion, not yet agreed.*
+*Anything marked **(proposal)** is an idea, not yet agreed.*
 
 The game claims that no two playthroughs are alike. This page sets out **how** that is achieved, so the claim isn't just talk.
 
@@ -119,7 +119,7 @@ Members of each group **discuss how to reach their goals** and put forward diffe
 
 **The more desperate they are, the more lines they may cross.** Some people struggle to cross certain lines because of their Moral Compass, but **desperate need can force people to act outside it. Each time they do, it gets easier.**
 
-> **Sean's take:** Don't think of it as "he's a good, honest man who hates violence and would never harm an innocent person." Ask instead: that same good man is watching his child slowly starve, and you have food you won't share. What is he capable of then? Just about anything. That one act doesn't instantly make him violent or evil. But being forced to do it **one too many times** can change his core principles. The real question is: **when the hard times are over, does he keep acting that way when he doesn't have to?** The answer shows what his true nature always was, deep down.
+> **Designer's note:** Don't think of it as "he's a good, honest man who hates violence and would never harm an innocent person." Ask instead: that same good man is watching his child slowly starve, and you have food you won't share. What is he capable of then? Just about anything. That one act doesn't instantly make him violent or evil. But being forced to do it **one too many times** can change his core principles. The real question is: **when the hard times are over, does he keep acting that way when he doesn't have to?** The answer shows what his true nature always was, deep down.
 
 **Each survivor weighs each plan** (its chance of success against their own desperation and morals) and **approves or rejects it. That is their vote.**
 
@@ -147,12 +147,12 @@ Starving groups raid, raids breed resentment, resentment brings more raids. Left
 - **Cruelty takes time to grow.** Even the bad people of the early days are far less brazen and ruthless than they become years later. Nobody goes from a suit and tie at work one day to scrap-metal armor and a necklace of infected ears the next.
 - **So early war is rare.** Desperate people see little point in dodging hordes to fight a group that's barely surviving itself. It's far more likely they **join forces**, or that **half the group leaves** to find another group. Maybe they make it, maybe they die, but the group of 10 that's now 5 needs half the food, and its luck may start to turn.
 
-*(Sean: more ideas to add here.)*
+*(More ideas to come.)*
 
 ### Leadership: why it usually starts with one person
 When there's no clear choice or agreement, a group may decide **a single leader isn't the answer**. At the end of the day that's a dictatorship.
 
-**Sean's take:** in the **most dangerous times**, a decent leader who **acts quickly with a clear plan**, even a flawed one where some parts fail, is often far better than a council of the ten best leaders in history who miss chances and lose the initiative while they weigh every point of view. You don't send an army into battle with two commanders who confer before every order. The ranking officer is given an overall strategy and goal, then gives orders to those below him, making small tactical changes to carry out the original orders. It's a clear, straight line that gets things done without getting stuck second-guessing. **Once things are stable** and danger isn't immediate, other forms of leadership are usually better.
+**Designer's note:** in the **most dangerous times**, a decent leader who **acts quickly with a clear plan**, even a flawed one where some parts fail, is often far better than a council of the ten best leaders in history who miss chances and lose the initiative while they weigh every point of view. You don't send an army into battle with two commanders who confer before every order. The ranking officer is given an overall strategy and goal, then gives orders to those below him, making small tactical changes to carry out the original orders. It's a clear, straight line that gets things done without getting stuck second-guessing. **Once things are stable** and danger isn't immediate, other forms of leadership are usually better.
 
 So groups **often start with a single leader in charge**, which lasts until either:
 - **things stabilize and slow down**, or
@@ -192,7 +192,7 @@ Some of these are only practical for a large group, but they're all options.
 **These are faction-level options.** Once Hilton Head becomes a settlement that many factions call home, **each faction brings its own force** to bear against threats to the whole settlement.
 
 ### Tabled: credit and blame
-*(Sean: set aside for now; it needs more work.)* The idea is to track **who or what people credit or blame for big events**. For example: the camp wakes to find the food stockpile broken into. Whose fault is it? The leader's? The guard who was watching outward instead of in?
+*(Set aside for now; it needs more work.)* The idea is to track **who or what people credit or blame for big events**. For example: the camp wakes to find the food stockpile broken into. Whose fault is it? The leader's? The guard who was watching outward instead of in?
 
 ### (proposal) How these become variables
 Each group's **leadership form** and **security form** could come out of the Phase 2 vote, based on its members' Moral Compass, Influence and how much danger they're in. A frightened group picks a dictator; a stable one drifts toward a council. Those changes **over time** give each playthrough a different political history, and each one leaves its own **weak points**: a dictator who can be toppled by one big mistake, a council too slow in a crisis, mercenaries who leave when the pay stops.
@@ -206,7 +206,7 @@ Each group's **leadership form** and **security form** could come out of the Pha
 ### Everyone's appetite is different
 Some people eat once a day; others aren't happy without three meals. Each person has their **own expected meals**, and only those count as missed. Being unhappy about a missed meal **doesn't mean losing health.**
 
-**No health-point loss at all (Sean, confirmed).** Hunger and thirst never take HP directly. Their damage comes through **stamina and exhaustion** and a **weaker immune system**. A starving person who dies is killed by sickness, cold or heat they could no longer fight off, not by a hunger bar ticking down their health.
+**No health-point loss at all.** Hunger and thirst never take HP directly. Their damage comes through **stamina and exhaustion** and a **weaker immune system**. A starving person who dies is killed by sickness, cold or heat they could no longer fight off, not by a hunger bar ticking down their health.
 
 ### The hunger scale (100 = can't eat another bite, 0 = dead)
 
@@ -244,7 +244,7 @@ Some people eat once a day; others aren't happy without three meals. Each person
 Off-screen, people find their own ways to stay out of the danger zone, and **the game doesn't need to explain how**. Someone hungry enough will eat bugs, a rat, a lizard, a snake: whatever they find.
 
 ### Compared with the current code
-*(Claude's note.)* The current survivor hunger (Formulas and Percentages, section 11) already has some of this: drain slows near empty, personal meal times, and appetite per person. But it differs in three ways:
+*(Note.)* The current survivor hunger (Formulas and Percentages, section 11) already has some of this: drain slows near empty, personal meal times, and appetite per person. But it differs in three ways:
 - it drains **by the hour** instead of **by missed meals**;
 - **health starts dropping after 3 days** at 0 food and 2 days at 0 water. This design removes HP loss from hunger and thirst entirely;
 - there's **no starvation recovery period**.
@@ -255,7 +255,7 @@ These are changes for the code later.
 
 ## Signature factions always appear, in a new form
 
-Some of Sean's faction ideas are too good to lose to a random roll. So many factions get **several alternate versions**:
+Some faction ideas are too good to lose to a random roll. So many factions get **several alternate versions**:
 - each version **keeps the core of the idea**;
 - but has **different names, goals and alignments**, and other variables tweaked enough to feel new.
 

@@ -1,6 +1,6 @@
 # Story: Day 2 Farm Event + Time Rules
 
-Sean's design (2026-10-31), recorded by Claude. Design notes only, nothing built. Places are based on real locations in Bluffton, South Carolina.
+Design notes only, nothing built. Places are based on real locations in Bluffton, South Carolina.
 
 ## Time
 
@@ -12,7 +12,7 @@ Sean's design (2026-10-31), recorded by Claude. Design notes only, nothing built
 
 The main character and 2 roommates leave their apartment and walk a short way through the woods to a farm.
 
-**Before the farm: the apartment (Sean, 2026-12-15).** The group starts in the apartment: the main character (Sab), **Lucy** and
+**Before the farm: the apartment.** The group starts in the apartment: the main character (Sab), **Lucy** and
 **Bex**. After the outbreak starts and they realize there are infected, they check on the other apartments in the building. In one
 of them they find a **child whose parents have turned**, and they rescue the child. Someone has to stay back with the child, so
 only **one** of the two roommates goes with Sab to the farm; the other stays at the apartment.
@@ -61,10 +61,10 @@ He takes his revenge on them, stops suspecting you, and trades with you as norma
   - Bold ↔ Cautious (the A / B / C choice)
   - Merciful ↔ Ruthless
   - Selfless ↔ Selfish
-  - Trusting ↔ Suspicious (Sean: "people that are liars are often the most suspicious of others": lying / framing pushes toward Suspicious)
+  - Trusting ↔ Suspicious ("people that are liars are often the most suspicious of others": lying / framing pushes toward Suspicious)
 - **Relationships:** the farmer's opinion of you (love / hate / suspicion / hidden truth) drives supply prices and access, and the farm's output.
 
-### Suggested meter nudges (Claude's first guess, for Sean to set)
+### Suggested meter nudges (first guess, to set)
 
 | Choice | Cautious-Bold | Selfish-Selfless | Ruthless-Merciful | Suspicious-Trusting |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ He takes his revenge on them, stops suspecting you, and trades with you as norma
 
 Systems this needs that don't exist yet: Stress / trauma (see Docs/Stat Effects.md "Planned"), NPC opinion / memory of the player, "secret found out later" events, farm production and trade prices, and the fast-forward-by-task system.
 
-## Later paths of Option C (planned, not scripted yet; Sean + Claude 2026-12-13)
+## Later paths of Option C (planned, not scripted yet)
 
 The frame-a-neighbour branch keeps playing out for years (up to ~25) after Day 2. Nothing here is decided at the start: it runs off the farmer's memory, Moral Compass and what he finds.
 

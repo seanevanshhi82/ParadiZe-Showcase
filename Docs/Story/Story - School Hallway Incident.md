@@ -1,6 +1,6 @@
 # Story: The School Hallway Incident
 
-> Sean's complete lore record (2026-11-01), moved out of the team-chat notes into its own doc by Claude on 2026-12-15.
+> The complete lore record.
 > Reworded into prose and lists; nothing added. Part of the Hilton Head high school outpost
 > ([Lowcountry Settlements](Story%20-%20Lowcountry%20Settlements.md)), and the main example for the
 > [Flashback System](../Design/Flashback%20System.md).
@@ -166,7 +166,7 @@ The story is **not** "did Jason lock the door?" We know he did; the flashback an
 The real question: **what should happen when a whole community finds out that one of its founding myths was never completely
 true?**
 
-## The truth has victims too (Sean, 2026-12-15)
+## The truth has victims too
 
 It's almost never black and white whether revealing the truth is right, because **so much time has passed.** Twenty-five years
 on, there are people who built their lives on the lie and did nothing wrong: Jason's friends, the people who love him, a

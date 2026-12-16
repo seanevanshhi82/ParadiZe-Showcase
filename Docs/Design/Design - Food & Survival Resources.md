@@ -1,6 +1,6 @@
 # Design: Food & Survival Resources (Lowcountry)
 
-> Sean's ideas, first written down 2026-12-13 (Sean + Claude). Planned, not built.
+> Planned, not built.
 > Setting: Beaufort County, SC (Bluffton, Hilton Head, the May River) and the Savannah area. Related: `Design - Emergent Factions & Grudges.md`
 > (faction sites, the May River Runners), `Master Design - Character, History & Society.md` (skills, traits), the ported Afflictions (food sickness).
 
@@ -19,10 +19,10 @@ Fresh water is **not scarce** in the Lowcountry, but clean water takes work.
 - **Treatment:** boil, filter (cloth, sand and charcoal), solar stills, rain catchment from roofs into barrels.
 - **Risk:** untreated pond or pool water can cause sickness (Afflictions); pool chemicals need time / filtering to clear.
 
-## 2. The pool farm (Sean's design)
+## 2. The pool farm
 
 A backyard swimming pool turned into a layered, nearly self-running food system. (A real practice: integrated chicken-and-fish farming has
-been done in Asia for centuries, and pool ponds / aquaponics are done today. Sean worked it out independently.)
+been done in Asia for centuries, and pool ponds / aquaponics are done today. It was worked out independently.)
 
 | Layer | What goes in | What comes out |
 |---|---|---|
@@ -77,7 +77,7 @@ some survivors (traits decide who shrugs it off).
 - **Where breeding does show up:** unusual characters, e.g. a doomsday prepper's bunker with a rodent-breeding setup he installed
   "just in case". It marks him as an odd, maybe unhinged character and opens up interesting story options.
 
-**Dogs and cats are NOT a food option.** For most players, Sean included, they're companions, not food. They appear only as story beats, in
+**Dogs and cats are NOT a food option.** For most players they're companions, not food. They appear only as story beats, in
 small doses, for tension:
 - **Raiders' camp:** survivors notice what look like canine bones. Someone can point it out, and it hits animal-lover survivors hard
   (traits / Moral Compass): they become focused on getting rid of those people.
@@ -87,7 +87,7 @@ small doses, for tension:
 **More eggs (what actually works):** chickens lay by **daylight** (about 14-16 hours of light). A lantern in the coop through winter keeps
 them laying. Also: enough protein, calcium (crushed oyster or egg shells), clean water, and **low stress**.
 
-**Fake predators (Sean's question, checked):** the idea that a fox statue or a rubber snake makes hens lay more is, as far as we can find,
+**Fake predators (checked):** the idea that a fox statue or a rubber snake makes hens lay more is, as far as we can find,
 a myth: stress usually makes hens lay **less**. Fake owls, snakes and fox decoys **are** really used to scare off pests and predators
 (birds, rats, hawks), which protects the flock. Game idea: decoys keep thieves and pests away (they work less over time once animals get
 used to them), and a stressed flock lays less: our Stress system for animals.

@@ -2,12 +2,12 @@
 
 # ZTOPIA - Master Character, History & Society Design Document
 
-Revision 1.0 (Consolidated Design Direction) - Sean, 2026-10-31. Intended for Systems Design Review.
-(Recorded as written by Claude; Claude's review is the last section and is clearly marked.)
+Revision 1.0 (Consolidated Design Direction). Intended for Systems Design Review.
+(The review at the end is clearly marked.)
 
-## LOCKED 2026-10-31
+## LOCKED
 
-**Locked** (Sean's design review): Stats, Moral Compass, Outlook, Trait Categories, Fears, Wounds, Anchors, Stress, Hope,
+**Locked** (design review): Stats, Moral Compass, Outlook, Trait Categories, Fears, Wounds, Anchors, Stress, Hope,
 Event Records, Witnesses, Interpretations, Rumors, Myths, Ripple Tiers.
 
 **Resolved answers**
@@ -32,7 +32,7 @@ If it feels powerful, the architecture for the whole game is validated.
 
 ## Locked Summary (2026-11-01)
 
-Sean's "Locked Survivor Structure", recorded by Claude.
+The "Locked Survivor Structure".
 
 **Core principle:**
 1. What happened?
@@ -140,7 +140,7 @@ Outlook affects stress recovery, Hope gain / loss, reactions to tragedy, reactio
 
 ### 4. Traits - who is this person?
 Traits are not wounds. Traits are not fears. Traits describe the person.
-**Rule (Sean 2026-11-01):** being good at something doesn't mean being bad at something else. No unrelated weakness attached to a strength; same-activity trade-offs are fine.
+**Rule:** being good at something doesn't mean being bad at something else. No unrelated weakness attached to a strength; same-activity trade-offs are fine.
 - **Background traits** (permanent): City Kid, Farm Raised, Teacher, Mechanic, Marine, Nurse, Carpenter, Fisherman, Bushcrafter.
 - **Personality traits:** Honest, Greedy, Generous, Team Player, Loner, Leader Material, Aloof, Social Butterfly.
 - **Habit traits** (can change over time): Constant Snacker, Loud Cook, Overpacker, Campfire Cook, Night Owl, Early Bird.
@@ -172,7 +172,7 @@ Each wound has an **Origin** (what caused it), a **Vulnerability** (situations t
 | Burdened | Too much responsibility |
 | Shell Shock | Extended combat exposure |
 | Emotional Numbness | Repeated trauma |
-| Failed To Act | Froze when it mattered (added 2026-11-01, Sean: the Farm B wound) |
+| Failed To Act | Froze when it mattered (the Farm B wound) |
 
 Wounds are not necessarily permanent. Depending on time, support and choices they may heal, scar over, or transform into Traits.
 
@@ -279,7 +279,7 @@ The player is building a history. And twenty-five years later the world is still
 
 ---
 
-## Claude's review (2026-10-31) - how this maps to the current project
+## Review: how this maps to the current project
 
 ### Stats: proposed 13 vs the 16 in code today
 | In code now | In the design | Change |
@@ -318,7 +318,7 @@ Expectation gains **Realistic** (4 options: Optimistic / Realistic / Pessimistic
 
 This needs the stat migration, Stress / Hope, EventRecord + Memory, one Wound and the farmer's opinion - not the whole list.
 
-### Questions for Sean
+### Open questions
 1. Grit, Willpower and Mental Toughness -> one Resolve stat: OK to merge (values averaged)?
 2. Should the 190 existing traits be sorted into the six new categories, and should fears in the trait list (Fear of Heights, Claustrophobic, Pyrophobic, Hydrophobic, Afraid of Depths) move to Fears?
 3. Is Hope purely a meter now (no stat)?

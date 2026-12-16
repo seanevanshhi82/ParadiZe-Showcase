@@ -1,11 +1,11 @@
 # Faction, Base and Camp Design
 
-> **REBUILT 2026-10-25 after the PC crash.** The original (Sean + Claude, 2026-10-20, with a build order) was lost.
+> **Rebuilt after a PC crash.** The original (with a build order) was lost.
 > This copy was rebuilt from the design notes at the top of `Settlement.cs`, `SettlementRules.cs`,
-> `SettlementGovernment.cs`, `Camping.cs`, `CampLoot.cs`, `SurvivorRelax.cs`, from `Assets/-Data/Claude Changes.txt`
+> `SettlementGovernment.cs`, `Camping.cs`, `CampLoot.cs`, `SurvivorRelax.cs`, from the project's change log
 > and from `Docs/Team Discussion.txt`. The section numbers match what the scripts point to (government and defence
 > = sections 3-4, camps = section 9). Wording is a summary of what was built, so ideas from the original that were
-> never built may be missing - Sean, add anything you remember.
+> never built may be missing.
 >
 > Numbers for everything below are in `Docs/Formulas and Percentages.md`.
 >
@@ -29,7 +29,7 @@
 - A Settlement is an empty at the middle of the base (Tools > Make Base). Its area is the polygon of its
   **Perimeter Points**; a point named "Gate..." puts a gate in the side that starts there. Fewer than 3 points =
   a Box Collider or a Radius.
-- **A base is a safe zone with a real border** (Sean 2026-10-20): Tools > Base > Build Fence Along Perimeter lines
+- **A base is a safe zone with a real border**: Tools > Base > Build Fence Along Perimeter lines
   each side with the Fence Prefab and the Gate Prefab (a hinged Door: open / close / lock / brace).
   **Secure** = every piece standing and every gate shut. Infected Inside are counted.
 - For now the way in / out is a gate. Climbing over and sneaking out come later.
@@ -59,13 +59,13 @@
 - **Tiers:** Suggestion < Custom < Policy < Order < Law. "Rule" means any of them.
 - Each rule has an **Enforcement** (how likely a breach is noticed), a **Punishment** (Disliked < Lecture < Extra Duty
   < Fine < Prison < Exile < Execution) and the hours it is in force.
-- **A breach only counts if someone sees it** (Sean). The sheriff always reports; anyone else by chance.
-  Out after curfew / out alone is caught walking back in. Squad mates never report each other (Sean's rule, kept).
+- **A breach only counts if someone sees it**. The sheriff always reports; anyone else by chance.
+  Out after curfew / out alone is caught walking back in. Squad mates never report each other (kept).
 - Rules built: **Night Curfew**, **Never Alone**, **Lights Out**, **Quiet Hours**, **Keep Watch** (WatchDuty),
   **Rationing**. Listed for later: **No Stealing** (needs theft), **Murder** (major crime).
 - **Leader May Authorize** (per rule, off by default): anyone out with the survivor you control is exempt
   (a mission the leader leads).
-- **For now (Sean 2026-10-20): Yell Only** - every catch is a telling-off; the sheriff shouts it. The sheriff also
+- **For now: Yell Only** - every catch is a telling-off; the sheriff shouts it. The sheriff also
   warns anyone heading out after curfew. Exile / execution only for major crimes. A small group (under 8) never goes
   past a fine. Severe sentences on the survivor you control are announced, not carried out (story later).
 - **Opinions:** everyone likes or dislikes each rule (their nature, the rule, how harsh it is, how it hits them - hungry
@@ -75,7 +75,7 @@
   faction). Fixing the cause ends it. The survivor you control never leaves.
 - **Rule Book screen** (at base: L, or hold Start 1 s): change a rule; the change takes effect after a delay by tier,
   then the rule is locked for a few days. Rationing, food policy and watch policy are rules and change the same way.
-- Source for the laws design: Sean's laws proposal + Lois's research (`_cody_tmp\lois_reports\Laws_Research_1021.md`, old PC).
+- Source for the laws design: the original laws proposal + Lois's research (`_cody_tmp\lois_reports\Laws_Research_1021.md`, old PC).
 
 ## 6. Food policy (build step 1)
 
@@ -85,7 +85,7 @@
 - **Mixed** - household rations + a communal meal.
 - **Rationing:** Full / Reduced / Strict. Empty stores = missed meals. As a rule, someone who doesn't keep Rationing
   sneaks extra food at night (a breach if seen).
-- Hunger and thirst are slow and almost never deadly (Sean): "hungry" is common, starving is rare.
+- Hunger and thirst are slow and almost never deadly: "hungry" is common, starving is rare.
 
 ## 7. Watch (build step 3)
 
@@ -140,5 +140,5 @@ Jobs list: who, the job, an optional Work Spot, working hours. Residents always;
 | 7 | Survivor traits wired in (Docs/Survivor-Traits.md) | Next |
 | Later | Climbing over walls / sneaking out, theft (No Stealing), murder detection, deferred punishments for the player, Mac fighting outside a squad, Scavenger / Radio / Farmer / Fisher jobs, making Coligny a Settlement | Not started |
 
-Note: steps 4-6 have no entries in the surviving `Claude Changes.txt` (the log on the new PC stops at the 10-21 watch
+Note: steps 4-6 have no entries in the surviving change log (the log on the new PC stops at the 10-21 watch
 entry); they are known from the scripts themselves (file dates 2026-10-21).

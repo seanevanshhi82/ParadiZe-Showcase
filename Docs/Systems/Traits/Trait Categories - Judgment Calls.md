@@ -1,10 +1,10 @@
 # Trait Categories: Judgment Calls
 
-> **Update 2026-11-01 (Sean's review):** Optimistic (#5) and Cautious (#6) are retired, because the outlook and Moral Compass already cover them. The Endurance trait (#4) is now **Hardy** (+1 Endurance). Lucky / Unlucky (#2) and Keen Eyes / Sharp Hearing (#3) now carry stat modifiers (+1 Luck / -1 Luck / +1 Awareness).
+> **Update (design review):** Optimistic (#5) and Cautious (#6) are retired, because the outlook and Moral Compass already cover them. The Endurance trait (#4) is now **Hardy** (+1 Endurance). Lucky / Unlucky (#2) and Keen Eyes / Sharp Hearing (#3) now carry stat modifiers (+1 Luck / -1 Luck / +1 Awareness).
 
-> **Rule (Sean 2026-11-01):** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
+> **Rule:** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
 
-Claude, 2026-10-31 (design lock, step 2). All **185** trait assets now have a design **Kind** (TraitDefinition, Inspector field "Kind").
+Design lock, step 2. All **185** trait assets now have a design **Kind** (TraitDefinition, Inspector field "Kind").
 Five former traits became **Fears** (Assets/-Data/Fears): Fear of Heights, Claustrophobic, Pyrophobic, Hydrophobic, Afraid of Depths.
 
 Your examples from the Master Design doc were followed exactly. Everything else went by its old group, with the exceptions below.

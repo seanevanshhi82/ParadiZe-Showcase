@@ -1,11 +1,11 @@
 # Trait Master List - Sorted
 
-> **Rule (Sean 2026-11-01):** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
+> **Rule:** being good at something doesn't mean being bad at something else. A strength never comes with an unrelated weakness. Trade-offs on the same activity are allowed (for example Heavy: carries more, moves slower).
 
-Generated 2026-11-01 from the trait assets (`Assets/-Data/Traits`, the **Kind** field). **183 traits** in 6 categories, plus **5 Fears**.
+Generated from the trait assets (`Assets/-Data/Traits`, the **Kind** field). **183 traits** in 6 categories, plus **5 Fears**.
 **(?)** = my judgment call, open to change. The reasons are in [Trait Categories - Judgment Calls](Trait%20Categories%20-%20Judgment%20Calls.md).
 To move a trait, set its Kind in the Inspector.
-**2026-11-01:** Optimistic and Cautious retired (Outlook Expectation / Cautious-Bold Moral Compass cover them; old checks still work). Stat-in-disguise traits now carry stat modifiers (Keen Eyes, Sharp Hearing, Hardy, Lucky, Unlucky). The original numbered list with groups is `Docs/Survivor-Traits.md`.
+**Update:** Optimistic and Cautious retired (Outlook Expectation / Cautious-Bold Moral Compass cover them; old checks still work). Stat-in-disguise traits now carry stat modifiers (Keen Eyes, Sharp Hearing, Hardy, Lucky, Unlucky). The original numbered list with groups is `Docs/Survivor-Traits.md`.
 
 | Category | What it means | Count |
 |---|---|---|
@@ -230,7 +230,7 @@ Fears are their own type (`Assets/-Data/Fears`), not traits.
   - comfort present halves the gain
   - calm for 3 s: stress drains
 - **Live** = detected by itself. **Zone** = fires from a Fear Trigger Zone placed in the level, or from a script.
-- (watch) = flagged by Sean to watch in testing.
+- (watch) = flagged to watch in testing.
 
 ### Environmental (15)
 

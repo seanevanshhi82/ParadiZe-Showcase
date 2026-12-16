@@ -1,8 +1,8 @@
 # Stat Effects
 
-What each CharacterStats stat does in the game **today** (2026-10-30, Claude; updated 2026-10-31 for the design lock: 13 stats). Use it to decide what every stat should drive next.
+What each CharacterStats stat does in the game **today** (13 stats). Use it to decide what every stat should drive next.
 
-**Scale (Sean, 2026-10-30):** stats run **1-10**. 1 = terrible, 5 = average (most people 4-6), 10 = among the best in the world (rare).
+**Scale:** stats run **1-10**. 1 = terrible, 5 = average (most people 4-6), 10 = among the best in the world (rare).
 All 77 survivor prefabs (and Grim in FireTest) were converted from the old 1-20 scale (old / 2, so the old average 10 = 5); they all start at 5.
 
 **Stat curve** (`Assets/-Data/Resources/StatCurve.asset`, editable; `StatCurve.Bonus / Gain / Reduce`): bonus % per point
@@ -11,12 +11,12 @@ All 77 survivor prefabs (and Grim in FireTest) were converted from the old 1-20 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bonus % | -65 | -45 | -35 | -25 | 0 | +10 | +20 | +30 | +50 | +80 |
 
-**Shape rule (Sean, every stat table):** the steps between points are small (10) except 1-2 (20), 4-5 (25, the jump into average), 8-9 (20) and 9-10 (30).
+**Shape rule (every stat table):** the steps between points are small (10) except 1-2 (20), 4-5 (25, the jump into average), 8-9 (20) and 9-10 (30).
 
 A gain multiplies by (1 + bonus/100): 0.35 at 1, 1.8 at 10. A cost multiplies by (1 - bonus/100): 1.65 at 1, 0.2 at 10.
 Formulas written before the curve (shield, kickback, grab break, carry/push) still use their own straight-line math, noted below.
 
-Traits can add to a stat (TraitDefinition Stat Modifiers, added in `CharacterStats.Get`), but only these trait assets carry one (2026-11-01, Sean): Keen Eyes +1 Awareness, Sharp Hearing +1 Awareness, Hardy (was the "Endurance" trait) +1 Endurance, Lucky +1 Luck, Unlucky -1 Luck. The modifier changes the effective stat (Get / Check / formulas, clamped 1-10); the base value and points spent are unchanged. 183 traits (Optimistic and Cautious retired 2026-11-01: Outlook / Moral Compass cover them).
+Traits can add to a stat (TraitDefinition Stat Modifiers, added in `CharacterStats.Get`), but only these trait assets carry one: Keen Eyes +1 Awareness, Sharp Hearing +1 Awareness, Hardy (was the "Endurance" trait) +1 Endurance, Lucky +1 Luck, Unlucky -1 Luck. The modifier changes the effective stat (Get / Check / formulas, clamped 1-10); the base value and points spent are unchanged. 183 traits (Optimistic and Cautious retired 2026-11-01: Outlook / Moral Compass cover them).
 Level-ups give **1 point per level** (was 2 on the 1-20 scale); AI survivors spend theirs at random (weighted by traits), the player in the Stat Points panel.
 
 ## Summary
@@ -41,7 +41,7 @@ Level-ups give **1 point per level** (was 2 on the 1-20 scale); AI survivors spe
 
 ### Strength
 - **Carry / push / tip limits** - `World/CarrySettings.cs` (CarryLimitFor / PushLimitFor), read by `Survivor/SurvivorInteract.cs` (StrengthStat, CarryLimitLbs, PushLimitLbs, TipLimitLbs) for props, team pushes and barricades.
-  **Carry (2026-10-31, Sean):** 30 lb (= Strength 0) + a Strength bonus, no body weight: Strength 1..10 = 65, 90, 105, 120, 150, 165, 180, 195, 220, 255 lb (5 = 150).
+  **Carry:** 30 lb (= Strength 0) + a Strength bonus, no body weight: Strength 1..10 = 65, 90, 105, 120, 150, 165, 180, 195, 220, 255 lb (5 = 150).
   **Push / pull:** 2 x body lb + body lb x (Strength / 10)^2 (190 lb survivor: Strength 5 = 427 lb, 10 = 570); tip = push x Tip Multiplier. The old body-weight carry rule (50 + body lb x (Str/10)^2) is still selectable (Carry Rule).
 - **Swing stamina (weight part)** - `Combat/MeleeSettings.cs` SwingCost, called by `Combat/SurvivorCombat.cs` SwingStamina.
   Swing = 6 + 1.2 x weapon kg x grip x (1 - bonus(Strength)/100, min 0.15). Grip = 2 one-handing a TwoHanded weapon. (Endurance is applied on top, see Endurance.)
@@ -97,7 +97,7 @@ Level-ups give **1 point per level** (was 2 on the 1-20 scale); AI survivors spe
 - On CharacterStats: `stress` 0-100 (Steady 0-24, Tense 25-49, Strained 50-74, Fraying 75-99, Breaking Point 100), `hopeMeter` 0-100 (starts 50), hidden `trauma`. SetStress / AddStress / SetHope / AddHope / AddTrauma clamp and fire OnStressChanged / OnStressStateChanged / OnHopeChanged.
 - 2026-11-01: **fears now raise Stress** (FearSensor on every survivor: first hit + per second x severity; overlapping fears: strongest full, others 50%; comfort halves the gain; 3 s calm -> drains 0.5/s, x2 with a squad mate near). Nothing lowers Hope or uses Trauma yet; no breaking points yet. Check terms: `stress >= 50`, `stress:Fraying`, `hope < 30`, `trauma > 0`.
 
-## Planned (Sean, 2026-10-31) - what the stats SHOULD drive (not built yet unless marked)
+## Planned - what the stats SHOULD drive (not built yet unless marked)
 
 | Stat | Planned effect |
 |---|---|
@@ -115,7 +115,7 @@ Level-ups give **1 point per level** (was 2 on the 1-20 scale); AI survivors spe
 | Composure | Today only the ladder gate (Fear of Heights). |
 | Still open | Awareness, Immunity, Luck. (Hope is a meter now.) |
 
-**Stress - Sean's triggers (2026-10-31, design notes, not built):** taking damage; losing allies; low Hope; being greatly outnumbered.
+**Stress triggers (design notes, not built):** taking damage; losing allies; low Hope; being greatly outnumbered.
 Personal triggers per character - the same event hits some far harder (e.g. seeing a dead child), and seeing signs of carnage.
 **Fears (data built 2026-10-31, Assets/-Data/Fears):** Fear of Heights, Claustrophobic, Pyrophobic, Hydrophobic, Afraid of Depths - each with a trigger, a stress amount and a behaviour, and a per-survivor severity (Uneasy .. Traumatized). Trigger detection is not built; each tied to its own triggers
 (feeding the Stress meter / gating actions the way Fear of Heights gates ladders).

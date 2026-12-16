@@ -1,6 +1,6 @@
 # Story: Hilton Head Island Settlement + the Ice Cream Truck
 
-Sean's design (2026-10-31), recorded by Claude. One of the lighter, hopeful substories. Design notes only.
+One of the lighter, hopeful substories. Design notes only.
 
 ## The settlement
 
@@ -27,7 +27,7 @@ Sean's design (2026-10-31), recorded by Claude. One of the lighter, hopeful subs
 4. **Repaired:** drive it through the neighbourhoods and the hotels, playing the music and giving away free ice cream.
 5. **The landmark:** the truck finally settles on the beach as an immobile ice cream stand. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
 
-## Hooks this touches (Claude's notes)
+## Hooks this touches
 
 - **Settlement growth over time:** Settlement.cs / base systems.
 - **Vehicles:** the Vehicle system, repair traits like Grease Monkey and Mechanic Mind, and the planned Street Smarts repair bonus.

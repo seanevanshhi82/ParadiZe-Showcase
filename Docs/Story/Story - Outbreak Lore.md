@@ -1,6 +1,6 @@
 # Story: Outbreak Lore
 
-Sean's background story (2026-10-31), recorded by Claude for context and story hooks. Design notes only.
+Background story, for context and story hooks. Design notes only.
 
 ## Origin: Parris Island (Marine base, South Carolina)
 
@@ -40,7 +40,7 @@ This round is when the fake evacuation is called.
 - The few successful first-round subjects turn out to be **immune to the second strain**.
 - They're formed into a force to try to exterminate the growing horde.
 
-## Bites, natural immunity and turning (Sean, 2026-12-15)
+## Bites, natural immunity and turning
 
 - **About 20% of people are naturally immune** to the virus.
 - **Immune doesn't mean safe.** A bite wound can still get infected and kill you. And far more often, someone who gets bitten is
@@ -59,7 +59,7 @@ This round is when the fake evacuation is called.
 - **Humanity learned the rules slowly.** In the first days people had only seen a handful of infected, and nobody was even calling
   them zombies yet. A bite didn't mean "kill them before they turn" to anyone. How to deal with the infected was learned at different
   rates in different parts of the country, passed from group to group or learned the hard way, never a fact everyone just knew.
-  *Design note (Claude):* this can run on the same rumor and memory systems as everything else: a group that has never seen a
+  *Design note:* this can run on the same rumor and memory systems as everything else: a group that has never seen a
   turning doesn't know to fear a bite until someone tells them, or until it happens to them.
 
 ## The "cure"
@@ -68,7 +68,7 @@ This round is when the fake evacuation is called.
 - In truth it's an **airborne strain that kills within about a week**, with symptoms only at the very end.
 - **The aim:** wipe out big population centres before they can join the horde. The bodies are also **deadly to the infected that eat them**.
 
-## Cures, false cures and strains (Sean, 2026-12-15)
+## Cures, false cures and strains
 
 **Why the corporation's "cure" happened.** Their reasoning: a huge city like New York (millions of people) could never feed or
 sustain itself. When the infection reached it, all those people would become one enormous horde, big enough that humanity might not
@@ -98,7 +98,7 @@ can say what actually fixed them. And no treatment works on every case, because 
 **Why it matters:** this is what the [infected-rights movement](History.md) is arguing about. The more the story reveals about
 strains and early cures, the more their "they're still people" position holds up.
 
-## The corporation: not purely evil (Sean, 2026-12-15)
+## The corporation: not purely evil
 
 The corporation fits "nobody is 100% good or 100% evil".
 
@@ -123,7 +123,7 @@ but what to do with it is a moral choice, and the truth has victims too.
 - Was, luckily, far enough from the big population centres that they were never given the "cure".
 - Lives near Bluffton, SC. Day 2 starts the farm event (Docs/Story - Day 2 Farm Event.md).
 
-## Possible hooks (Claude's notes, for Sean)
+## Possible hooks
 
 - **Super-soldiers:**
   - The immune first-round soldiers: allies, enemies or recruitable, with exceptional stats and possible mental-defect traits.

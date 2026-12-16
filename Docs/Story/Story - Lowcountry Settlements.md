@@ -1,6 +1,6 @@
 # Story: Lowcountry Settlements and Factions
 
-Sean's background (2026-10-31), recorded by Claude. Design notes only. The story spans about **25 years**. Hilton Head is in its own doc (Docs/Story - Hilton Head Settlement.md).
+Design notes only. The story spans about **25 years**. Hilton Head is in its own doc (Docs/Story - Hilton Head Settlement.md).
 
 ## Savannah (GA): the port enclave
 
@@ -41,7 +41,7 @@ Sean's background (2026-10-31), recorded by Claude. Design notes only. The story
   - they're defeated, and retired former members now live in the settlement, or
   - a deal is made and they work as a **security force**.
 
-## Hooks (Claude's notes)
+## Hooks
 
 - **Factions and bases:** port enclave, high school, flotilla, prison gang, Hilton Head. Fits Settlement.cs / faction design (Docs/Faction-Base-Camp-Design.md).
 - **Sea travel:** a viable network for trade and travel between coastal settlements. Floating settlements need a boat / sea layer.

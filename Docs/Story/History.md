@@ -1,6 +1,6 @@
 # History
 
-> What happened to the world between 2027 and 2051. (Sean + Claude, started 2026-12-15. Notes so far.)
+> What happened to the world between 2027 and 2051. (Notes so far.)
 
 ## Governments after the collapse
 
@@ -14,10 +14,10 @@ The notion of one united country breaks, because everything is so disconnected i
   leaders of people who never chose them: presidents, governors, generals and kings of a few streets. (Jason naming himself Acting
   Principal is the same thing on a small scale.)
 
-*Proposal (Claude):* rival "real" governments are a natural source of factions, envoys, taxes, conscription and propaganda for the
+*Proposal:* rival "real" governments are a natural source of factions, envoys, taxes, conscription and propaganda for the
 settlements, and a good use of the rumor system: each one tells its own version of who's in charge.
 
-## The world grows with you (Sean, 2026-12-15)
+## The world grows with you
 
 - **Early on, every road is jammed** with abandoned cars. Getting from one spot to another is hard.
 - **Early trade is tiny and local:** someone bringing fish from the May River raft town a little way down the road to the high
@@ -27,19 +27,19 @@ settlements, and a good use of the rumor system: each one tells its own version 
 - **Cleared roads bring raiders.** The same highways give clever raider gangs places to set **ambushes**. Out on the road, in most of
   the country, **raiders are a bigger threat than the infected**.
 
-## The infected-rights movement (Sean, 2026-12-15)
+## The infected-rights movement
 
 By 2051 a part of the population sees killing the infected as **murdering sick people**, not destroying the threat the world barely
 survived. Like today's animal-rights protesters, they picket things like the zombie safari.
 
 - They're mostly people **born well after the outbreak**, who have never had to live in fear of the infected, and hope they never will.
 - To them, an infected person is **someone with a virus who is being abused**.
-- *Claude's notes:* they aren't simply wrong. The lore says turning can sometimes be **cured if caught early**, and **20% of people are
+- *Note:* they aren't simply wrong. The lore says turning can sometimes be **cured if caught early**, and **20% of people are
   immune**, so "they're still people" has some truth to it. That makes them a real moral position the player can side with or against,
   in line with "nobody is 100% good or 100% evil". It also sets up a generation gap: survivors who remember the first years against
   young people who only know the walls.
 
-## Regions of the continental US (Sean, 2026-12-15)
+## Regions of the continental US
 
 **Regions formed mostly along natural barriers:** mountain ranges, heavy forest, rivers. An early baseline map has 12 regions
 (the final version will differ a little):
@@ -74,7 +74,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - **The big project:** a regional civil-engineering effort to one day **connect all the smaller cavern settlements** along the
     whole mountain range by tunnel.
 - **The highway city** (Mid-Atlantic, DC area): a city built on top of a huge interstate junction, a web of major highways weaving,
-  connecting, and passing over and under each other. *Likely spot (Claude, to confirm):* the **Springfield Interchange** ("the Mixing
+  connecting, and passing over and under each other. *Likely spot (to confirm):* the **Springfield Interchange** ("the Mixing
   Bowl") in Springfield, Virginia, where I-95, I-395 and the I-495 Capital Beltway meet.
   - **Why there:** the raised roadways were easy to secure and easy to build on.
 - **New York City** (Northeast coast): still alive, despite being one of the cities the false "cure" was aimed at. Life is very
@@ -92,7 +92,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **Norfolk naval base** (Mid-Atlantic, Virginia): a major settlement based at the large naval base in Norfolk. Like much of the
   army, **the Navy has split**: every ship that's left answers either to the **old government** or to the **Norfolk fleet**. Norfolk
   together with the **base in Maryland** is the **second-strongest power** in the country. *(Which Maryland base: to confirm.
-  Claude's guess, since it's naval: the Naval Academy at Annapolis.)*
+  Best guess, since it's naval: the Naval Academy at Annapolis.)*
   - **Loyal on paper.** Officially, nearly every ship and base is tied to the old government or to Norfolk. Crews who didn't want to
     serve the old government were smart enough to **stay quiet**: no base has ever declared that it doesn't support the old guard.
     One that did would be **taken out at once, and its leaders replaced**.
@@ -112,7 +112,7 @@ region. Each region holds **a few large settlements**. Major ones so far:
   - a pair of settlements at **Napa Valley** and **Lake Tahoe**, roughly 3 hours' drive apart, that work together. The road between
     them runs through mountains and huge stretches of forest, very defensible terrain. **Napa** is a valley with only a few ways in,
     hemmed by ridges on both sides. **Tahoe** sits high in the Sierra Nevada, reached only by a handful of mountain passes, and winter
-    snow closes those passes for part of the year, a seasonal wall. *(Sean visited both; geography checked by Claude.)*
+    snow closes those passes for part of the year, a seasonal wall. 
 - **Carolinas and coastal Georgia** (home region): the vast majority of people live in the **Lowcountry**, on the coast. The region
   stretches a little further west only because the mountain people prefer to stay in the mountains. Most people from the land in
   between, between the coast and the mountains, **picked one or the other** and moved there, leaving the middle mostly empty.
@@ -128,39 +128,39 @@ region. Each region holds **a few large settlements**. Major ones so far:
 - **Cherokee, North Carolina** (near Asheville, at the edge of the Great Smoky Mountains): a settlement built by the **Eastern Band of
   Cherokee Indians** around the casino area. Facing the apocalypse, they welcome the support of being part of a larger region, as
   long as they keep their **independence**.
-- **Los Alamos, New Mexico** (Desert Southwest): the region's main settlement, picked by Sean. *(Claude's notes, to confirm:)* it sits on
+- **Los Alamos, New Mexico** (Desert Southwest): the region's main settlement. *(To confirm:)* it sits on
   narrow mesa tops ringed by sheer canyons, with only a few roads up, so it's very defensible; and it's home to a national lab full of
   scientists and equipment, which could make it the country's best hope for **real cure research**, and a target for the corporation,
   snake-oil sellers and both governments.
 - **The Very Large Array** (New Mexico): the "listening station", a ring of giant radio dishes alone on a high desert plain. A natural
-  place to hear broadcasts, signals from other regions, and maybe one day the rest of the world. *(Sean has quest ideas for it.)*
+  place to hear broadcasts, signals from other regions, and maybe one day the rest of the world. *(Quest ideas planned.)*
 - **White Sands Missile Range and Alamogordo** (New Mexico): the missile base, with an Air Force base nearby, out in the white gypsum
-  desert. *(Sean has ideas for it.)*
+  desert. *(Ideas planned.)*
 - **Roswell, New Mexico** (near the edge of the Dead Plains): not a real settlement. Flat, open ground with no natural barriers. What
   you find there are a few **off-grid families** living among the UFO museums, **waiting for the aliens to come and pick them up**.
-  *(Comic relief. Claude: they could also turn out to be right about the corporation.)*
-- **The Mississippi River route** (Sean): a settlement at the **north end** and one at the **south end**, with smaller outposts along
-  the way, using the river for safe transport and trade. *Claude's picks, to confirm:* north at **Minneapolis–St. Paul** (the head of
+  *(Comic relief. They could also turn out to be right about the corporation.)*
+- **The Mississippi River route**: a settlement at the **north end** and one at the **south end**, with smaller outposts along
+  the way, using the river for safe transport and trade. *Likely picks, to confirm:* north at **Minneapolis–St. Paul** (the head of
   navigation), south at **Vicksburg** (high bluffs, a famous fortress city; links down to the New Orleans outpost), and **St. Louis**
   (where the Missouri joins) as a middle hub.
-  - **The lock keepers** (Sean): the upper river has a chain of about 29 locks and dams. They don't run themselves: operators move the
+  - **The lock keepers**: the upper river has a chain of about 29 locks and dams. They don't run themselves: operators move the
     gates and valves with powered machinery, though the water itself moves by gravity, so modest power (a generator, solar, or the
     dam's own flow) keeps one going. Each lock is crewed by a couple of keepers, **aligned with the transport convoys**, who make sure
     trade keeps moving, working **coordinated rotating month-long shifts**, a bit like lighthouse keepers.
-  - *Claude:* each lock is a chokepoint worth controlling. A broken or seized lock stalls the whole river and makes a natural quest.
-- **The southern sea route** *(Claude's idea, Sean agreed)*: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
+  - Each lock is a chokepoint worth controlling. A broken or seized lock stalls the whole river and makes a natural quest.
+- **The southern sea route**: Houston, New Orleans, around Florida, Savannah, up to Norfolk. A chain of
   port outposts trading by sea; the leg around empty Florida is the dangerous one, with no safe harbor.
 - *(more to come)*
 
 **Raiders live in the gaps.** The spaces between settlements are where raider groups live. They're **mobile**, moving in vehicles,
 borrowing an abandoned house now and then, but mostly moving on until they find a good spot for an **ambush** or a raid, then
-moving again fairly quickly. More often than not, **they find you**, not the other way round. *(Claude: they're tracked through
+moving again fairly quickly. More often than not, **they find you**, not the other way round. *(They're tracked through
 rumors and sightings, not fixed map markers.)*
 
 **The Dead Plains: the deadliest place in the world.** The Great Plains were renamed the Dead Plains. Huge numbers of infected are
 trapped there, unable to cross the Rockies to the west, or the heavily wooded, hilly Mid-South to the east.
 
-**The Great Wall of the Midwest** *(working name, Claude)*. Along the border between the Dead Plains and the Great Lakes / Midwest,
+**The Great Wall of the Midwest** *(working name)*. Along the border between the Dead Plains and the Great Lakes / Midwest,
 a huge wall and trench has been dug and improved over the years: a large-scale effort to protect the Midwest's fields, which now
 grow a large share of the food for the surviving groups.
 
@@ -195,12 +195,12 @@ grow a large share of the food for the surviving groups.
 Ironically, the infected of the **Dead Plains** are the biggest reason the East Coast is safe from the West Coast:
 no army can easily cross them.
 
-*Notes (Claude):*
+*Notes:*
 - The **Virginia bunker government** sits in the Mid-Atlantic, and **NORAD** (Cheyenne Mountain, Colorado) on the edge of the Mountain
   West, looking out over the Dead Plains: an East/West split between the two governments.
 - *Open:* what keeps the Dead Plains' infected from drifting **south into Texas and the Gulf Coast**, or **north into Canada**?
 
-## The diner network: how trade keeps moving (Sean, 2026-12-15)
+## The diner network: how trade keeps moving
 
 - **Rest stops that grew up.** Trade runs on a chain of stops that began as little more than **secured rest stops**, where convoys
   could safely refuel and make repairs. Many have since grown into **high-class resort areas**.
@@ -214,7 +214,7 @@ no army can easily cross them.
   **throw money at them**. They compete to outdo each other, hoping more convoys pick **their** diner, and the trade route it's on,
   over a rival's, funneling more trade into their area.
 
-**Diners already modeled** (character folders in the Unity project). *Which place each belongs to is Claude's guess, to confirm:*
+**Diners already modeled** (character folders in the Unity project). *Which place each belongs to is a guess, to confirm:*
 
 | Diner | Might belong to |
 |---|---|

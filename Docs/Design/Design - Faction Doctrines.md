@@ -1,6 +1,6 @@
 # Settlement Doctrines & Faction Strategies
 
-*Started 2026-12-15. Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
+*Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
 
 - **Settlements:** A settlement is comprised of the various Factions within its borders. Settlements set a core Military Doctrine.
    It may adopt additional Military Doctrines as needed. (Up to two additional.)
@@ -44,7 +44,7 @@ Example: A faction located at Norfolk Naval Base must adopt at its core a Naval 
 ---
 
 ## Experience: you get better by doing
-*(Sean's rule; the levels are Claude's proposal.)*
+*(The rule is settled; the levels are an idea, not final.)*
 
 Settlements and factions get **better and more effective the more they actually use** a doctrine or strategy. Real battle experience can't be replaced by training. A group that **switches** strategy because it's losing starts with **only the theory**, so it's **less effective** until it has real experience.
 
@@ -84,11 +84,11 @@ A group tied to one of these places **must take one of its options as its core**
 | Option | Needs | What it is | Strengths | Weaknesses |
 |---|---|---|---|---|
 | **Mountain Hold** | Mountains | High fortified settlements with narrow roads and lookouts | Excellent visibility | Harsh weather |
-| **The Frozen Trap** *(Sean)* | Mountains with canyons | Lure enemies deep into the mountains, cut off their retreat and resupply, and leave them trapped in the canyons below to freeze | Destroys a stronger enemy | Needs patience, bait and winter |
+| **The Frozen Trap** | Mountains with canyons | Lure enemies deep into the mountains, cut off their retreat and resupply, and leave them trapped in the canyons below to freeze | Destroys a stronger enemy | Needs patience, bait and winter |
 | **Hold the Pass** | A single narrow approach | Everything comes through one road; defend that point and nothing else | Few defenders needed | Lost if the pass falls or is bypassed |
-| **Vanish into the Mountain** *(Sean)* | Mountains with hiding places | When a strong enemy comes, the people disappear into the mountain and strike back once the enemy spreads out or gives up | Very hard to defeat for good | Homes and fields are left behind |
+| **Vanish into the Mountain** | Mountains with hiding places | When a strong enemy comes, the people disappear into the mountain and strike back once the enemy spreads out or gives up | Very hard to defeat for good | Homes and fields are left behind |
 
-**Tactics:** planned explosions to bring rockslides down on threats and block roads *(Sean)*; snipers on high ground; cutting switchback roads; leading enemies into winter weather.
+**Tactics:** planned explosions to bring rockslides down on threats and block roads; snipers on high ground; cutting switchback roads; leading enemies into winter weather.
 
 ### Underground
 *(Caves and mines: Crystal Caverns. Kept separate from Urban's subways.)*

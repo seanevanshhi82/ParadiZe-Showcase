@@ -1,7 +1,7 @@
 # Factions & Relationships: Quick Reference
 
 > Everything about groups and how people feel about each other: squads, factions, home bases, Love/Hate, emergent factions, faction sites,
-> grudges and memory, on one page. Each entry names the doc with the full version. (Sean + Claude, 2026-12-13.)
+> grudges and memory, on one page. Each entry names the doc with the full version.
 >
 > **A single survivor's stats, Moral Compass, traits, fears and meters** are on the companion sheet:
 > [Characters: Quick Reference](Characters%20-%20Quick%20Reference.md).

@@ -1,9 +1,9 @@
 # Farm Event: Branches & Outcomes
 
-> The full branch map for the Day 2 visit to Hill's Farm, as Sean laid it out on 2026-12-14. This is the working spec the
+> The full branch map for the Day 2 visit to Hill's Farm, as first laid out. This is the working spec the
 > [Flow Charts](../Flow%20Charts.md) are drawn from. The older built prototype is in
 > Farm Event Prototype - Implementation Script (not in this repo).
-> (Sean + Claude, 2026-12-14.)
+>
 >
 > Every ending told by an eyewitness: [Lucy's Journal: the Farm Event](Story%20-%20Lucy's%20Journal%20-%20Farm%20Event.md).
 
@@ -16,7 +16,7 @@
 | **Stat changes** | Moral Compass pushes from a choice. **Only choices change Moral Compass.** |
 | **Outcome** | Where a branch ends: items, relationships, the farm's state. Outcomes give resources and can change **reputation** (how people who only hear about it judge you), but never Moral Compass. |
 
-Values marked \* are placeholders Claude filled in. Sean to confirm.
+Values marked \* are placeholders, to confirm.
 
 ---
 
@@ -204,7 +204,7 @@ stockpiles on site.
 - **Reputation:** people who only hear about it judge you as someone who killed a farmer and took his land. They don't know the
   conversation or the choices that got you there.
 
-The stat changes Sean first listed here (+10 Bold, +10 Selfish, +10 Ruthless, +10 Suspicious, and toward Deceitful) now live on
+The stat changes first listed here (+10 Bold, +10 Selfish, +10 Ruthless, +10 Suspicious, and toward Deceitful) now live on
 the choices that lead here instead, so a kept promise or his suicide doesn't make Sab more Ruthless.
 
 ---

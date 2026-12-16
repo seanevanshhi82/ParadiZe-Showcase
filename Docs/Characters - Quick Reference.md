@@ -1,7 +1,7 @@
 # Characters: Quick Reference
 
 > Everything that describes a single survivor: stats, Moral Compass, outlook, traits, meters, fears, wounds, anchors and afflictions, on one
-> page. Each entry names the doc with the full version. (Sean + Claude, 2026-12-13.)
+> page. Each entry names the doc with the full version.
 >
 > **Groups, factions and how people feel about each other** are on the companion sheet:
 > [Factions & Relationships: Quick Reference](Factions%20%26%20Relationships%20-%20Quick%20Reference.md).

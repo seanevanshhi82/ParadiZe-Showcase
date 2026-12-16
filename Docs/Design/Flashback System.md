@@ -2,8 +2,7 @@
 
 > Flashbacks let you see the world at different points across the 25 years: not only the successes, but the failures too.
 > You play other people's past through their own eyes, and what you see shapes who they become, what you believe about them,
-> and what you do next. (Sean + Claude, 2026-12-15. Designed, not built. Lines marked *proposal* are Claude's suggestions for
-> Sean to confirm.)
+> and what you do next. (Designed, not built. Lines marked *proposal* are ideas, not final.)
 
 ---
 
@@ -133,7 +132,7 @@ points of view.
 Flashbacks use the **ripple tiers** in
 [Master Design](Master%20Design%20-%20Character%2C%20History%20%26%20Society.md): immediate, near, life stage, historical.
 
-**The map shows only what was known then (Sean, 2026-12-15).** In a flashback you see only what people knew at that time. In
+**The map shows only what was known then.** In a flashback you see only what people knew at that time. In
 year 2 there are no trade routes and no distant settlements on your map: the whole map is the **local area, zoomed in**, with a few
 small communities on it: the high school, the people at the hotel, the floating raft town on the May River, the people at Hill's
 Farm, and the apartment. In some scenarios these eventually **merge**. By **2051** the map is the **whole continental United

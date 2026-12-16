@@ -1,6 +1,6 @@
 # Design: Emergent Factions & Grudges
 
-> Sean's design, first written down 2026-12-13 (Sean + Claude, from the Meshy letter discussion). Planned, not built.
+> Planned, not built.
 > Related: `Faction-Base-Camp-Design.md` (how a faction runs once it exists), `Master Design - Character, History & Society.md`
 > (Moral Compass, Outlook, memory), `Story - Day 2 Farm Event.md` ("Later paths of Option C": misplaced blame and guilt).
 
@@ -76,7 +76,7 @@ Certain areas of the map are marked as **faction sites**. Each has pros and cons
 - **Pros:** the Infected and raiders can't simply walk in; fish; mobility on the water.
 - **Cons:** storms and hurricanes, rot and repair, fire spreading ship to ship, limited fuel and parts, drinking water.
 
-**Water in the Lowcountry (Sean + Claude, 2026-12-13):** the May River is a tidal saltwater river inside Bluffton (the SC / GA border is the **Savannah River**, the region's biggest fresh water). Fresh water is **not scarce** in the area: Beaufort County is largely built-up swamp, so streams, ponds and small lakes remain everywhere; the "Plantation" planned communities all have man-made ponds and lakes; dozens of golf courses each have many ponds; there are wells (the area sits on a large aquifer), heavy seasonal rain, and thousands of backyard swimming pools. The Runners still need to collect, carry or treat drinking water (rain catchment, trips ashore), but no one faction can control the region's water.
+**Water in the Lowcountry:** the May River is a tidal saltwater river inside Bluffton (the SC / GA border is the **Savannah River**, the region's biggest fresh water). Fresh water is **not scarce** in the area: Beaufort County is largely built-up swamp, so streams, ponds and small lakes remain everywhere; the "Plantation" planned communities all have man-made ponds and lakes; dozens of golf courses each have many ponds; there are wells (the area sits on a large aquifer), heavy seasonal rain, and thousands of backyard swimming pools. The Runners still need to collect, carry or treat drinking water (rain catchment, trips ashore), but no one faction can control the region's water.
 
 ## 2. The worked example: the gas station
 
@@ -120,7 +120,7 @@ The geography drives this choice: in a region of rivers and marsh where the road
 
 ## 3b. You can join almost any faction, even the villains, if they accept you 📋
 
-*(Sean, 2026-12-15. Designed, not built.)*
+*(Designed, not built.)*
 
 - **Almost any faction can be joined**, including the worst ones: you could side with the people who created the outbreak. But you can't just walk up and join. **The faction has to accept you.**
 - **Some won't.** A faction may turn you away for many reasons: your reputation, who you've worked with or hurt, their distrust of outsiders, or simply not needing you.
@@ -142,7 +142,7 @@ Death is permanent in many cases, so the grudge passes to the people who are lef
 - **Cycles:** kill an avenger and their friend may take it up; spare them and it may end, or come back stronger.
 - **Memory makes it personal:** they remember how it happened ("you left my brother tied up at the gas station").
 
-**Inspiration and caution:** Sean's favourite mechanic is the Nemesis system (*Middle-earth: Shadow of Mordor*). Warner Bros. holds a US patent on it (granted 2021, runs to about 2035). Our version is different by design: relatives and friends avenging permanent deaths, inside factions that grow on their own, driven by Moral Compass and memory. **Don't copy** its signature pieces: an Orc-style army chart of enemies, enemies promoted for killing the player, or taunts about the player's past deaths. Don't call it "Nemesis" (working names: Grudges, Blood Debts). Get a quick IP opinion before release.
+**Inspiration and caution:** a favourite inspiration is the Nemesis system (*Middle-earth: Shadow of Mordor*). Warner Bros. holds a US patent on it (granted 2021, runs to about 2035). Our version is different by design: relatives and friends avenging permanent deaths, inside factions that grow on their own, driven by Moral Compass and memory. **Don't copy** its signature pieces: an Orc-style army chart of enemies, enemies promoted for killing the player, or taunts about the player's past deaths. Don't call it "Nemesis" (working names: Grudges, Blood Debts). Get a quick IP opinion before release.
 
 ## 5. Memory that fades (and can be wrong)
 
@@ -177,7 +177,7 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 | Secrets found out later | A deed only counts once someone witnesses it or hears the rumor | Timing it years later; the "found out" event |
 | Group simulation, encounters, formation stages, tribute, splits | Not covered (Love/Hate tracks feelings, not what groups do) | All ours |
 
-### Love/Hate memory: a closer look (Claude read the plugin code, 2026-12-15)
+### Love/Hate memory: a closer look
 
 **What it already does**
 - **Two memories per person.** Short-term memories change their current mood (PAD). Long-term memories are what they pass on
@@ -198,10 +198,10 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 - **Lies and false memories.** No difference between what happened and what someone believes happened.
 - **Community memory.** Memories belong to single people; there's no shared settlement history (Founder's Day, the Jason myth).
 
-**Time frames: must be tuned (Sean, 2026-12-15)**
+**Time frames: must be tuned**
 - The defaults are **5 minutes** (short-term) and **1 hour** (long-term) of game time: far too short for a game that spans 25 years.
 - Check that Love/Hate's clock (`GameTime`) follows our in-game clock and time skips. None of our scripts set it yet.
-- *Claude's proposed starting point, to tune in play:*
+- *Proposed starting point, to tune in play:*
 
 | Memory | Lasts (for the strongest memories) |
 |---|---|
@@ -212,13 +212,13 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 
 - Make sure the 50-memory cap can't push out a historic or life-changing memory.
 
-### Memory performance plan (Sean + Claude, 2026-12-15) 📋
+### Memory performance plan 📋
 
 With 1,000+ characters, memory has to be cheap. Simply raising Love/Hate's 50-memory cap means every character checks a bigger
 list every 2 seconds, everywhere on the map. (All 251 current character prefabs use the default 50; none of our scripts change
 it.) Instead, three parts work together:
 
-**1. Active memories and an archive (Sean's idea).**
+**1. Active memories and an archive.**
 - Each person keeps a small **active** set: the ~50 memories Love/Hate is working with right now.
 - Everything else goes into an **archive**: unlimited, saved with the game, filed by **who, where and what** each memory involves.
 - Meeting someone, arriving somewhere, holding an item (Mike's hat) or reaching a date (an anniversary) **loads** the related
