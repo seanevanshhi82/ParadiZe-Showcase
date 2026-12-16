@@ -13,7 +13,7 @@
 **Then each selects up to 2 more from the list to create different strategies.**
 Example: A Faction based at May River must adopt the Floating City Doctrine as its core Doctrine. 
 
-*Note: settlements may adopt different doctrines as the need arises.*
+*Note: settlements may adopt different doctrines as the need arises but it takes time to become profiecent in it.*
 
 | Location | Always | Likely extras |
 |---|---|---|
