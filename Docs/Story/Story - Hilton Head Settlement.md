@@ -26,8 +26,8 @@ One of the lighter, hopeful substories. Design notes only.
 3. **She tells you:** later she comes to the player and tells the story. The player decides to **keep an eye out for a broken-down ice cream truck**.
 4. **The find:** when the player stumbles on one, there's a choice:
    - **repair it**, or
-   - **haul it back in secret** and get it fixed somewhere.
-5. **The night run:** one night, the player drives it through the beach area, the neighbourhoods and the hotels, playing the music and giving away free ice cream. The kids come **rushing out, shocked and amazed**. It becomes a memory they treasure.
+   - **haul it back in secret** to the **high school's machine shop** to be fixed. The students get to see it first, and they **keep it a secret**.
+5. **The night run:** one night, the player drives it from the school down to the beach, through the neighbourhoods and the hotels, playing the music and giving away free ice cream. The **local kids and the tourist kids** come **rushing out, shocked and amazed**. It becomes a memory they treasure.
 6. **The landmark:** after its rounds, the truck is **parked in the middle of the beach** and becomes a permanent **ice cream stand**. Tourists tell tales of it when they go home, and it becomes the highlight of most people's trips.
 
 ## Story hooks
