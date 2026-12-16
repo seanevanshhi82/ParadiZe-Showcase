@@ -139,7 +139,9 @@ See [Hilton Head Settlement](Story%20-%20Hilton%20Head%20Settlement.md).
 
 ### The Yacht Club
 
+- Based at **Port Royal**, right next to Parris Island.
 - **Extremely wealthy people** who were either **connected to the corporation** or **warned ahead of time** by it.
+- They're **tied to the corporation** whose private security holds part of the Parris Island base next door.
 - They took their families **out to sea** and are **hoarding supplies**.
 
 ---
