@@ -59,6 +59,23 @@ This round is when the fake evacuation is called.
 - **Humanity learned the rules slowly.** In the first days people had only seen a handful of infected, and nobody was even calling
   them zombies yet. A bite didn't mean "kill them before they turn" to anyone. How to deal with the infected was learned at different
   rates in different parts of the country, passed from group to group or learned the hard way, never a fact everyone just knew.
+  This runs on the same rumor and memory systems as everything else: a group that has never seen a
+  turning doesn't know to fear a bite until someone tells them, or until it happens to them.
+- **Lucky immunity may bring other effects.** People who are immune purely through genetic luck, not the experiment, could
+  eventually show other effects of their own. *(To be developed.)*
+- **Mutations in bite survivors.** Some who are bitten by a fully turned infected and survive are changed by the mutated form of the
+  virus. For example, one survivor notices increased strength and puts on muscle at an unnatural rate. Over the years the growth
+  doesn't stop: by 2051 the massive upper body has choked off its own blood flow, and the arm has withered and died, or grown so
+  large and heavy that it drags behind them. A gift that slowly becomes a curse, and a strong story hook.
+
+## What people think happened
+
+The cover-up worked well enough that **almost nobody knows the truth**, so the world is full of competing theories. Each one can
+shape a group's beliefs, fears and enemies. Among them:
+- **A punishment from God.**
+- **A terrorist-made virus.**
+- **5G towers**, believed by a small fringe group.
+- **Toxic waste** leaking into the water supply, or **chemicals** used on livestock or crops.
 
 ## The "cure"
 
@@ -121,3 +138,15 @@ but what to do with it is a moral choice, and the truth has victims too.
 - Ignored the evacuation warning.
 - Was, luckily, far enough from the big population centres that they were never given the "cure".
 - Lives near Bluffton, SC. Day 2 starts the farm event (Docs/Story - Day 2 Farm Event.md).
+
+## Story hooks
+
+- **Super-soldiers:**
+  - The immune first-round soldiers: allies, enemies or recruitable, with exceptional stats and possible mental-defect traits.
+  - A super-soldier archetype could use stats above the normal 1–10 cap, or special traits (no fear, little sleep or food, pain resistance).
+- **The giants:** advanced-stage infected from the carrier as boss-tier infected.
+- **The "cure":** areas where it was given (cities) are dead zones whose corpses poison the infected. A rare few who were immune to it survived and may still carry it.
+- **The corporation:** the shadowy company as a long-term faction or antagonist.
+- **The carrier:** the wreck at Gibraltar, and the Admiral, as late-game or lore discoveries.
+- **The cover-up:** the hurricane-evacuation cover story; survivors who evacuated versus those who stayed.
+- **Mutated survivors:** people changed by a bite they survived, like the overgrown arm.

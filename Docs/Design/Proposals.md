@@ -8,20 +8,6 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 - **Plains options:** *Wall and Trench* (the Midwest wall: long earthworks across open ground), *Open-Ground Watch* (nothing can cross the flatland unseen), *Mobile Plains* (vehicles or horses; distance is the defense).
 - **Snow & ice options:** *Winter Fortress* (stock up and wait out the winter behind walls), *Let Winter Fight* (retreat, burn or hide supplies, and let the cold finish the enemy, like the Frozen Trap), *Winter Raiders* (the season others hide in is when they strike, across frozen lakes and in storms).
 
-## Outbreak Lore
-
-**Hooks:**
-- **Super-soldiers:**
-  - The immune first-round soldiers: allies, enemies or recruitable, with exceptional stats and possible mental-defect traits.
-  - A super-soldier archetype could use stats above the normal 1–10 cap, or special traits (no fear, little sleep or food, pain resistance).
-- **The giants:** advanced-stage infected from the carrier as boss-tier infected.
-- **The "cure":** areas where it was given (cities) are dead zones whose corpses poison the infected. A rare few who were immune to it survived and may still carry it.
-- **The corporation:** the shadowy company as a long-term faction or antagonist.
-- **The carrier:** the wreck at Gibraltar, and the Admiral, as late-game or lore discoveries.
-- **The cover-up:** the hurricane-evacuation cover story; survivors who evacuated versus those who stayed.
-
-- **Learning the rules through rumors:** this can run on the same rumor and memory systems as everything else: a group that has never seen a turning doesn't know to fear a bite until someone tells them, or until it happens to them.
-
 ## Lowcountry Settlements
 
 **Hooks:**
