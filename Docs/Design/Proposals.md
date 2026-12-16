@@ -8,11 +8,3 @@ Ideas suggested during design that **aren't agreed yet**. Each one is grouped by
 - **Plains options:** *Wall and Trench* (the Midwest wall: long earthworks across open ground), *Open-Ground Watch* (nothing can cross the flatland unseen), *Mobile Plains* (vehicles or horses; distance is the defense).
 - **Snow & ice options:** *Winter Fortress* (stock up and wait out the winter behind walls), *Let Winter Fight* (retreat, burn or hide supplies, and let the cold finish the enemy, like the Frozen Trap), *Winter Raiders* (the season others hide in is when they strike, across frozen lakes and in storms).
 
-## Hilton Head Settlement
-
-**Hooks:**
-- **Settlement growth over time:** Settlement.cs / base systems.
-- **Hope:** morale and Hope (the stat has no effect yet). A natural place for the hopeful counterweight to the Stress / trauma events.
-- **Trench + gators:** a hazard that hurts the infected. An environmental defence idea for other bases too.
-- **Barter / labour economy:** seasonal workers as recruitable NPCs.
-
