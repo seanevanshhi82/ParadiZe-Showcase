@@ -129,3 +129,15 @@ Open: what each stress level does, and what happens at 100 (breaking point).
 - Gate thresholds were halved with the stat move (old -> new): Strength 6 -> 3, Composure 9 -> 5, Grit 12 -> 6, Dexterity 4 -> 2 and 5 -> 3, Book Smarts 12 -> 6, Command 8 -> 4; StrangerTest Grit 12 -> 6, Street Smarts 11 -> 6.
 - An average survivor (all 5s) passes the same gates as before (Strength, Composure, Dexterity) and fails the same ones (Resolve 6, was Grit 6, Street Smarts 6, Book Smarts 6).
 - Carry limit (2026-10-31): 30 lb base + Strength table, average Strength 5 = 150 lb (was 97 lb for a 190 lb survivor on the body-weight curve).
+
+## Built: stats in play
+
+- **Toughness (Resolve + Endurance):** takes a little less damage, or a little more for low stats.
+- **Dodge (Agility + Reflexes):** a chance to mostly avoid a melee hit. Bullets can't be dodged.
+- **Luck:** a small chance a hit only grazes.
+- **Strength:** melee hits harder.
+- **Dexterity:** steadier aim, faster reloads, and lock-picking.
+- **Lock-picking:** press Interact on a locked door with no key. It takes about 3 seconds, faster with good hands and slower without a tool (a lockpick, bobby pin, paperclip, hairpin or screwdriver). The base chance is 70%, better with Dexterity. Picking scratches (a small noise); moving away or getting hurt stops it, and a failed try can jam the lock for good. A squad mate with better hands steps in for you.
+- **Repairs (Book Smarts and Street Smarts):** a Grease Monkey patches a car fastest. Anyone with Book Smarts 6+ (or a Mechanic Mind) can do it more slowly. Book Smarts makes it faster; Street Smarts gets more out of what's on hand.
+- **Influence:** safe orders (follow, retreat, hide, take cover, hold) are followed at once. Risky ones (charge, advance, flank, ambush) depend on the leader's Influence and the member's stress and traits: they go, they hesitate a few seconds, or they flat-out refuse for a while.
+- **Still to come:** swing speed (Reflexes), building systems (Book Smarts), and Influence in dialogue and base rules.
