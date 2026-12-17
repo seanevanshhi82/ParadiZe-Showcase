@@ -1,4 +1,6 @@
-# Ztopia: Skills, Occupations and Hobbies Spec
+# Skills, Occupations and Hobbies Spec
+
+> **Built:** the skill catalog, hidden skills that are discovered by use, learning by doing (guns, melee, driving), gun and melee effects, perks at milestones, and conditions for dialogue. Still to come: perks for most skills, and repair, cooking, fishing and navigation uses.
 
 ("Profession" renamed to "Occupation" everywhere.)
 
