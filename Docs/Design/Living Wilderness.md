@@ -1,6 +1,6 @@
 # Living Wilderness - sound as a warning system
 
-Design, written up before building. **Order of awareness:** wildlife reacts → silence → survivor suspicion → visual → threat.
+**Built:** wildlife calm, life sounds fading, survivors noticing the silence (and false alarms, and relief), infected sound tiers, ringing ears and Tinnitus. **Still to come:** the sound files themselves, the farm rooster, animals as warnings, dog training. **Order of awareness:** wildlife reacts → silence → survivor suspicion → visual → threat.
 The world warns you before the infected do, but only if you are listening.
 
 ## 1. Ambient life vs. world sounds
