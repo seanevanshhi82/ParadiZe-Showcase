@@ -1,6 +1,6 @@
 # Skills, Occupations and Hobbies Spec
 
-> **Built:** the skill catalog, hidden skills that are discovered by use, learning by doing (guns, melee, driving), gun and melee effects, perks at milestones, and conditions for dialogue. Still to come: perks for most skills, and repair, cooking, fishing and navigation uses.
+> **Built:** the skill catalog, hidden skills that are discovered by use, learning by doing (guns, melee, driving, camping, repairs, lock-picking, leading), gun and melee effects, perks at milestones for the skills the game uses (cars, camp, cooking, lock-picking, driving, leading), skills that make camp tasks, car repairs, lock-picking, fuel use and squad orders better, skills kept between scenes, and conditions for dialogue. Still to come: perks for the remaining skills, navigation, trade and medicine uses.
 
 ("Profession" renamed to "Occupation" everywhere.)
 
