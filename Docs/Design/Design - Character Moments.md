@@ -1,7 +1,7 @@
 # Design: Character Moments
 
 > Small, funny or human moments that come from traits, so they can happen in any playthrough, plus a
-> few hand-placed ones. Planned, not built.
+> few hand-placed ones. Built: the three moments below happen on their own, and story scenes can play them.
 
 ## How they work
 
