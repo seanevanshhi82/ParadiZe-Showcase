@@ -2,6 +2,8 @@
 
 *Part of [Replayability](Replayability%20-%20How%20Every%20Playthrough%20Differs.md), end of Phase 2.*
 
+> **Built:** faction strategies (end of Phase 2) and settlement doctrines: a settlement takes its location's core, adds up to two more, gets better by real use, can adopt a new one when it's losing (starting from the theory), and slides back when its old hands are gone. Settlements themselves form in a later phase.
+
 - **Settlements:** A settlement is comprised of the various Factions within its borders. Settlements set a core Military Doctrine.
    It may adopt additional Military Doctrines as needed. (Up to two additional.)
 - **Factions:** Each faction adopts its own **Strategy** that tactics to advance the Settlements Doctrine. 
