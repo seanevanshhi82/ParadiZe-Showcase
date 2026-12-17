@@ -13,7 +13,14 @@ To move a trait, set its Kind in the Inspector.
 - **Social** traits react to who is around: Team Players calm down near squad mates, Social Butterflies gain Hope with company and get uneasy alone, Loners relax alone and get tense in crowds, and leaders steady the squad mates near them.
 - **Open Air** makes someone uneasy under a roof.
 
-Camping, driving, crafting, food, sleep, stealth and swimming traits wait on those systems.
+**Systems that came over from the earlier prototype** (camping, food and sleep, driving) bring their traits with them:
+- **Food and sleep:** people get hungry, thirsty and tired over the day and eat from their own bag at mealtimes. Hunger never takes health; it costs Hope, then stamina, then adds Stress. Fast and Slow Metabolism change how fast they get hungry, Ration Master gets more from each meal, Picky Eaters skip food they don't like, Iron Stomach handles spoiled food, Insomniacs sleep badly, and Night Owls and Early Birds tire at different hours.
+- **Stealth:** Silent, Agile and Light Step walk quieter; Clumsy and Heavy Footed louder (Clumsy also knocks things over). Camouflage is harder to spot and Stands Out easier. Loud Breathers can be heard when they run, and Chatty people talk.
+- **Fighting:** Aggressive and Brawler hit harder (Brawler with fists and melee), Pacifists softer. Marksmen shoot tighter, Trigger Happy looser and longer, Ammo Savers in short bursts. Killer Instinct finishes downed enemies more often.
+- **Camping:** Foragers, Bushcrafters and Trap Setters bring back more; City Kids less. Fire Starters can light a fire with no lighter, Fire Keepers burn half the wood, and Wet Wood can fail to catch. Quiet Campers draw less trouble; Messy Campers, Loud Cooks, Smoke Signals and loud snorers draw more. Light Sleepers wake the camp in time; Heavy Sleepers wake up last. Campfire Cooks make a better meal, and Sleeps Cold needs the fire.
+- **Driving:** Hot Rodders get more power, Reckless Drivers go faster but wreck more, Cautious Drivers go slower and safer. Off-Road Pros handle fields and dirt, Stuck in Mud and City Drivers don't. Smooth Operators hold a slide, Driver's Instinct softens crashes, Road Rage hits harder, Headlight Blind is slow at night, and Night Drivers are quicker. Engine Whisperers run quieter, and a Grease Monkey can patch up a wrecked car.
+
+Crafting and swimming traits wait on those systems. Fuel and car-part traits (Fuel Sipper, Gas Guzzler, Fuel Finder, Parts Hoarder) wait on fuel and parts.
 
 | Category | What it means | Count |
 |---|---|---|
