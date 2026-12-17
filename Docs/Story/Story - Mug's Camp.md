@@ -1,6 +1,6 @@
 # Story - Mug's Camp
 
-**Who:** Mug is Ed and Kay Hill's **firstborn son**. Years ago, the night he crashed the family truck, he got into a fight with Ed and was thrown out. He was arrested and facing jail time, and he ran. For all these years **Ed believes he's dead**. In reality he lives about **a mile behind the farm**, in a trailer hidden deep in the woods.
+**Who:** Mug (early 30s) is Ed and Kay Hill's **firstborn son**. Years ago, the night he crashed the family truck, he got into a fight with Ed and was thrown out. He was arrested and facing jail time, and he ran. For all these years **Ed believes he's dead**. In reality he lives about **a mile behind the farm**, in a trailer hidden deep in the woods.
 
 **What he's like:** he has lost his mind a bit. He lives with a **pet goat named Nathan** that he talks to like a person, brews **moonshine**, and was (and may still be) a **drug addict**. He has **no idea the zombie apocalypse has happened**. If it comes up, he's only surprised - and he yells at Nathan, who he says owes him twenty dollars, because it's not aliens.
 
