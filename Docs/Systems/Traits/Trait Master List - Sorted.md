@@ -7,6 +7,14 @@ Generated from the trait assets (`Assets/-Data/Traits`, the **Kind** field). **1
 To move a trait, set its Kind in the Inspector.
 **Update:** Optimistic and Cautious retired (Outlook Expectation / Cautious-Bold Moral Compass cover them; old checks still work). Stat-in-disguise traits now carry stat modifiers (Keen Eyes, Sharp Hearing, Hardy, Lucky, Unlucky). The original numbered list with groups is `Docs/Survivor-Traits.md`.
 
+**What traits do in the game now.** About 100 traits add to or take from a stat (for example Jumpy: Reflexes +1, Composure -1; Lucky: Luck +2). On top of that:
+- **Mind and nerves** traits change how fast Stress builds and drains (Anxious builds it faster and lets it go slower; Calm the opposite) and which breaking point someone tends to have (Brave leans to Desperate Heroism, Cowardly to Panic, Hot-Headed to Aggression, Paranoid to Obsession).
+- **Body** traits change health and stamina (Tough and Fragile change max health, Resilient heals faster, Hardy has more stamina, Weak Lungs recovers it slower).
+- **Social** traits react to who is around: Team Players calm down near squad mates, Social Butterflies gain Hope with company and get uneasy alone, Loners relax alone and get tense in crowds, and leaders steady the squad mates near them.
+- **Open Air** makes someone uneasy under a roof.
+
+Camping, driving, crafting, food, sleep, stealth and swimming traits wait on those systems.
+
 | Category | What it means | Count |
 |---|---|---|
 | Background | life before / where they come from (permanent) | 8 |
