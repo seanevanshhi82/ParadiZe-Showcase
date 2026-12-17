@@ -62,12 +62,21 @@ survived. Like today's animal-rights protesters, they picket things like the zom
 | Mid-South | Missouri, Arkansas, Mississippi, west Tennessee, Dallas |
 | Gulf Coast | South Texas, Louisiana, the Gulf shore, Florida |
 | Appalachia and the inland Northeast | Tennessee, Kentucky, West Virginia, Pennsylvania, upstate New York, New England, north Georgia and Alabama |
-| Northeast coast | The coast from Maine down through Boston to New York and New Jersey |
+| Northeast coast | The coast from Maine down through Boston to New York and New Jersey, plus a strip of Canada next to Maine |
 | Mid-Atlantic | Maryland, Delaware, eastern Virginia, the Chesapeake |
 | **Carolinas and coastal Georgia** (home region) | North and South Carolina, coastal Georgia to Savannah: Hilton Head, Bluffton, Parris Island |
 
 **What a region is.** Regions aren't countries or ruling powers. They're people who **share borders**, and who end up defending the
 rest of their region simply by defending their own. Nobody rules a region; settlements inside it keep their independence.
+
+**Over the old borders.** The map reaches into Canada and Mexico. Not much happens there, but where it makes sense a region takes in a little land over the old border. Nobody up there or down there is in a position to object, and the border was never a natural barrier.
+- **Northeast coast:** the land in Canada that practically touches Maine. The region is very small, so this gives it more presence.
+- **Great Lakes:** across the Detroit River into Windsor, Ontario.
+- **Desert Southwest:** Ciudad Juárez, across from El Paso.
+- **Pacific Northwest:** up toward Vancouver.
+- **California:** the Baja California peninsula, the long sliver south of San Diego, if only to ship out of that area for a shorter trip.
+
+**The Dead Plains run north.** Nothing walls the plains off at the old border: the same flat land carries on into the Canadian prairies, so the infected have room to spread north. Nobody is up there to stop them. It's part of why the Dead Plains never empty, and why nobody tries to settle the far north of the plains.
 
 **Inside each region.** Regions aren't walled in: only the natural barriers bound them, and there are still infected inside every
 region. Each region holds **a few large settlements**. Major ones so far:
