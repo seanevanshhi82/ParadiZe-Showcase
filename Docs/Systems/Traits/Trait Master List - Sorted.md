@@ -20,7 +20,9 @@ To move a trait, set its Kind in the Inspector.
 - **Camping:** Foragers, Bushcrafters and Trap Setters bring back more; City Kids less. Fire Starters can light a fire with no lighter, Fire Keepers burn half the wood, and Wet Wood can fail to catch. Quiet Campers draw less trouble; Messy Campers, Loud Cooks, Smoke Signals and loud snorers draw more. Light Sleepers wake the camp in time; Heavy Sleepers wake up last. Campfire Cooks make a better meal, and Sleeps Cold needs the fire.
 - **Driving:** Hot Rodders get more power, Reckless Drivers go faster but wreck more, Cautious Drivers go slower and safer. Off-Road Pros handle fields and dirt, Stuck in Mud and City Drivers don't. Smooth Operators hold a slide, Driver's Instinct softens crashes, Road Rage hits harder, Headlight Blind is slow at night, and Night Drivers are quicker. Engine Whisperers run quieter, and a Grease Monkey can patch up a wrecked car.
 
-Crafting and swimming traits wait on those systems. Fuel and car-part traits (Fuel Sipper, Gas Guzzler, Fuel Finder, Parts Hoarder) wait on fuel and parts.
+- **Fuel:** Fuel Sippers burn less gas and Gas Guzzlers more. A Fuel Finder siphons gas from parked cars and turns up more gas cans when scavenging.
+
+Crafting and swimming traits wait on those systems. Parts Hoarder waits on car parts.
 
 | Category | What it means | Count |
 |---|---|---|
