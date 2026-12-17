@@ -214,7 +214,7 @@ Much of the relationship side runs on the **Love/Hate** plugin (Pixel Crushers, 
 - Make sure the 50-memory cap can't push out a historic or life-changing memory.
 - **Traumatic memories:** some memories are marked **traumatic**, such as the death of a child or a family member. They're almost never forgotten, and like historic memories they can't be pushed out by the cap.
 
-### Memory performance plan 📋
+### Memory performance plan ✅
 
 With 1,000+ characters, memory has to be cheap. Simply raising Love/Hate's 50-memory cap means every character checks a bigger
 list every 2 seconds, everywhere on the map. (All 251 current character prefabs use the default 50; none of our scripts change
@@ -258,6 +258,20 @@ is just cleared a little later, where nobody can see it.
 
 **Cost, in short:** the archive costs some save space and a little work at the moments it's needed; the constant background cost
 stays small and doesn't grow with the number of characters on the map.
+
+
+### What's built (memory)
+
+- **Event records:** what really happened, who was in it, where and when (game time), how much it matters to the world, and its ripple tier. Story events write one, and the people who saw it each form their own memory.
+- **Each person's memory:** what they believe happened, who they blame, how strongly they remember it, how it felt, and whether they saw it or were told (and how sure they are). Strong feelings add Stress or Hope when the memory forms.
+- **Fading:** small things fade in about ten days, middling ones in about a month, big ones last years. Historic memories never fade past the point; traumatic ones (losing a child or family) barely fade at all. Telling a story again makes it stronger, true or not.
+- **Clarity:** a memory is **clear** (the whole story), then **fuzzy** (the story, but who did it starts to blur: a person becomes their group, then "outsiders"), then **vague** (only the gist and the feeling: "something bad happened at the farm, a long time ago. I think it was outsiders. I don't remember the rest.").
+- **Recognising people:** everyone a survivor meets gets a familiarity that grows with time spent together and things lived through together, and fades while they're apart. Someone met once is forgotten in weeks; someone they lived with for months is known for years. They can **know** someone, **recognise** them ("you're... from the farm?"), find them **familiar** ("have we met?"), or see a **stranger**. After more than a year apart people look different, so they're harder to place.
+- **Active memories and the archive:** everything is kept; up to 50 are in mind at once. Being near someone brings memories about them to mind.
+- **Checks spread out by distance:** every 2 seconds near the player, every 30 seconds in town, every 10 minutes far away, each at a random offset. Anything big can wake someone up to catch up at once.
+- **Rumors:** two people standing together with no infected close sometimes share the strongest story the other doesn't know. They pass on the version they remember now; the listener believes it by how sure the teller is and how much they trust them, and the blame can blur with each telling.
+- **Community memory:** when five different people in a group tell the same version, it becomes what that group believes, true or not.
+- **Love/Hate runs on the game clock,** so its memories last game days and years, and time skips count.
 
 ## 8. Systems this needs
 
